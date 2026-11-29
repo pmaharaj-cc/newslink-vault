@@ -22,3 +22,4 @@ name: "government"
 - [[Articles/2026-11-27_Presidents-private-travel-cost-police-nearly-9m|Presidents private travel cost police nearly 9m]]
 - [[Articles/2026-11-27_Race-baiting-distracts-from-real-issues|Race baiting distracts from real issues]]
 - [[Articles/2026-11-28_When-the-hammer-falls-let-it-fall-equally|When the hammer falls let it fall equally]]
+- [[Articles/2026-11-28_Gate-rollback|Gate rollback]]

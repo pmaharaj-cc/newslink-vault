@@ -514,7 +514,8 @@
     },
     "Government of Trinidad and Tobago": {
       "articles": [
-        "Articles/2026-11-24_State-faces-more-legal-action.md"
+        "Articles/2026-11-24_State-faces-more-legal-action.md",
+        "Articles/2026-11-28_Gate-rollback.md"
       ]
     },
     "Scrap Iron Dealers Association": {
@@ -626,7 +627,7 @@
         "Articles/2026-11-27_Action-before-Grand-Theft-Auto.md"
       ]
     },
-    "Trinidad and Tobago Federation of WomenÃ¢ÂÂs Institutes": {
+    "Trinidad and Tobago Federation of WomenÃÂ¢ÃÂÃÂs Institutes": {
       "articles": [
         "Articles/2026-11-27_Action-before-Grand-Theft-Auto.md"
       ]
@@ -636,7 +637,7 @@
         "Articles/2026-11-27_Action-before-Grand-Theft-Auto.md"
       ]
     },
-    "All SaintsÃ¢ÂÂ Anglican Church": {
+    "All SaintsÃÂ¢ÃÂÃÂ Anglican Church": {
       "articles": [
         "Articles/2026-11-27_Action-before-Grand-Theft-Auto.md"
       ]
@@ -664,6 +665,21 @@
     "High Court": {
       "articles": [
         "Articles/2026-11-27_The-value-of-contractual-certainty.md"
+      ]
+    },
+    "The University of the West Indies": {
+      "articles": [
+        "Articles/2026-11-28_Gate-rollback.md"
+      ]
+    },
+    "University of Trinidad and Tobago": {
+      "articles": [
+        "Articles/2026-11-28_Gate-rollback.md"
+      ]
+    },
+    "Joint Select Committee on Social Services & Public Administration—Tertiary Education": {
+      "articles": [
+        "Articles/2026-11-28_Gate-rollback.md"
       ]
     }
   },
@@ -734,7 +750,8 @@
         "Articles/2026-11-27_Presidents-private-travel-cost-police-nearly-9m.md",
         "Articles/2026-11-27_Race-baiting-distracts-from-real-issues.md",
         "Articles/2026-11-27_Action-before-Grand-Theft-Auto.md",
-        "Articles/2026-11-28_When-the-hammer-falls-let-it-fall-equally.md"
+        "Articles/2026-11-28_When-the-hammer-falls-let-it-fall-equally.md",
+        "Articles/2026-11-28_Gate-rollback.md"
       ]
     },
     "Maloney Gardens": {
@@ -883,7 +900,7 @@
         "Articles/2026-11-27_Three-in-custody-for-Latonyas-murder.md"
       ]
     },
-    "KingÃÂÃÂ¢ÃÂÃÂÃÂÃÂs Bay": {
+    "KingÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂs Bay": {
       "articles": [
         "Articles/2026-11-27_Three-in-custody-for-Latonyas-murder.md"
       ]
@@ -908,12 +925,12 @@
         "Articles/2026-11-27_Action-before-Grand-Theft-Auto.md"
       ]
     },
-    "Queenâs Park Savannah": {
+    "QueenÃ¢ÂÂs Park Savannah": {
       "articles": [
         "Articles/2026-11-27_Cross-Country-in-the-Spotlight.md"
       ]
     },
-    "Queenâs Royal College": {
+    "QueenÃ¢ÂÂs Royal College": {
       "articles": [
         "Articles/2026-11-27_Cross-Country-in-the-Spotlight.md"
       ]
@@ -941,7 +958,8 @@
         "Articles/2026-11-26_Morvant-water-crisis-deepening.md",
         "Articles/2026-11-27_Presidents-private-travel-cost-police-nearly-9m.md",
         "Articles/2026-11-27_Race-baiting-distracts-from-real-issues.md",
-        "Articles/2026-11-28_When-the-hammer-falls-let-it-fall-equally.md"
+        "Articles/2026-11-28_When-the-hammer-falls-let-it-fall-equally.md",
+        "Articles/2026-11-28_Gate-rollback.md"
       ]
     },
     "foreign-affairs": {
@@ -967,7 +985,8 @@
         "Articles/2026-11-25_Global-prices-for-copper-soar-fuelling-vandalism.md",
         "Articles/2026-11-27_Race-baiting-distracts-from-real-issues.md",
         "Articles/2026-11-27_The-value-of-contractual-certainty.md",
-        "Articles/2026-11-28_When-the-hammer-falls-let-it-fall-equally.md"
+        "Articles/2026-11-28_When-the-hammer-falls-let-it-fall-equally.md",
+        "Articles/2026-11-28_Gate-rollback.md"
       ]
     },
     "social": {
@@ -979,7 +998,8 @@
         "Articles/2026-11-26_Failure-of-Justice-for-Women-Facing-Abuse.md",
         "Articles/2026-11-26_Morvant-water-crisis-deepening.md",
         "Articles/2026-11-27_Race-baiting-distracts-from-real-issues.md",
-        "Articles/2026-11-27_Action-before-Grand-Theft-Auto.md"
+        "Articles/2026-11-27_Action-before-Grand-Theft-Auto.md",
+        "Articles/2026-11-28_Gate-rollback.md"
       ]
     },
     "crime": {
@@ -1039,13 +1059,15 @@
       "articles": [
         "Articles/2026-11-27_Presidents-private-travel-cost-police-nearly-9m.md",
         "Articles/2026-11-27_Race-baiting-distracts-from-real-issues.md",
-        "Articles/2026-11-28_When-the-hammer-falls-let-it-fall-equally.md"
+        "Articles/2026-11-28_When-the-hammer-falls-let-it-fall-equally.md",
+        "Articles/2026-11-28_Gate-rollback.md"
       ]
     },
     "education": {
       "articles": [
         "Articles/2026-11-27_Race-baiting-distracts-from-real-issues.md",
-        "Articles/2026-11-27_Action-before-Grand-Theft-Auto.md"
+        "Articles/2026-11-27_Action-before-Grand-Theft-Auto.md",
+        "Articles/2026-11-28_Gate-rollback.md"
       ]
     }
   },

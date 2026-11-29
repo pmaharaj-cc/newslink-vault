@@ -15,3 +15,4 @@ name: "social"
 - [[Articles/2026-11-26_Morvant-water-crisis-deepening|Morvant water crisis deepening]]
 - [[Articles/2026-11-27_Race-baiting-distracts-from-real-issues|Race baiting distracts from real issues]]
 - [[Articles/2026-11-27_Action-before-Grand-Theft-Auto|Action before Grand Theft Auto]]
+- [[Articles/2026-11-28_Gate-rollback|Gate rollback]]
