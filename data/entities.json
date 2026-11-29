@@ -408,6 +408,15 @@
       "articles": [
         "Articles/2026-11-27_The-value-of-contractual-certainty.md"
       ]
+    },
+    "Maloney": {
+      "roles": [
+        "Politician"
+      ],
+      "statuses": [],
+      "articles": [
+        "Articles/2026-11-28_When-the-hammer-falls-let-it-fall-equally.md"
+      ]
     }
   },
   "Orgs": {
@@ -617,7 +626,7 @@
         "Articles/2026-11-27_Action-before-Grand-Theft-Auto.md"
       ]
     },
-    "Trinidad and Tobago Federation of Womenâs Institutes": {
+    "Trinidad and Tobago Federation of WomenÃ¢ÂÂs Institutes": {
       "articles": [
         "Articles/2026-11-27_Action-before-Grand-Theft-Auto.md"
       ]
@@ -627,7 +636,7 @@
         "Articles/2026-11-27_Action-before-Grand-Theft-Auto.md"
       ]
     },
-    "All Saintsâ Anglican Church": {
+    "All SaintsÃ¢ÂÂ Anglican Church": {
       "articles": [
         "Articles/2026-11-27_Action-before-Grand-Theft-Auto.md"
       ]
@@ -724,7 +733,8 @@
         "Articles/2026-11-26_14-nights-in-Maloney-what-did-we-get.md",
         "Articles/2026-11-27_Presidents-private-travel-cost-police-nearly-9m.md",
         "Articles/2026-11-27_Race-baiting-distracts-from-real-issues.md",
-        "Articles/2026-11-27_Action-before-Grand-Theft-Auto.md"
+        "Articles/2026-11-27_Action-before-Grand-Theft-Auto.md",
+        "Articles/2026-11-28_When-the-hammer-falls-let-it-fall-equally.md"
       ]
     },
     "Maloney Gardens": {
@@ -873,7 +883,7 @@
         "Articles/2026-11-27_Three-in-custody-for-Latonyas-murder.md"
       ]
     },
-    "KingÃÂ¢ÃÂÃÂs Bay": {
+    "KingÃÂÃÂ¢ÃÂÃÂÃÂÃÂs Bay": {
       "articles": [
         "Articles/2026-11-27_Three-in-custody-for-Latonyas-murder.md"
       ]
@@ -898,12 +908,12 @@
         "Articles/2026-11-27_Action-before-Grand-Theft-Auto.md"
       ]
     },
-    "Queen’s Park Savannah": {
+    "Queenâs Park Savannah": {
       "articles": [
         "Articles/2026-11-27_Cross-Country-in-the-Spotlight.md"
       ]
     },
-    "Queen’s Royal College": {
+    "Queenâs Royal College": {
       "articles": [
         "Articles/2026-11-27_Cross-Country-in-the-Spotlight.md"
       ]
@@ -930,7 +940,8 @@
         "Articles/2026-11-26_14-nights-in-Maloney-what-did-we-get.md",
         "Articles/2026-11-26_Morvant-water-crisis-deepening.md",
         "Articles/2026-11-27_Presidents-private-travel-cost-police-nearly-9m.md",
-        "Articles/2026-11-27_Race-baiting-distracts-from-real-issues.md"
+        "Articles/2026-11-27_Race-baiting-distracts-from-real-issues.md",
+        "Articles/2026-11-28_When-the-hammer-falls-let-it-fall-equally.md"
       ]
     },
     "foreign-affairs": {
@@ -955,7 +966,8 @@
         "Articles/2026-11-24_Where-will-the-iron-go.md",
         "Articles/2026-11-25_Global-prices-for-copper-soar-fuelling-vandalism.md",
         "Articles/2026-11-27_Race-baiting-distracts-from-real-issues.md",
-        "Articles/2026-11-27_The-value-of-contractual-certainty.md"
+        "Articles/2026-11-27_The-value-of-contractual-certainty.md",
+        "Articles/2026-11-28_When-the-hammer-falls-let-it-fall-equally.md"
       ]
     },
     "social": {
@@ -1026,7 +1038,8 @@
     "corruption": {
       "articles": [
         "Articles/2026-11-27_Presidents-private-travel-cost-police-nearly-9m.md",
-        "Articles/2026-11-27_Race-baiting-distracts-from-real-issues.md"
+        "Articles/2026-11-27_Race-baiting-distracts-from-real-issues.md",
+        "Articles/2026-11-28_When-the-hammer-falls-let-it-fall-equally.md"
       ]
     },
     "education": {
@@ -1075,6 +1088,11 @@
     "Dr Jerome Teelucksingh": {
       "articles": [
         "Articles/2026-11-27_Action-before-Grand-Theft-Auto.md"
+      ]
+    },
+    "Scarlet Benois-Selman": {
+      "articles": [
+        "Articles/2026-11-28_When-the-hammer-falls-let-it-fall-equally.md"
       ]
     }
   }
