@@ -426,6 +426,24 @@
       "articles": [
         "Articles/2026-11-29_Troubling-silence-over-CCJ-review.md"
       ]
+    },
+    "Gaitree Allah-Bachan": {
+      "roles": [
+        "Head Chef"
+      ],
+      "statuses": [],
+      "articles": [
+        "Articles/2026-11-30_Former-head-chef-wins-5-million-damages-against-Tobago-.md"
+      ]
+    },
+    "Ramcharan": {
+      "roles": [
+        "Judge"
+      ],
+      "statuses": [],
+      "articles": [
+        "Articles/2026-11-30_Former-head-chef-wins-5-million-damages-against-Tobago-.md"
+      ]
     }
   },
   "Orgs": {
@@ -639,7 +657,7 @@
         "Articles/2026-11-27_Action-before-Grand-Theft-Auto.md"
       ]
     },
-    "Trinidad and Tobago Federation of WomenÃÂÃÂ¢ÃÂÃÂÃÂÃÂs Institutes": {
+    "Trinidad and Tobago Federation of WomenÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂs Institutes": {
       "articles": [
         "Articles/2026-11-27_Action-before-Grand-Theft-Auto.md"
       ]
@@ -649,7 +667,7 @@
         "Articles/2026-11-27_Action-before-Grand-Theft-Auto.md"
       ]
     },
-    "All SaintsÃÂÃÂ¢ÃÂÃÂÃÂÃÂ Anglican Church": {
+    "All SaintsÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ Anglican Church": {
       "articles": [
         "Articles/2026-11-27_Action-before-Grand-Theft-Auto.md"
       ]
@@ -689,7 +707,7 @@
         "Articles/2026-11-28_Gate-rollback.md"
       ]
     },
-    "Joint Select Committee on Social Services & Public AdministrationâTertiary Education": {
+    "Joint Select Committee on Social Services & Public AdministrationÃ¢ÂÂTertiary Education": {
       "articles": [
         "Articles/2026-11-28_Gate-rollback.md"
       ]
@@ -707,6 +725,26 @@
     "Caribbean Community (CARICOM)": {
       "articles": [
         "Articles/2026-11-29_Troubling-silence-over-CCJ-review.md"
+      ]
+    },
+    "Long Beach Hotel Limited": {
+      "articles": [
+        "Articles/2026-11-30_Former-head-chef-wins-5-million-damages-against-Tobago-.md"
+      ]
+    },
+    "Starfish Tobago Resort": {
+      "articles": [
+        "Articles/2026-11-30_Former-head-chef-wins-5-million-damages-against-Tobago-.md"
+      ]
+    },
+    "Turtle Beach by Rex Resorts": {
+      "articles": [
+        "Articles/2026-11-30_Former-head-chef-wins-5-million-damages-against-Tobago-.md"
+      ]
+    },
+    "Scarborough General Hospital": {
+      "articles": [
+        "Articles/2026-11-30_Former-head-chef-wins-5-million-damages-against-Tobago-.md"
       ]
     }
   },
@@ -871,7 +909,8 @@
       "articles": [
         "Articles/2026-11-26_Enhancing-Maritime-Safety.md",
         "Articles/2026-11-27_Three-in-custody-for-Latonyas-murder.md",
-        "Articles/2026-11-27_Action-before-Grand-Theft-Auto.md"
+        "Articles/2026-11-27_Action-before-Grand-Theft-Auto.md",
+        "Articles/2026-11-30_Former-head-chef-wins-5-million-damages-against-Tobago-.md"
       ]
     },
     "Pigeon Point Heritage Park": {
@@ -929,7 +968,7 @@
         "Articles/2026-11-27_Three-in-custody-for-Latonyas-murder.md"
       ]
     },
-    "KingÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂs Bay": {
+    "KingÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂs Bay": {
       "articles": [
         "Articles/2026-11-27_Three-in-custody-for-Latonyas-murder.md"
       ]
@@ -954,12 +993,12 @@
         "Articles/2026-11-27_Action-before-Grand-Theft-Auto.md"
       ]
     },
-    "QueenÃÂ¢ÃÂÃÂs Park Savannah": {
+    "QueenÃÂÃÂ¢ÃÂÃÂÃÂÃÂs Park Savannah": {
       "articles": [
         "Articles/2026-11-27_Cross-Country-in-the-Spotlight.md"
       ]
     },
-    "QueenÃÂ¢ÃÂÃÂs Royal College": {
+    "QueenÃÂÃÂ¢ÃÂÃÂÃÂÃÂs Royal College": {
       "articles": [
         "Articles/2026-11-27_Cross-Country-in-the-Spotlight.md"
       ]
@@ -967,6 +1006,11 @@
     "Point Lisas": {
       "articles": [
         "Articles/2026-11-27_The-value-of-contractual-certainty.md"
+      ]
+    },
+    "Scarborough": {
+      "articles": [
+        "Articles/2026-11-30_Former-head-chef-wins-5-million-damages-against-Tobago-.md"
       ]
     }
   },
@@ -1071,7 +1115,8 @@
     "judiciary": {
       "articles": [
         "Articles/2026-11-24_State-faces-more-legal-action.md",
-        "Articles/2026-11-29_Troubling-silence-over-CCJ-review.md"
+        "Articles/2026-11-29_Troubling-silence-over-CCJ-review.md",
+        "Articles/2026-11-30_Former-head-chef-wins-5-million-damages-against-Tobago-.md"
       ]
     },
     "environment": {
@@ -1084,7 +1129,8 @@
       "articles": [
         "Articles/2026-11-25_Bridging-the-Cancer-Care-Gap.md",
         "Articles/2026-11-27_Race-baiting-distracts-from-real-issues.md",
-        "Articles/2026-11-29_Mammo-Lime.md"
+        "Articles/2026-11-29_Mammo-Lime.md",
+        "Articles/2026-11-30_Former-head-chef-wins-5-million-damages-against-Tobago-.md"
       ]
     },
     "disaster": {

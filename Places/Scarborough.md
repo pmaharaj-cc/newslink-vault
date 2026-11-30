@@ -7,4 +7,4 @@ name: "Scarborough"
 
 ## Articles
 
-- [[Articles/2026-10-29_Man-killed-by-police-had-stolen-TTPS-gun|Man killed by police had stolen TTPS gun]]
+- [[Articles/2026-11-30_Former-head-chef-wins-5-million-damages-against-Tobago-|Former head chef wins 5 million damages against Tobago ]]
