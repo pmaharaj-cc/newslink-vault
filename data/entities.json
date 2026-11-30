@@ -417,6 +417,15 @@
       "articles": [
         "Articles/2026-11-28_When-the-hammer-falls-let-it-fall-equally.md"
       ]
+    },
+    "Adrian Saunders": {
+      "roles": [
+        "Former President"
+      ],
+      "statuses": [],
+      "articles": [
+        "Articles/2026-11-29_Troubling-silence-over-CCJ-review.md"
+      ]
     }
   },
   "Orgs": {
@@ -447,7 +456,8 @@
     },
     "Caribbean Court of Justice": {
       "articles": [
-        "Articles/2026-11-22_Mottleys-ideas-feasible.md"
+        "Articles/2026-11-22_Mottleys-ideas-feasible.md",
+        "Articles/2026-11-29_Troubling-silence-over-CCJ-review.md"
       ]
     },
     "Central Statistical Office": {
@@ -463,7 +473,8 @@
     "Police": {
       "articles": [
         "Articles/2026-11-22_Maloney-residents-have-a-right-to-ask-questions.md",
-        "Articles/2026-11-26_14-nights-in-Maloney-what-did-we-get.md"
+        "Articles/2026-11-26_14-nights-in-Maloney-what-did-we-get.md",
+        "Articles/2026-11-29_Beyond-policing-addressing-the-roots-of-violence-in-TT.md"
       ]
     },
     "Trinidad Guardian": {
@@ -473,7 +484,8 @@
     },
     "Trinidad Express": {
       "articles": [
-        "Articles/2026-11-23_Killing-Ants-with-Sledgehammers.md"
+        "Articles/2026-11-23_Killing-Ants-with-Sledgehammers.md",
+        "Articles/2026-11-29_Troubling-silence-over-CCJ-review.md"
       ]
     },
     "Trinidad and Tobago Electricity Commission": {
@@ -627,7 +639,7 @@
         "Articles/2026-11-27_Action-before-Grand-Theft-Auto.md"
       ]
     },
-    "Trinidad and Tobago Federation of WomenÃÂ¢ÃÂÃÂs Institutes": {
+    "Trinidad and Tobago Federation of WomenÃÂÃÂ¢ÃÂÃÂÃÂÃÂs Institutes": {
       "articles": [
         "Articles/2026-11-27_Action-before-Grand-Theft-Auto.md"
       ]
@@ -637,7 +649,7 @@
         "Articles/2026-11-27_Action-before-Grand-Theft-Auto.md"
       ]
     },
-    "All SaintsÃÂ¢ÃÂÃÂ Anglican Church": {
+    "All SaintsÃÂÃÂ¢ÃÂÃÂÃÂÃÂ Anglican Church": {
       "articles": [
         "Articles/2026-11-27_Action-before-Grand-Theft-Auto.md"
       ]
@@ -677,9 +689,24 @@
         "Articles/2026-11-28_Gate-rollback.md"
       ]
     },
-    "Joint Select Committee on Social Services & Public Administration—Tertiary Education": {
+    "Joint Select Committee on Social Services & Public AdministrationâTertiary Education": {
       "articles": [
         "Articles/2026-11-28_Gate-rollback.md"
+      ]
+    },
+    "Regional Judicial and Legal Services Commission": {
+      "articles": [
+        "Articles/2026-11-29_Troubling-silence-over-CCJ-review.md"
+      ]
+    },
+    "Sunday Express": {
+      "articles": [
+        "Articles/2026-11-29_Troubling-silence-over-CCJ-review.md"
+      ]
+    },
+    "Caribbean Community (CARICOM)": {
+      "articles": [
+        "Articles/2026-11-29_Troubling-silence-over-CCJ-review.md"
       ]
     }
   },
@@ -712,7 +739,8 @@
     },
     "Caribbean": {
       "articles": [
-        "Articles/2026-11-22_Mottleys-ideas-feasible.md"
+        "Articles/2026-11-22_Mottleys-ideas-feasible.md",
+        "Articles/2026-11-29_Troubling-silence-over-CCJ-review.md"
       ]
     },
     "European Union": {
@@ -751,7 +779,8 @@
         "Articles/2026-11-27_Race-baiting-distracts-from-real-issues.md",
         "Articles/2026-11-27_Action-before-Grand-Theft-Auto.md",
         "Articles/2026-11-28_When-the-hammer-falls-let-it-fall-equally.md",
-        "Articles/2026-11-28_Gate-rollback.md"
+        "Articles/2026-11-28_Gate-rollback.md",
+        "Articles/2026-11-29_Beyond-policing-addressing-the-roots-of-violence-in-TT.md"
       ]
     },
     "Maloney Gardens": {
@@ -900,7 +929,7 @@
         "Articles/2026-11-27_Three-in-custody-for-Latonyas-murder.md"
       ]
     },
-    "KingÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂs Bay": {
+    "KingÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂs Bay": {
       "articles": [
         "Articles/2026-11-27_Three-in-custody-for-Latonyas-murder.md"
       ]
@@ -925,12 +954,12 @@
         "Articles/2026-11-27_Action-before-Grand-Theft-Auto.md"
       ]
     },
-    "QueenÃ¢ÂÂs Park Savannah": {
+    "QueenÃÂ¢ÃÂÃÂs Park Savannah": {
       "articles": [
         "Articles/2026-11-27_Cross-Country-in-the-Spotlight.md"
       ]
     },
-    "QueenÃ¢ÂÂs Royal College": {
+    "QueenÃÂ¢ÃÂÃÂs Royal College": {
       "articles": [
         "Articles/2026-11-27_Cross-Country-in-the-Spotlight.md"
       ]
@@ -959,7 +988,9 @@
         "Articles/2026-11-27_Presidents-private-travel-cost-police-nearly-9m.md",
         "Articles/2026-11-27_Race-baiting-distracts-from-real-issues.md",
         "Articles/2026-11-28_When-the-hammer-falls-let-it-fall-equally.md",
-        "Articles/2026-11-28_Gate-rollback.md"
+        "Articles/2026-11-28_Gate-rollback.md",
+        "Articles/2026-11-29_Troubling-silence-over-CCJ-review.md",
+        "Articles/2026-11-29_Beyond-policing-addressing-the-roots-of-violence-in-TT.md"
       ]
     },
     "foreign-affairs": {
@@ -971,7 +1002,8 @@
       "articles": [
         "Articles/2026-11-22_Powder-Keg-System.md",
         "Articles/2026-11-25_Historic-Calypso-Monarch-Delamo-dies-after-stroke.md",
-        "Articles/2026-11-27_Action-before-Grand-Theft-Auto.md"
+        "Articles/2026-11-27_Action-before-Grand-Theft-Auto.md",
+        "Articles/2026-11-29_Mammo-Lime.md"
       ]
     },
     "economy": {
@@ -999,7 +1031,9 @@
         "Articles/2026-11-26_Morvant-water-crisis-deepening.md",
         "Articles/2026-11-27_Race-baiting-distracts-from-real-issues.md",
         "Articles/2026-11-27_Action-before-Grand-Theft-Auto.md",
-        "Articles/2026-11-28_Gate-rollback.md"
+        "Articles/2026-11-28_Gate-rollback.md",
+        "Articles/2026-11-29_Mammo-Lime.md",
+        "Articles/2026-11-29_Beyond-policing-addressing-the-roots-of-violence-in-TT.md"
       ]
     },
     "crime": {
@@ -1011,7 +1045,8 @@
         "Articles/2026-11-26_Failure-of-Justice-for-Women-Facing-Abuse.md",
         "Articles/2026-11-26_14-nights-in-Maloney-what-did-we-get.md",
         "Articles/2026-11-27_Three-in-custody-for-Latonyas-murder.md",
-        "Articles/2026-11-27_Race-baiting-distracts-from-real-issues.md"
+        "Articles/2026-11-27_Race-baiting-distracts-from-real-issues.md",
+        "Articles/2026-11-29_Beyond-policing-addressing-the-roots-of-violence-in-TT.md"
       ]
     },
     "housing": {
@@ -1035,7 +1070,8 @@
     },
     "judiciary": {
       "articles": [
-        "Articles/2026-11-24_State-faces-more-legal-action.md"
+        "Articles/2026-11-24_State-faces-more-legal-action.md",
+        "Articles/2026-11-29_Troubling-silence-over-CCJ-review.md"
       ]
     },
     "environment": {
@@ -1047,7 +1083,8 @@
     "health": {
       "articles": [
         "Articles/2026-11-25_Bridging-the-Cancer-Care-Gap.md",
-        "Articles/2026-11-27_Race-baiting-distracts-from-real-issues.md"
+        "Articles/2026-11-27_Race-baiting-distracts-from-real-issues.md",
+        "Articles/2026-11-29_Mammo-Lime.md"
       ]
     },
     "disaster": {
@@ -1060,7 +1097,8 @@
         "Articles/2026-11-27_Presidents-private-travel-cost-police-nearly-9m.md",
         "Articles/2026-11-27_Race-baiting-distracts-from-real-issues.md",
         "Articles/2026-11-28_When-the-hammer-falls-let-it-fall-equally.md",
-        "Articles/2026-11-28_Gate-rollback.md"
+        "Articles/2026-11-28_Gate-rollback.md",
+        "Articles/2026-11-29_Troubling-silence-over-CCJ-review.md"
       ]
     },
     "education": {
@@ -1115,6 +1153,11 @@
     "Scarlet Benois-Selman": {
       "articles": [
         "Articles/2026-11-28_When-the-hammer-falls-let-it-fall-equally.md"
+      ]
+    },
+    "Joanne F Paul": {
+      "articles": [
+        "Articles/2026-11-29_Mammo-Lime.md"
       ]
     }
   }
