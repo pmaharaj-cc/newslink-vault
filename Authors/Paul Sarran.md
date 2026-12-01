@@ -7,4 +7,4 @@ name: "Paul Sarran"
 
 ## Articles
 
-- [[Articles/2026-09-13_Bring-fresh-ideas-for-education|Bring fresh ideas for education]]
+- [[Articles/2026-11-30_Parents-share-responsibility-for-school-conduct|Parents share responsibility for school conduct]]

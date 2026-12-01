@@ -19,3 +19,4 @@ name: "social"
 - [[Articles/2026-11-29_Mammo-Lime|Mammo Lime]]
 - [[Articles/2026-11-29_Beyond-policing-addressing-the-roots-of-violence-in-TT|Beyond policing addressing the roots of violence in TT]]
 - [[Articles/2026-11-30_Putting-onus-on-the-parent|Putting onus on the parent]]
+- [[Articles/2026-11-30_Parents-share-responsibility-for-school-conduct|Parents share responsibility for school conduct]]

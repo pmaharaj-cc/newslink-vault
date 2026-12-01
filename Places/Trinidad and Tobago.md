@@ -27,3 +27,4 @@ name: "Trinidad and Tobago"
 - [[Articles/2026-11-30_The-Illusion-of-Meritocracy|The Illusion of Meritocracy]]
 - [[Articles/2026-11-30_Money-follows-money|Money follows money]]
 - [[Articles/2026-11-30_Putting-onus-on-the-parent|Putting onus on the parent]]
+- [[Articles/2026-11-30_Parents-share-responsibility-for-school-conduct|Parents share responsibility for school conduct]]
