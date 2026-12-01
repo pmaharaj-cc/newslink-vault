@@ -25,3 +25,6 @@ name: "government"
 - [[Articles/2026-11-28_Gate-rollback|Gate rollback]]
 - [[Articles/2026-11-29_Troubling-silence-over-CCJ-review|Troubling silence over CCJ review]]
 - [[Articles/2026-11-29_Beyond-policing-addressing-the-roots-of-violence-in-TT|Beyond policing addressing the roots of violence in TT]]
+- [[Articles/2026-11-30_Is-banning-the-scrap-metal-industry-good-governance|Is banning the scrap metal industry good governance]]
+- [[Articles/2026-11-30_The-Illusion-of-Meritocracy|The Illusion of Meritocracy]]
+- [[Articles/2026-11-30_Money-follows-money|Money follows money]]

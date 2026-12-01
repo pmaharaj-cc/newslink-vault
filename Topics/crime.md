@@ -16,3 +16,4 @@ name: "crime"
 - [[Articles/2026-11-27_Three-in-custody-for-Latonyas-murder|Three in custody for Latonyas murder]]
 - [[Articles/2026-11-27_Race-baiting-distracts-from-real-issues|Race baiting distracts from real issues]]
 - [[Articles/2026-11-29_Beyond-policing-addressing-the-roots-of-violence-in-TT|Beyond policing addressing the roots of violence in TT]]
+- [[Articles/2026-11-30_Is-banning-the-scrap-metal-industry-good-governance|Is banning the scrap metal industry good governance]]

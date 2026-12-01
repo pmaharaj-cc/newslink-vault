@@ -18,3 +18,5 @@ name: "economy"
 - [[Articles/2026-11-27_The-value-of-contractual-certainty|The value of contractual certainty]]
 - [[Articles/2026-11-28_When-the-hammer-falls-let-it-fall-equally|When the hammer falls let it fall equally]]
 - [[Articles/2026-11-28_Gate-rollback|Gate rollback]]
+- [[Articles/2026-11-30_Is-banning-the-scrap-metal-industry-good-governance|Is banning the scrap metal industry good governance]]
+- [[Articles/2026-11-30_Money-follows-money|Money follows money]]

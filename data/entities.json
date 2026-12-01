@@ -492,7 +492,8 @@
       "articles": [
         "Articles/2026-11-22_Maloney-residents-have-a-right-to-ask-questions.md",
         "Articles/2026-11-26_14-nights-in-Maloney-what-did-we-get.md",
-        "Articles/2026-11-29_Beyond-policing-addressing-the-roots-of-violence-in-TT.md"
+        "Articles/2026-11-29_Beyond-policing-addressing-the-roots-of-violence-in-TT.md",
+        "Articles/2026-11-30_Is-banning-the-scrap-metal-industry-good-governance.md"
       ]
     },
     "Trinidad Guardian": {
@@ -657,7 +658,7 @@
         "Articles/2026-11-27_Action-before-Grand-Theft-Auto.md"
       ]
     },
-    "Trinidad and Tobago Federation of WomenÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂs Institutes": {
+    "Trinidad and Tobago Federation of WomenÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂs Institutes": {
       "articles": [
         "Articles/2026-11-27_Action-before-Grand-Theft-Auto.md"
       ]
@@ -667,7 +668,7 @@
         "Articles/2026-11-27_Action-before-Grand-Theft-Auto.md"
       ]
     },
-    "All SaintsÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ Anglican Church": {
+    "All SaintsÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ Anglican Church": {
       "articles": [
         "Articles/2026-11-27_Action-before-Grand-Theft-Auto.md"
       ]
@@ -707,7 +708,7 @@
         "Articles/2026-11-28_Gate-rollback.md"
       ]
     },
-    "Joint Select Committee on Social Services & Public AdministrationÃ¢ÂÂTertiary Education": {
+    "Joint Select Committee on Social Services & Public AdministrationÃÂ¢ÃÂÃÂTertiary Education": {
       "articles": [
         "Articles/2026-11-28_Gate-rollback.md"
       ]
@@ -745,6 +746,16 @@
     "Scarborough General Hospital": {
       "articles": [
         "Articles/2026-11-30_Former-head-chef-wins-5-million-damages-against-Tobago-.md"
+      ]
+    },
+    "Trinidad and Tobago Government": {
+      "articles": [
+        "Articles/2026-11-30_Is-banning-the-scrap-metal-industry-good-governance.md"
+      ]
+    },
+    "Public Service Commission": {
+      "articles": [
+        "Articles/2026-11-30_The-Illusion-of-Meritocracy.md"
       ]
     }
   },
@@ -818,7 +829,10 @@
         "Articles/2026-11-27_Action-before-Grand-Theft-Auto.md",
         "Articles/2026-11-28_When-the-hammer-falls-let-it-fall-equally.md",
         "Articles/2026-11-28_Gate-rollback.md",
-        "Articles/2026-11-29_Beyond-policing-addressing-the-roots-of-violence-in-TT.md"
+        "Articles/2026-11-29_Beyond-policing-addressing-the-roots-of-violence-in-TT.md",
+        "Articles/2026-11-30_Is-banning-the-scrap-metal-industry-good-governance.md",
+        "Articles/2026-11-30_The-Illusion-of-Meritocracy.md",
+        "Articles/2026-11-30_Money-follows-money.md"
       ]
     },
     "Maloney Gardens": {
@@ -968,7 +982,7 @@
         "Articles/2026-11-27_Three-in-custody-for-Latonyas-murder.md"
       ]
     },
-    "KingÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂs Bay": {
+    "KingÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂs Bay": {
       "articles": [
         "Articles/2026-11-27_Three-in-custody-for-Latonyas-murder.md"
       ]
@@ -993,12 +1007,12 @@
         "Articles/2026-11-27_Action-before-Grand-Theft-Auto.md"
       ]
     },
-    "QueenÃÂÃÂ¢ÃÂÃÂÃÂÃÂs Park Savannah": {
+    "QueenÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂs Park Savannah": {
       "articles": [
         "Articles/2026-11-27_Cross-Country-in-the-Spotlight.md"
       ]
     },
-    "QueenÃÂÃÂ¢ÃÂÃÂÃÂÃÂs Royal College": {
+    "QueenÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂs Royal College": {
       "articles": [
         "Articles/2026-11-27_Cross-Country-in-the-Spotlight.md"
       ]
@@ -1034,7 +1048,10 @@
         "Articles/2026-11-28_When-the-hammer-falls-let-it-fall-equally.md",
         "Articles/2026-11-28_Gate-rollback.md",
         "Articles/2026-11-29_Troubling-silence-over-CCJ-review.md",
-        "Articles/2026-11-29_Beyond-policing-addressing-the-roots-of-violence-in-TT.md"
+        "Articles/2026-11-29_Beyond-policing-addressing-the-roots-of-violence-in-TT.md",
+        "Articles/2026-11-30_Is-banning-the-scrap-metal-industry-good-governance.md",
+        "Articles/2026-11-30_The-Illusion-of-Meritocracy.md",
+        "Articles/2026-11-30_Money-follows-money.md"
       ]
     },
     "foreign-affairs": {
@@ -1062,7 +1079,9 @@
         "Articles/2026-11-27_Race-baiting-distracts-from-real-issues.md",
         "Articles/2026-11-27_The-value-of-contractual-certainty.md",
         "Articles/2026-11-28_When-the-hammer-falls-let-it-fall-equally.md",
-        "Articles/2026-11-28_Gate-rollback.md"
+        "Articles/2026-11-28_Gate-rollback.md",
+        "Articles/2026-11-30_Is-banning-the-scrap-metal-industry-good-governance.md",
+        "Articles/2026-11-30_Money-follows-money.md"
       ]
     },
     "social": {
@@ -1090,7 +1109,8 @@
         "Articles/2026-11-26_14-nights-in-Maloney-what-did-we-get.md",
         "Articles/2026-11-27_Three-in-custody-for-Latonyas-murder.md",
         "Articles/2026-11-27_Race-baiting-distracts-from-real-issues.md",
-        "Articles/2026-11-29_Beyond-policing-addressing-the-roots-of-violence-in-TT.md"
+        "Articles/2026-11-29_Beyond-policing-addressing-the-roots-of-violence-in-TT.md",
+        "Articles/2026-11-30_Is-banning-the-scrap-metal-industry-good-governance.md"
       ]
     },
     "housing": {
@@ -1103,7 +1123,8 @@
       "articles": [
         "Articles/2026-11-23_The-Menace-That-Is-Metal-Theft.md",
         "Articles/2026-11-26_Morvant-water-crisis-deepening.md",
-        "Articles/2026-11-27_Race-baiting-distracts-from-real-issues.md"
+        "Articles/2026-11-27_Race-baiting-distracts-from-real-issues.md",
+        "Articles/2026-11-30_Is-banning-the-scrap-metal-industry-good-governance.md"
       ]
     },
     "energy": {
@@ -1144,7 +1165,9 @@
         "Articles/2026-11-27_Race-baiting-distracts-from-real-issues.md",
         "Articles/2026-11-28_When-the-hammer-falls-let-it-fall-equally.md",
         "Articles/2026-11-28_Gate-rollback.md",
-        "Articles/2026-11-29_Troubling-silence-over-CCJ-review.md"
+        "Articles/2026-11-29_Troubling-silence-over-CCJ-review.md",
+        "Articles/2026-11-30_The-Illusion-of-Meritocracy.md",
+        "Articles/2026-11-30_Money-follows-money.md"
       ]
     },
     "education": {
@@ -1204,6 +1227,11 @@
     "Joanne F Paul": {
       "articles": [
         "Articles/2026-11-29_Mammo-Lime.md"
+      ]
+    },
+    "Lester Philip": {
+      "articles": [
+        "Articles/2026-11-30_Is-banning-the-scrap-metal-industry-good-governance.md"
       ]
     }
   }
