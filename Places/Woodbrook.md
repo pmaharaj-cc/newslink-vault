@@ -7,4 +7,4 @@ name: "Woodbrook"
 
 ## Articles
 
-- [[Articles/2026-07-18_Woman-to-get-103000-in-police-assault-case|Woman to get 103000 in police assault case]]
+- [[Articles/2026-12-01_3-Killed-in-Sangre-Grande-Arima-and-Woodbrook-Shootings|3 Killed in Sangre Grande Arima and Woodbrook Shootings]]
