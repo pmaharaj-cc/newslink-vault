@@ -1,16 +1,15 @@
 ---
 type: person
 name: "Saira Lakhan"
-roles: []
+roles: [Attorney]
 legal_statuses: []
-tags: ["person"]
+tags: []
 ---
 
 # Saira Lakhan
 
-**Known roles:** Unknown
-
+**Known roles:** Attorney
 
 ## Articles
 
-- [[Articles/2026-05-18_New-attorneys-could-ease-staffing-shortages-says-Lakhan|New attorneys could ease staffing shortages, says Lakhan]]
+- [[Articles/2026-11-30_Putting-onus-on-the-parent|Putting onus on the parent]]

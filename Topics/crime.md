@@ -17,3 +17,4 @@ name: "crime"
 - [[Articles/2026-11-27_Race-baiting-distracts-from-real-issues|Race baiting distracts from real issues]]
 - [[Articles/2026-11-29_Beyond-policing-addressing-the-roots-of-violence-in-TT|Beyond policing addressing the roots of violence in TT]]
 - [[Articles/2026-11-30_Is-banning-the-scrap-metal-industry-good-governance|Is banning the scrap metal industry good governance]]
+- [[Articles/2026-11-30_Putting-onus-on-the-parent|Putting onus on the parent]]

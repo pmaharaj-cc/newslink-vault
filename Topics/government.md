@@ -28,3 +28,4 @@ name: "government"
 - [[Articles/2026-11-30_Is-banning-the-scrap-metal-industry-good-governance|Is banning the scrap metal industry good governance]]
 - [[Articles/2026-11-30_The-Illusion-of-Meritocracy|The Illusion of Meritocracy]]
 - [[Articles/2026-11-30_Money-follows-money|Money follows money]]
+- [[Articles/2026-11-30_Putting-onus-on-the-parent|Putting onus on the parent]]
