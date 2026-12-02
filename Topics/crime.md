@@ -20,3 +20,4 @@ name: "crime"
 - [[Articles/2026-11-30_Putting-onus-on-the-parent|Putting onus on the parent]]
 - [[Articles/2026-12-01_3-Killed-in-Sangre-Grande-Arima-and-Woodbrook-Shootings|3 Killed in Sangre Grande Arima and Woodbrook Shootings]]
 - [[Articles/2026-12-02_Missing-Couva-pensioner-found-dead|Missing Couva pensioner found dead]]
+- [[Articles/2026-12-02_Labourer-executed-in-Ste-Madeleine|Labourer executed in Ste Madeleine]]

@@ -7,4 +7,4 @@ name: "Ste Madeleine"
 
 ## Articles
 
-- [[Articles/2026-11-20_Boss-Doubles-hit-by-armed-robbers|Boss Doubles hit by armed robbers]]
+- [[Articles/2026-12-02_Labourer-executed-in-Ste-Madeleine|Labourer executed in Ste Madeleine]]
