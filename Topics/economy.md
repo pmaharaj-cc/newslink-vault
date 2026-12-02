@@ -21,3 +21,4 @@ name: "economy"
 - [[Articles/2026-11-30_Is-banning-the-scrap-metal-industry-good-governance|Is banning the scrap metal industry good governance]]
 - [[Articles/2026-11-30_Money-follows-money|Money follows money]]
 - [[Articles/2026-12-01_Christmas-Sweet-Potato-Turkey-Sausage-Breakfast-Skillet|Christmas Sweet Potato Turkey Sausage Breakfast Skillet]]
+- [[Articles/2026-12-02_Hyatt-Lime-2027-sells-out-two-months-before-event|Hyatt Lime 2027 sells out two months before event]]
