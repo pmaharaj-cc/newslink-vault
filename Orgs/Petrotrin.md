@@ -1,0 +1,10 @@
+---
+type: organization
+name: "Petrotrin"
+---
+
+# Petrotrin
+
+## Articles
+
+- [[Articles/2026-12-03_Privy-Council-dismisses-OWTU-appeal-in-Petrotrin-restru|Privy Council dismisses OWTU appeal in Petrotrin restru]]

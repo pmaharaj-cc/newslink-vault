@@ -7,4 +7,4 @@ name: "Cocoyea"
 
 ## Articles
 
-- [[Articles/2026-11-20_Boss-Doubles-hit-by-armed-robbers|Boss Doubles hit by armed robbers]]
+- [[Articles/2026-12-03_Cops-kill-two-more-in-Couva-San-Fernando-deaths-at-52|Cops kill two more in Couva San Fernando deaths at 52]]

@@ -31,3 +31,4 @@ name: "government"
 - [[Articles/2026-11-30_Putting-onus-on-the-parent|Putting onus on the parent]]
 - [[Articles/2026-11-30_Parents-share-responsibility-for-school-conduct|Parents share responsibility for school conduct]]
 - [[Articles/2026-12-02_Protest-scrapped-after-no-police-permission|Protest scrapped after no police permission]]
+- [[Articles/2026-12-03_Privy-Council-dismisses-OWTU-appeal-in-Petrotrin-restru|Privy Council dismisses OWTU appeal in Petrotrin restru]]

@@ -21,3 +21,4 @@ name: "crime"
 - [[Articles/2026-12-01_3-Killed-in-Sangre-Grande-Arima-and-Woodbrook-Shootings|3 Killed in Sangre Grande Arima and Woodbrook Shootings]]
 - [[Articles/2026-12-02_Missing-Couva-pensioner-found-dead|Missing Couva pensioner found dead]]
 - [[Articles/2026-12-02_Labourer-executed-in-Ste-Madeleine|Labourer executed in Ste Madeleine]]
+- [[Articles/2026-12-03_Cops-kill-two-more-in-Couva-San-Fernando-deaths-at-52|Cops kill two more in Couva San Fernando deaths at 52]]

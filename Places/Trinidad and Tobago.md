@@ -30,3 +30,4 @@ name: "Trinidad and Tobago"
 - [[Articles/2026-11-30_Parents-share-responsibility-for-school-conduct|Parents share responsibility for school conduct]]
 - [[Articles/2026-12-01_Christmas-Sweet-Potato-Turkey-Sausage-Breakfast-Skillet|Christmas Sweet Potato Turkey Sausage Breakfast Skillet]]
 - [[Articles/2026-12-02_Explosions-as-massive-fire-engulfs-Freeport-business|Explosions as massive fire engulfs Freeport business]]
+- [[Articles/2026-12-03_Privy-Council-dismisses-OWTU-appeal-in-Petrotrin-restru|Privy Council dismisses OWTU appeal in Petrotrin restru]]
