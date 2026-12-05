@@ -23,3 +23,4 @@ name: "economy"
 - [[Articles/2026-12-01_Christmas-Sweet-Potato-Turkey-Sausage-Breakfast-Skillet|Christmas Sweet Potato Turkey Sausage Breakfast Skillet]]
 - [[Articles/2026-12-02_Hyatt-Lime-2027-sells-out-two-months-before-event|Hyatt Lime 2027 sells out two months before event]]
 - [[Articles/2026-12-03_Privy-Council-dismisses-OWTU-appeal-in-Petrotrin-restru|Privy Council dismisses OWTU appeal in Petrotrin restru]]
+- [[Articles/2026-12-04_Tatil-Colfire-get-green-light-for-amalgamation|Tatil Colfire get green light for amalgamation]]
