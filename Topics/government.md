@@ -32,3 +32,5 @@ name: "government"
 - [[Articles/2026-11-30_Parents-share-responsibility-for-school-conduct|Parents share responsibility for school conduct]]
 - [[Articles/2026-12-02_Protest-scrapped-after-no-police-permission|Protest scrapped after no police permission]]
 - [[Articles/2026-12-03_Privy-Council-dismisses-OWTU-appeal-in-Petrotrin-restru|Privy Council dismisses OWTU appeal in Petrotrin restru]]
+- [[Articles/2026-12-05_Parental-Responsibility-What-About-State-Responsibility|Parental Responsibility What About State Responsibility]]
+- [[Articles/2026-12-05_When-the-fine-comes-home-who-pays|When the fine comes home who pays]]

@@ -7,4 +7,4 @@ name: "Robert Le Hunte"
 
 ## Articles
 
-- [[Articles/2026-11-14_You-do-not-get-what-you-deserve-you-get-what-you-fight-|You do not get what you deserve you get what you fight ]]
+- [[Articles/2026-12-05_Parental-Responsibility-What-About-State-Responsibility|Parental Responsibility What About State Responsibility]]

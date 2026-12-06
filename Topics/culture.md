@@ -15,3 +15,4 @@ name: "culture"
 - [[Articles/2026-12-02_Hyatt-Lime-2027-sells-out-two-months-before-event|Hyatt Lime 2027 sells out two months before event]]
 - [[Articles/2026-12-04_Follow-the-Flavour-Ginger|Follow the Flavour Ginger]]
 - [[Articles/2026-12-04_Keshorn-A-priceless-gift|Keshorn A priceless gift]]
+- [[Articles/2026-12-05_Newly-released-Boodhoo-books-among-bestsellers|Newly released Boodhoo books among bestsellers]]

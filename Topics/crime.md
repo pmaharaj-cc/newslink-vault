@@ -22,3 +22,4 @@ name: "crime"
 - [[Articles/2026-12-02_Missing-Couva-pensioner-found-dead|Missing Couva pensioner found dead]]
 - [[Articles/2026-12-02_Labourer-executed-in-Ste-Madeleine|Labourer executed in Ste Madeleine]]
 - [[Articles/2026-12-03_Cops-kill-two-more-in-Couva-San-Fernando-deaths-at-52|Cops kill two more in Couva San Fernando deaths at 52]]
+- [[Articles/2026-12-05_Parental-Responsibility-What-About-State-Responsibility|Parental Responsibility What About State Responsibility]]
