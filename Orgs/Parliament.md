@@ -7,4 +7,4 @@ name: "Parliament"
 
 ## Articles
 
-- [[Articles/2026-11-30_Parents-share-responsibility-for-school-conduct|Parents share responsibility for school conduct]]
+- [[Articles/2026-12-06_Petrotrin-welcomes-plan-to-give-workers-a-voice-before-|Petrotrin welcomes plan to give workers a voice before ]]
