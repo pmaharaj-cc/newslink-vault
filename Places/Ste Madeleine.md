@@ -7,4 +7,4 @@ name: "Ste Madeleine"
 
 ## Articles
 
-- [[Articles/2026-12-02_Labourer-executed-in-Ste-Madeleine|Labourer executed in Ste Madeleine]]
+- [[Articles/2026-12-07_Police-shooting-victim-lost-wife-17monthold-daughter-in|Police shooting victim lost wife 17monthold daughter in]]

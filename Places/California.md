@@ -7,4 +7,4 @@ name: "California"
 
 ## Articles
 
-- [[Articles/2026-12-02_Missing-Couva-pensioner-found-dead|Missing Couva pensioner found dead]]
+- [[Articles/2026-12-07_Police-shooting-victim-lost-wife-17monthold-daughter-in|Police shooting victim lost wife 17monthold daughter in]]

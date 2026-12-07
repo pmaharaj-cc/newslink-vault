@@ -45,10 +45,71 @@
       "articles": [
         "Articles/2026-12-06_Presidents-medal-winner-dies-in-accident.md"
       ]
+    },
+    "Akiel Bereton": {
+      "roles": [
+        "Civilian"
+      ],
+      "statuses": [],
+      "articles": [
+        "Articles/2026-12-07_Police-shooting-victim-lost-wife-17monthold-daughter-in.md"
+      ]
+    },
+    "Nova": {
+      "roles": [
+        "Child"
+      ],
+      "statuses": [],
+      "articles": [
+        "Articles/2026-12-07_Police-shooting-victim-lost-wife-17monthold-daughter-in.md"
+      ]
+    },
+    "Sashell Elliot": {
+      "roles": [
+        "Civilian"
+      ],
+      "statuses": [],
+      "articles": [
+        "Articles/2026-12-07_Police-shooting-victim-lost-wife-17monthold-daughter-in.md"
+      ]
+    },
+    "Cleon Teesdale": {
+      "roles": [
+        "Suspect"
+      ],
+      "statuses": [
+        {
+          "status": "charged",
+          "article": "Articles/2026-12-07_Police-shooting-victim-lost-wife-17monthold-daughter-in.md",
+          "title": "Police shooting victim lost wife, 17‑month‑old daughter in 2022 attack",
+          "date": "2026-12-07"
+        }
+      ],
+      "articles": [
+        "Articles/2026-12-07_Police-shooting-victim-lost-wife-17monthold-daughter-in.md"
+      ]
+    },
+    "Tafari Malachi Zion": {
+      "roles": [
+        "Civilian"
+      ],
+      "statuses": [],
+      "articles": [
+        "Articles/2026-12-07_Police-shooting-victim-lost-wife-17monthold-daughter-in.md"
+      ]
+    },
+    "Jerard Cabby": {
+      "roles": [
+        "Civilian"
+      ],
+      "statuses": [],
+      "articles": [
+        "Articles/2026-12-07_Police-shooting-victim-lost-wife-17monthold-daughter-in.md"
+      ]
     }
   },
   "Orgs": {
-    "Full Gospel Businessmenâs Fellowship International": {
+    "Full Gospel BusinessmenÃ¢ÂÂs Fellowship International": {
       "articles": [
         "Articles/2026-12-06_School-success-goes-beyond-boards.md"
       ]
@@ -73,7 +134,7 @@
         "Articles/2026-12-06_Petrotrin-welcomes-plan-to-give-workers-a-voice-before-.md"
       ]
     },
-    "Oilfield Workers’ Trade Union": {
+    "Oilfield Workersâ Trade Union": {
       "articles": [
         "Articles/2026-12-06_Petrotrin-welcomes-plan-to-give-workers-a-voice-before-.md"
       ]
@@ -93,22 +154,22 @@
         "Articles/2026-12-06_Petrotrin-welcomes-plan-to-give-workers-a-voice-before-.md"
       ]
     },
-    "Curaçao Police Force": {
+    "CuraÃ§ao Police Force": {
       "articles": [
         "Articles/2026-12-06_Presidents-medal-winner-dies-in-accident.md"
       ]
     },
-    "Curaçao Medical Centre": {
+    "CuraÃ§ao Medical Centre": {
       "articles": [
         "Articles/2026-12-06_Presidents-medal-winner-dies-in-accident.md"
       ]
     },
-    "Lakshmi Girls’ Hindu College": {
+    "Lakshmi Girlsâ Hindu College": {
       "articles": [
         "Articles/2026-12-06_Presidents-medal-winner-dies-in-accident.md"
       ]
     },
-    "St Joseph’s Convent": {
+    "St Josephâs Convent": {
       "articles": [
         "Articles/2026-12-06_Presidents-medal-winner-dies-in-accident.md"
       ]
@@ -116,6 +177,16 @@
     "Tourist Police (Politur)": {
       "articles": [
         "Articles/2026-12-06_Presidents-medal-winner-dies-in-accident.md"
+      ]
+    },
+    "Princes Town Health Facility": {
+      "articles": [
+        "Articles/2026-12-07_Police-shooting-victim-lost-wife-17monthold-daughter-in.md"
+      ]
+    },
+    "Police": {
+      "articles": [
+        "Articles/2026-12-07_Police-shooting-victim-lost-wife-17monthold-daughter-in.md"
       ]
     }
   },
@@ -131,19 +202,69 @@
         "Articles/2026-12-06_Petrotrin-welcomes-plan-to-give-workers-a-voice-before-.md"
       ]
     },
-    "Curaçao": {
+    "CuraÃ§ao": {
       "articles": [
         "Articles/2026-12-06_Presidents-medal-winner-dies-in-accident.md"
       ]
     },
-    "Vlak­te di San Pedro": {
+    "VlakÂ­te di San Pedro": {
       "articles": [
         "Articles/2026-12-06_Presidents-medal-winner-dies-in-accident.md"
       ]
     },
-    "Cha­guanas": {
+    "ChaÂ­guanas": {
       "articles": [
         "Articles/2026-12-06_Presidents-medal-winner-dies-in-accident.md"
+      ]
+    },
+    "Moruga": {
+      "articles": [
+        "Articles/2026-12-07_Police-shooting-victim-lost-wife-17monthold-daughter-in.md"
+      ]
+    },
+    "St Mary's Village": {
+      "articles": [
+        "Articles/2026-12-07_Police-shooting-victim-lost-wife-17monthold-daughter-in.md"
+      ]
+    },
+    "Fort George": {
+      "articles": [
+        "Articles/2026-12-07_Police-shooting-victim-lost-wife-17monthold-daughter-in.md"
+      ]
+    },
+    "Indian Walk": {
+      "articles": [
+        "Articles/2026-12-07_Police-shooting-victim-lost-wife-17monthold-daughter-in.md"
+      ]
+    },
+    "Princes Town": {
+      "articles": [
+        "Articles/2026-12-07_Police-shooting-victim-lost-wife-17monthold-daughter-in.md"
+      ]
+    },
+    "Pleasantville": {
+      "articles": [
+        "Articles/2026-12-07_Police-shooting-victim-lost-wife-17monthold-daughter-in.md"
+      ]
+    },
+    "Ste Madeleine": {
+      "articles": [
+        "Articles/2026-12-07_Police-shooting-victim-lost-wife-17monthold-daughter-in.md"
+      ]
+    },
+    "Couva": {
+      "articles": [
+        "Articles/2026-12-07_Police-shooting-victim-lost-wife-17monthold-daughter-in.md"
+      ]
+    },
+    "Rivulet Road": {
+      "articles": [
+        "Articles/2026-12-07_Police-shooting-victim-lost-wife-17monthold-daughter-in.md"
+      ]
+    },
+    "California": {
+      "articles": [
+        "Articles/2026-12-07_Police-shooting-victim-lost-wife-17monthold-daughter-in.md"
       ]
     }
   },
@@ -178,6 +299,11 @@
     "health": {
       "articles": [
         "Articles/2026-12-06_Presidents-medal-winner-dies-in-accident.md"
+      ]
+    },
+    "crime": {
+      "articles": [
+        "Articles/2026-12-07_Police-shooting-victim-lost-wife-17monthold-daughter-in.md"
       ]
     }
   },

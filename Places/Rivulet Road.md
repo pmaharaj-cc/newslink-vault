@@ -7,4 +7,4 @@ name: "Rivulet Road"
 
 ## Articles
 
-- [[Articles/2026-12-03_Cops-kill-two-more-in-Couva-San-Fernando-deaths-at-52|Cops kill two more in Couva San Fernando deaths at 52]]
+- [[Articles/2026-12-07_Police-shooting-victim-lost-wife-17monthold-daughter-in|Police shooting victim lost wife 17monthold daughter in]]
