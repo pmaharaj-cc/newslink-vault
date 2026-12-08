@@ -7,5 +7,4 @@ name: "Barbados"
 
 ## Articles
 
-- [[Articles/2026-11-22_Mottleys-ideas-feasible|Mottleys ideas feasible]]
-- [[Articles/2026-12-05_Newly-released-Boodhoo-books-among-bestsellers|Newly released Boodhoo books among bestsellers]]
+- [[Articles/2026-12-07_Unilever-Caribbean-nine-month-profit-rises-575-to-356m|Unilever Caribbean nine month profit rises 575 to 356m]]
