@@ -81,7 +81,7 @@
         {
           "status": "charged",
           "article": "Articles/2026-12-07_Police-shooting-victim-lost-wife-17monthold-daughter-in.md",
-          "title": "Police shooting victim lost wife, 17‑month‑old daughter in 2022 attack",
+          "title": "Police shooting victim lost wife, 17âmonthâold daughter in 2022 attack",
           "date": "2026-12-07"
         }
       ],
@@ -106,10 +106,19 @@
       "articles": [
         "Articles/2026-12-07_Police-shooting-victim-lost-wife-17monthold-daughter-in.md"
       ]
+    },
+    "Joanne Paul": {
+      "roles": [
+        "Doctor"
+      ],
+      "statuses": [],
+      "articles": [
+        "Articles/2026-12-07_Big-belly-may-be-a-warning.md"
+      ]
     }
   },
   "Orgs": {
-    "Full Gospel BusinessmenÃ¢ÂÂs Fellowship International": {
+    "Full Gospel BusinessmenÃÂ¢ÃÂÃÂs Fellowship International": {
       "articles": [
         "Articles/2026-12-06_School-success-goes-beyond-boards.md"
       ]
@@ -134,7 +143,7 @@
         "Articles/2026-12-06_Petrotrin-welcomes-plan-to-give-workers-a-voice-before-.md"
       ]
     },
-    "Oilfield Workersâ Trade Union": {
+    "Oilfield WorkersÃ¢ÂÂ Trade Union": {
       "articles": [
         "Articles/2026-12-06_Petrotrin-welcomes-plan-to-give-workers-a-voice-before-.md"
       ]
@@ -154,22 +163,22 @@
         "Articles/2026-12-06_Petrotrin-welcomes-plan-to-give-workers-a-voice-before-.md"
       ]
     },
-    "CuraÃ§ao Police Force": {
+    "CuraÃÂ§ao Police Force": {
       "articles": [
         "Articles/2026-12-06_Presidents-medal-winner-dies-in-accident.md"
       ]
     },
-    "CuraÃ§ao Medical Centre": {
+    "CuraÃÂ§ao Medical Centre": {
       "articles": [
         "Articles/2026-12-06_Presidents-medal-winner-dies-in-accident.md"
       ]
     },
-    "Lakshmi Girlsâ Hindu College": {
+    "Lakshmi GirlsÃ¢ÂÂ Hindu College": {
       "articles": [
         "Articles/2026-12-06_Presidents-medal-winner-dies-in-accident.md"
       ]
     },
-    "St Josephâs Convent": {
+    "St JosephÃ¢ÂÂs Convent": {
       "articles": [
         "Articles/2026-12-06_Presidents-medal-winner-dies-in-accident.md"
       ]
@@ -194,7 +203,8 @@
     "Trinidad and Tobago": {
       "articles": [
         "Articles/2026-12-06_School-success-goes-beyond-boards.md",
-        "Articles/2026-12-06_Presidents-medal-winner-dies-in-accident.md"
+        "Articles/2026-12-06_Presidents-medal-winner-dies-in-accident.md",
+        "Articles/2026-12-07_Big-belly-may-be-a-warning.md"
       ]
     },
     "Trinidad": {
@@ -202,17 +212,17 @@
         "Articles/2026-12-06_Petrotrin-welcomes-plan-to-give-workers-a-voice-before-.md"
       ]
     },
-    "CuraÃ§ao": {
+    "CuraÃÂ§ao": {
       "articles": [
         "Articles/2026-12-06_Presidents-medal-winner-dies-in-accident.md"
       ]
     },
-    "VlakÂ­te di San Pedro": {
+    "VlakÃÂ­te di San Pedro": {
       "articles": [
         "Articles/2026-12-06_Presidents-medal-winner-dies-in-accident.md"
       ]
     },
-    "ChaÂ­guanas": {
+    "ChaÃÂ­guanas": {
       "articles": [
         "Articles/2026-12-06_Presidents-medal-winner-dies-in-accident.md"
       ]
@@ -282,7 +292,8 @@
     },
     "culture": {
       "articles": [
-        "Articles/2026-12-06_School-success-goes-beyond-boards.md"
+        "Articles/2026-12-06_School-success-goes-beyond-boards.md",
+        "Articles/2026-12-07_Big-belly-may-be-a-warning.md"
       ]
     },
     "social": {
@@ -298,7 +309,8 @@
     },
     "health": {
       "articles": [
-        "Articles/2026-12-06_Presidents-medal-winner-dies-in-accident.md"
+        "Articles/2026-12-06_Presidents-medal-winner-dies-in-accident.md",
+        "Articles/2026-12-07_Big-belly-may-be-a-warning.md"
       ]
     },
     "crime": {

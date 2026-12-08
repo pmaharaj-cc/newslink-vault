@@ -8,3 +8,4 @@ name: "health"
 ## Articles
 
 - [[Articles/2026-12-06_Presidents-medal-winner-dies-in-accident|Presidents medal winner dies in accident]]
+- [[Articles/2026-12-07_Big-belly-may-be-a-warning|Big belly may be a warning]]
