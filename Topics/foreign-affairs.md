@@ -7,4 +7,4 @@ name: "foreign-affairs"
 
 ## Articles
 
-- [[Articles/2026-11-22_Powder-Keg-System|Powder Keg System]]
+- [[Articles/2026-12-08_Mia-Mottley-among-Forbes-100-most-powerful-women|Mia Mottley among Forbes 100 most powerful women]]

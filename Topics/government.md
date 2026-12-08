@@ -9,3 +9,4 @@ name: "government"
 
 - [[Articles/2026-12-06_School-success-goes-beyond-boards|School success goes beyond boards]]
 - [[Articles/2026-12-06_Petrotrin-welcomes-plan-to-give-workers-a-voice-before-|Petrotrin welcomes plan to give workers a voice before ]]
+- [[Articles/2026-12-08_Mia-Mottley-among-Forbes-100-most-powerful-women|Mia Mottley among Forbes 100 most powerful women]]

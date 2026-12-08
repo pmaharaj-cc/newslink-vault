@@ -81,7 +81,7 @@
         {
           "status": "charged",
           "article": "Articles/2026-12-07_Police-shooting-victim-lost-wife-17monthold-daughter-in.md",
-          "title": "Police shooting victim lost wife, 17Ã¢ÂÂmonthÃ¢ÂÂold daughter in 2022 attack",
+          "title": "Police shooting victim lost wife, 17ÃÂ¢ÃÂÃÂmonthÃÂ¢ÃÂÃÂold daughter in 2022 attack",
           "date": "2026-12-07"
         }
       ],
@@ -124,10 +124,19 @@
       "articles": [
         "Articles/2026-12-07_Unilever-Caribbean-nine-month-profit-rises-575-to-356m.md"
       ]
+    },
+    "Mia Amor Mottley": {
+      "roles": [
+        "Prime Minister"
+      ],
+      "statuses": [],
+      "articles": [
+        "Articles/2026-12-08_Mia-Mottley-among-Forbes-100-most-powerful-women.md"
+      ]
     }
   },
   "Orgs": {
-    "Full Gospel BusinessmenÃÂÃÂ¢ÃÂÃÂÃÂÃÂs Fellowship International": {
+    "Full Gospel BusinessmenÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂs Fellowship International": {
       "articles": [
         "Articles/2026-12-06_School-success-goes-beyond-boards.md"
       ]
@@ -152,7 +161,7 @@
         "Articles/2026-12-06_Petrotrin-welcomes-plan-to-give-workers-a-voice-before-.md"
       ]
     },
-    "Oilfield WorkersÃÂ¢ÃÂÃÂ Trade Union": {
+    "Oilfield WorkersÃÂÃÂ¢ÃÂÃÂÃÂÃÂ Trade Union": {
       "articles": [
         "Articles/2026-12-06_Petrotrin-welcomes-plan-to-give-workers-a-voice-before-.md"
       ]
@@ -172,22 +181,22 @@
         "Articles/2026-12-06_Petrotrin-welcomes-plan-to-give-workers-a-voice-before-.md"
       ]
     },
-    "CuraÃÂÃÂ§ao Police Force": {
+    "CuraÃÂÃÂÃÂÃÂ§ao Police Force": {
       "articles": [
         "Articles/2026-12-06_Presidents-medal-winner-dies-in-accident.md"
       ]
     },
-    "CuraÃÂÃÂ§ao Medical Centre": {
+    "CuraÃÂÃÂÃÂÃÂ§ao Medical Centre": {
       "articles": [
         "Articles/2026-12-06_Presidents-medal-winner-dies-in-accident.md"
       ]
     },
-    "Lakshmi GirlsÃÂ¢ÃÂÃÂ Hindu College": {
+    "Lakshmi GirlsÃÂÃÂ¢ÃÂÃÂÃÂÃÂ Hindu College": {
       "articles": [
         "Articles/2026-12-06_Presidents-medal-winner-dies-in-accident.md"
       ]
     },
-    "St JosephÃÂ¢ÃÂÃÂs Convent": {
+    "St JosephÃÂÃÂ¢ÃÂÃÂÃÂÃÂs Convent": {
       "articles": [
         "Articles/2026-12-06_Presidents-medal-winner-dies-in-accident.md"
       ]
@@ -211,6 +220,26 @@
       "articles": [
         "Articles/2026-12-07_Unilever-Caribbean-nine-month-profit-rises-575-to-356m.md"
       ]
+    },
+    "Forbes": {
+      "articles": [
+        "Articles/2026-12-08_Mia-Mottley-among-Forbes-100-most-powerful-women.md"
+      ]
+    },
+    "Barbados Labour Party": {
+      "articles": [
+        "Articles/2026-12-08_Mia-Mottley-among-Forbes-100-most-powerful-women.md"
+      ]
+    },
+    "United Nations General Assembly": {
+      "articles": [
+        "Articles/2026-12-08_Mia-Mottley-among-Forbes-100-most-powerful-women.md"
+      ]
+    },
+    "United Nations Environment Programme": {
+      "articles": [
+        "Articles/2026-12-08_Mia-Mottley-among-Forbes-100-most-powerful-women.md"
+      ]
     }
   },
   "Places": {
@@ -226,17 +255,17 @@
         "Articles/2026-12-06_Petrotrin-welcomes-plan-to-give-workers-a-voice-before-.md"
       ]
     },
-    "CuraÃÂÃÂ§ao": {
+    "CuraÃÂÃÂÃÂÃÂ§ao": {
       "articles": [
         "Articles/2026-12-06_Presidents-medal-winner-dies-in-accident.md"
       ]
     },
-    "VlakÃÂÃÂ­te di San Pedro": {
+    "VlakÃÂÃÂÃÂÃÂ­te di San Pedro": {
       "articles": [
         "Articles/2026-12-06_Presidents-medal-winner-dies-in-accident.md"
       ]
     },
-    "ChaÃÂÃÂ­guanas": {
+    "ChaÃÂÃÂÃÂÃÂ­guanas": {
       "articles": [
         "Articles/2026-12-06_Presidents-medal-winner-dies-in-accident.md"
       ]
@@ -303,7 +332,8 @@
     },
     "Barbados": {
       "articles": [
-        "Articles/2026-12-07_Unilever-Caribbean-nine-month-profit-rises-575-to-356m.md"
+        "Articles/2026-12-07_Unilever-Caribbean-nine-month-profit-rises-575-to-356m.md",
+        "Articles/2026-12-08_Mia-Mottley-among-Forbes-100-most-powerful-women.md"
       ]
     }
   },
@@ -316,7 +346,8 @@
     "government": {
       "articles": [
         "Articles/2026-12-06_School-success-goes-beyond-boards.md",
-        "Articles/2026-12-06_Petrotrin-welcomes-plan-to-give-workers-a-voice-before-.md"
+        "Articles/2026-12-06_Petrotrin-welcomes-plan-to-give-workers-a-voice-before-.md",
+        "Articles/2026-12-08_Mia-Mottley-among-Forbes-100-most-powerful-women.md"
       ]
     },
     "culture": {
@@ -346,6 +377,16 @@
     "crime": {
       "articles": [
         "Articles/2026-12-07_Police-shooting-victim-lost-wife-17monthold-daughter-in.md"
+      ]
+    },
+    "environment": {
+      "articles": [
+        "Articles/2026-12-08_Mia-Mottley-among-Forbes-100-most-powerful-women.md"
+      ]
+    },
+    "foreign-affairs": {
+      "articles": [
+        "Articles/2026-12-08_Mia-Mottley-among-Forbes-100-most-powerful-women.md"
       ]
     }
   },
