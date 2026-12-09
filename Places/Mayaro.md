@@ -7,4 +7,4 @@ name: "Mayaro"
 
 ## Articles
 
-- [[Articles/2026-10-21_Mayaro-man-67-dies-in-house-fire|Mayaro man 67 dies in house fire]]
+- [[Articles/2026-12-08_Gunmen-beat-officer-escape-with-loaded-Glock|Gunmen beat officer escape with loaded Glock]]

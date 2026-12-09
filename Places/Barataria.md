@@ -7,4 +7,4 @@ name: "Barataria"
 
 ## Articles
 
-- [[Articles/2026-11-19_State-failures-in-securing-convictions|State failures in securing convictions]]
+- [[Articles/2026-12-08_Gunman-accomplice-ransack-Barataria-primary-school|Gunman accomplice ransack Barataria primary school]]

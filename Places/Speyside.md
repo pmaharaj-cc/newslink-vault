@@ -7,4 +7,4 @@ name: "Speyside"
 
 ## Articles
 
-- [[Articles/2026-11-27_Three-in-custody-for-Latonyas-murder|Three in custody for Latonyas murder]]
+- [[Articles/2026-12-08_Boat-passengers-pull-drowning-American-ashore|Boat passengers pull drowning American ashore]]

@@ -81,7 +81,7 @@
         {
           "status": "charged",
           "article": "Articles/2026-12-07_Police-shooting-victim-lost-wife-17monthold-daughter-in.md",
-          "title": "Police shooting victim lost wife, 17ÃÂ¢ÃÂÃÂmonthÃÂ¢ÃÂÃÂold daughter in 2022 attack",
+          "title": "Police shooting victim lost wife, 17ÃÂÃÂ¢ÃÂÃÂÃÂÃÂmonthÃÂÃÂ¢ÃÂÃÂÃÂÃÂold daughter in 2022 attack",
           "date": "2026-12-07"
         }
       ],
@@ -133,10 +133,37 @@
       "articles": [
         "Articles/2026-12-08_Mia-Mottley-among-Forbes-100-most-powerful-women.md"
       ]
+    },
+    "Harper": {
+      "roles": [
+        "Inspector"
+      ],
+      "statuses": [],
+      "articles": [
+        "Articles/2026-12-08_Gunmen-beat-officer-escape-with-loaded-Glock.md"
+      ]
+    },
+    "John Barns Rose": {
+      "roles": [
+        "Tourist"
+      ],
+      "statuses": [],
+      "articles": [
+        "Articles/2026-12-08_Boat-passengers-pull-drowning-American-ashore.md"
+      ]
+    },
+    "Troy Byron": {
+      "roles": [
+        "Captain"
+      ],
+      "statuses": [],
+      "articles": [
+        "Articles/2026-12-08_Boat-passengers-pull-drowning-American-ashore.md"
+      ]
     }
   },
   "Orgs": {
-    "Full Gospel BusinessmenÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂs Fellowship International": {
+    "Full Gospel BusinessmenÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂs Fellowship International": {
       "articles": [
         "Articles/2026-12-06_School-success-goes-beyond-boards.md"
       ]
@@ -161,7 +188,7 @@
         "Articles/2026-12-06_Petrotrin-welcomes-plan-to-give-workers-a-voice-before-.md"
       ]
     },
-    "Oilfield WorkersÃÂÃÂ¢ÃÂÃÂÃÂÃÂ Trade Union": {
+    "Oilfield WorkersÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ Trade Union": {
       "articles": [
         "Articles/2026-12-06_Petrotrin-welcomes-plan-to-give-workers-a-voice-before-.md"
       ]
@@ -181,22 +208,22 @@
         "Articles/2026-12-06_Petrotrin-welcomes-plan-to-give-workers-a-voice-before-.md"
       ]
     },
-    "CuraÃÂÃÂÃÂÃÂ§ao Police Force": {
+    "CuraÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ§ao Police Force": {
       "articles": [
         "Articles/2026-12-06_Presidents-medal-winner-dies-in-accident.md"
       ]
     },
-    "CuraÃÂÃÂÃÂÃÂ§ao Medical Centre": {
+    "CuraÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ§ao Medical Centre": {
       "articles": [
         "Articles/2026-12-06_Presidents-medal-winner-dies-in-accident.md"
       ]
     },
-    "Lakshmi GirlsÃÂÃÂ¢ÃÂÃÂÃÂÃÂ Hindu College": {
+    "Lakshmi GirlsÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ Hindu College": {
       "articles": [
         "Articles/2026-12-06_Presidents-medal-winner-dies-in-accident.md"
       ]
     },
-    "St JosephÃÂÃÂ¢ÃÂÃÂÃÂÃÂs Convent": {
+    "St JosephÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂs Convent": {
       "articles": [
         "Articles/2026-12-06_Presidents-medal-winner-dies-in-accident.md"
       ]
@@ -213,7 +240,8 @@
     },
     "Police": {
       "articles": [
-        "Articles/2026-12-07_Police-shooting-victim-lost-wife-17monthold-daughter-in.md"
+        "Articles/2026-12-07_Police-shooting-victim-lost-wife-17monthold-daughter-in.md",
+        "Articles/2026-12-08_Gunman-accomplice-ransack-Barataria-primary-school.md"
       ]
     },
     "Unilever Caribbean Ltd": {
@@ -240,6 +268,36 @@
       "articles": [
         "Articles/2026-12-08_Mia-Mottley-among-Forbes-100-most-powerful-women.md"
       ]
+    },
+    "Eastern Police Division": {
+      "articles": [
+        "Articles/2026-12-08_Gunmen-beat-officer-escape-with-loaded-Glock.md"
+      ]
+    },
+    "Rio Claro Police Station": {
+      "articles": [
+        "Articles/2026-12-08_Gunmen-beat-officer-escape-with-loaded-Glock.md"
+      ]
+    },
+    "Blue Waters Inn": {
+      "articles": [
+        "Articles/2026-12-08_Boat-passengers-pull-drowning-American-ashore.md"
+      ]
+    },
+    "Frank T": {
+      "articles": [
+        "Articles/2026-12-08_Boat-passengers-pull-drowning-American-ashore.md"
+      ]
+    },
+    "Charlotteville Police Station": {
+      "articles": [
+        "Articles/2026-12-08_Boat-passengers-pull-drowning-American-ashore.md"
+      ]
+    },
+    "Barataria Anglican Primary School": {
+      "articles": [
+        "Articles/2026-12-08_Gunman-accomplice-ransack-Barataria-primary-school.md"
+      ]
     }
   },
   "Places": {
@@ -255,17 +313,17 @@
         "Articles/2026-12-06_Petrotrin-welcomes-plan-to-give-workers-a-voice-before-.md"
       ]
     },
-    "CuraÃÂÃÂÃÂÃÂ§ao": {
+    "CuraÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ§ao": {
       "articles": [
         "Articles/2026-12-06_Presidents-medal-winner-dies-in-accident.md"
       ]
     },
-    "VlakÃÂÃÂÃÂÃÂ­te di San Pedro": {
+    "VlakÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ­te di San Pedro": {
       "articles": [
         "Articles/2026-12-06_Presidents-medal-winner-dies-in-accident.md"
       ]
     },
-    "ChaÃÂÃÂÃÂÃÂ­guanas": {
+    "ChaÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ­guanas": {
       "articles": [
         "Articles/2026-12-06_Presidents-medal-winner-dies-in-accident.md"
       ]
@@ -335,12 +393,68 @@
         "Articles/2026-12-07_Unilever-Caribbean-nine-month-profit-rises-575-to-356m.md",
         "Articles/2026-12-08_Mia-Mottley-among-Forbes-100-most-powerful-women.md"
       ]
+    },
+    "Mayaro": {
+      "articles": [
+        "Articles/2026-12-08_Gunmen-beat-officer-escape-with-loaded-Glock.md"
+      ]
+    },
+    "Rio Claro": {
+      "articles": [
+        "Articles/2026-12-08_Gunmen-beat-officer-escape-with-loaded-Glock.md"
+      ]
+    },
+    "Batteaux Bay": {
+      "articles": [
+        "Articles/2026-12-08_Boat-passengers-pull-drowning-American-ashore.md"
+      ]
+    },
+    "Speyside": {
+      "articles": [
+        "Articles/2026-12-08_Boat-passengers-pull-drowning-American-ashore.md"
+      ]
+    },
+    "Tobago": {
+      "articles": [
+        "Articles/2026-12-08_Boat-passengers-pull-drowning-American-ashore.md"
+      ]
+    },
+    "Cincinnati, Ohio": {
+      "articles": [
+        "Articles/2026-12-08_Boat-passengers-pull-drowning-American-ashore.md"
+      ]
+    },
+    "Charlotteville": {
+      "articles": [
+        "Articles/2026-12-08_Boat-passengers-pull-drowning-American-ashore.md"
+      ]
+    },
+    "Barataria": {
+      "articles": [
+        "Articles/2026-12-08_Gunman-accomplice-ransack-Barataria-primary-school.md"
+      ]
+    },
+    "Sixth Avenue": {
+      "articles": [
+        "Articles/2026-12-08_Gunman-accomplice-ransack-Barataria-primary-school.md"
+      ]
+    },
+    "Eighth Street": {
+      "articles": [
+        "Articles/2026-12-08_Gunman-accomplice-ransack-Barataria-primary-school.md"
+      ]
+    },
+    "Barataria Anglican Primary School": {
+      "articles": [
+        "Articles/2026-12-08_Gunman-accomplice-ransack-Barataria-primary-school.md"
+      ]
     }
   },
   "Topics": {
     "education": {
       "articles": [
-        "Articles/2026-12-06_School-success-goes-beyond-boards.md"
+        "Articles/2026-12-06_School-success-goes-beyond-boards.md",
+        "Articles/2026-12-08_Gunman-accomplice-ransack-Barataria-primary-school.md"
       ]
     },
     "government": {
@@ -376,7 +490,9 @@
     },
     "crime": {
       "articles": [
-        "Articles/2026-12-07_Police-shooting-victim-lost-wife-17monthold-daughter-in.md"
+        "Articles/2026-12-07_Police-shooting-victim-lost-wife-17monthold-daughter-in.md",
+        "Articles/2026-12-08_Gunmen-beat-officer-escape-with-loaded-Glock.md",
+        "Articles/2026-12-08_Gunman-accomplice-ransack-Barataria-primary-school.md"
       ]
     },
     "environment": {
@@ -388,7 +504,19 @@
       "articles": [
         "Articles/2026-12-08_Mia-Mottley-among-Forbes-100-most-powerful-women.md"
       ]
+    },
+    "disaster": {
+      "articles": [
+        "Articles/2026-12-08_Boat-passengers-pull-drowning-American-ashore.md"
+      ]
     }
   },
-  "Authors": {}
+  "Authors": {
+    "Digital Desk": {
+      "articles": [
+        "Articles/2026-12-08_Boat-passengers-pull-drowning-American-ashore.md",
+        "Articles/2026-12-08_Gunman-accomplice-ransack-Barataria-primary-school.md"
+      ]
+    }
+  }
 }

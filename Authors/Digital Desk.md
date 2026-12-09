@@ -7,7 +7,5 @@ name: "Digital Desk"
 
 ## Articles
 
-- [[Articles/2026-12-02_Protest-scrapped-after-no-police-permission|Protest scrapped after no police permission]]
-- [[Articles/2026-12-02_Explosions-as-massive-fire-engulfs-Freeport-business|Explosions as massive fire engulfs Freeport business]]
-- [[Articles/2026-12-03_Privy-Council-dismisses-OWTU-appeal-in-Petrotrin-restru|Privy Council dismisses OWTU appeal in Petrotrin restru]]
-- [[Articles/2026-12-03_Cops-kill-two-more-in-Couva-San-Fernando-deaths-at-52|Cops kill two more in Couva San Fernando deaths at 52]]
+- [[Articles/2026-12-08_Boat-passengers-pull-drowning-American-ashore|Boat passengers pull drowning American ashore]]
+- [[Articles/2026-12-08_Gunman-accomplice-ransack-Barataria-primary-school|Gunman accomplice ransack Barataria primary school]]

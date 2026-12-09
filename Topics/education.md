@@ -8,3 +8,4 @@ name: "education"
 ## Articles
 
 - [[Articles/2026-12-06_School-success-goes-beyond-boards|School success goes beyond boards]]
+- [[Articles/2026-12-08_Gunman-accomplice-ransack-Barataria-primary-school|Gunman accomplice ransack Barataria primary school]]
