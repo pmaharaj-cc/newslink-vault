@@ -7,4 +7,4 @@ name: "La Romaine"
 
 ## Articles
 
-- [[Articles/2026-10-18_No-leads-two-weeks-after-Venezuelan-woman-abducted|No leads two weeks after Venezuelan woman abducted]]
+- [[Articles/2026-12-09_Kiran-Singh-charged-with-corruption|Kiran Singh charged with corruption]]

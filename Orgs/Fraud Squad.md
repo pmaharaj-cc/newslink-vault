@@ -7,4 +7,4 @@ name: "Fraud Squad"
 
 ## Articles
 
-- [[Articles/2026-06-25_6m-bail-for-woman-charged-in-alleged-20m-fraud|6m bail for woman charged in alleged 20m fraud]]
+- [[Articles/2026-12-09_Kiran-Singh-charged-with-corruption|Kiran Singh charged with corruption]]

@@ -81,7 +81,7 @@
         {
           "status": "charged",
           "article": "Articles/2026-12-07_Police-shooting-victim-lost-wife-17monthold-daughter-in.md",
-          "title": "Police shooting victim lost wife, 17ÃÂÃÂ¢ÃÂÃÂÃÂÃÂmonthÃÂÃÂ¢ÃÂÃÂÃÂÃÂold daughter in 2022 attack",
+          "title": "Police shooting victim lost wife, 17ÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂmonthÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂold daughter in 2022 attack",
           "date": "2026-12-07"
         }
       ],
@@ -160,10 +160,69 @@
       "articles": [
         "Articles/2026-12-08_Boat-passengers-pull-drowning-American-ashore.md"
       ]
+    },
+    "Afiba Alexander": {
+      "roles": [
+        "Defendant"
+      ],
+      "statuses": [
+        {
+          "status": "acquitted",
+          "article": "Articles/2026-12-09_Man-acquitted-of-rape-robbery-nearly-20-years-later.md",
+          "title": "Man acquitted of rape, robbery nearly 20 years later",
+          "date": "2026-12-09"
+        }
+      ],
+      "articles": [
+        "Articles/2026-12-09_Man-acquitted-of-rape-robbery-nearly-20-years-later.md"
+      ]
+    },
+    "Gail Gonzales": {
+      "roles": [
+        "Judge"
+      ],
+      "statuses": [],
+      "articles": [
+        "Articles/2026-12-09_Man-acquitted-of-rape-robbery-nearly-20-years-later.md"
+      ]
+    },
+    "Kiran Singh": {
+      "roles": [
+        "Businessman"
+      ],
+      "statuses": [
+        {
+          "status": "charged",
+          "article": "Articles/2026-12-09_Kiran-Singh-charged-with-corruption.md",
+          "title": "Kiran Singh charged with corruption",
+          "date": "2026-12-09"
+        }
+      ],
+      "articles": [
+        "Articles/2026-12-09_Kiran-Singh-charged-with-corruption.md"
+      ]
+    },
+    "Arnold Lutchman": {
+      "roles": [
+        "Senior Superintendent"
+      ],
+      "statuses": [],
+      "articles": [
+        "Articles/2026-12-09_Kiran-Singh-charged-with-corruption.md"
+      ]
+    },
+    "George": {
+      "roles": [
+        "Inspector"
+      ],
+      "statuses": [],
+      "articles": [
+        "Articles/2026-12-09_Kiran-Singh-charged-with-corruption.md"
+      ]
     }
   },
   "Orgs": {
-    "Full Gospel BusinessmenÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂs Fellowship International": {
+    "Full Gospel BusinessmenÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂs Fellowship International": {
       "articles": [
         "Articles/2026-12-06_School-success-goes-beyond-boards.md"
       ]
@@ -188,7 +247,7 @@
         "Articles/2026-12-06_Petrotrin-welcomes-plan-to-give-workers-a-voice-before-.md"
       ]
     },
-    "Oilfield WorkersÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ Trade Union": {
+    "Oilfield WorkersÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ Trade Union": {
       "articles": [
         "Articles/2026-12-06_Petrotrin-welcomes-plan-to-give-workers-a-voice-before-.md"
       ]
@@ -208,22 +267,22 @@
         "Articles/2026-12-06_Petrotrin-welcomes-plan-to-give-workers-a-voice-before-.md"
       ]
     },
-    "CuraÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ§ao Police Force": {
+    "CuraÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ§ao Police Force": {
       "articles": [
         "Articles/2026-12-06_Presidents-medal-winner-dies-in-accident.md"
       ]
     },
-    "CuraÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ§ao Medical Centre": {
+    "CuraÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ§ao Medical Centre": {
       "articles": [
         "Articles/2026-12-06_Presidents-medal-winner-dies-in-accident.md"
       ]
     },
-    "Lakshmi GirlsÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ Hindu College": {
+    "Lakshmi GirlsÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ Hindu College": {
       "articles": [
         "Articles/2026-12-06_Presidents-medal-winner-dies-in-accident.md"
       ]
     },
-    "St JosephÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂs Convent": {
+    "St JosephÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂs Convent": {
       "articles": [
         "Articles/2026-12-06_Presidents-medal-winner-dies-in-accident.md"
       ]
@@ -298,6 +357,26 @@
       "articles": [
         "Articles/2026-12-08_Gunman-accomplice-ransack-Barataria-primary-school.md"
       ]
+    },
+    "Greater San Fernando Area Chamber of Commerce": {
+      "articles": [
+        "Articles/2026-12-09_Kiran-Singh-charged-with-corruption.md"
+      ]
+    },
+    "Trinidad and Tobago Police Service": {
+      "articles": [
+        "Articles/2026-12-09_Kiran-Singh-charged-with-corruption.md"
+      ]
+    },
+    "Fraud Squad": {
+      "articles": [
+        "Articles/2026-12-09_Kiran-Singh-charged-with-corruption.md"
+      ]
+    },
+    "Gasparillo Police Station": {
+      "articles": [
+        "Articles/2026-12-09_Kiran-Singh-charged-with-corruption.md"
+      ]
     }
   },
   "Places": {
@@ -305,25 +384,27 @@
       "articles": [
         "Articles/2026-12-06_School-success-goes-beyond-boards.md",
         "Articles/2026-12-06_Presidents-medal-winner-dies-in-accident.md",
-        "Articles/2026-12-07_Big-belly-may-be-a-warning.md"
+        "Articles/2026-12-07_Big-belly-may-be-a-warning.md",
+        "Articles/2026-12-09_Kiran-Singh-charged-with-corruption.md"
       ]
     },
     "Trinidad": {
       "articles": [
-        "Articles/2026-12-06_Petrotrin-welcomes-plan-to-give-workers-a-voice-before-.md"
+        "Articles/2026-12-06_Petrotrin-welcomes-plan-to-give-workers-a-voice-before-.md",
+        "Articles/2026-12-09_Man-acquitted-of-rape-robbery-nearly-20-years-later.md"
       ]
     },
-    "CuraÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ§ao": {
+    "CuraÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ§ao": {
       "articles": [
         "Articles/2026-12-06_Presidents-medal-winner-dies-in-accident.md"
       ]
     },
-    "VlakÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ­te di San Pedro": {
+    "VlakÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ­te di San Pedro": {
       "articles": [
         "Articles/2026-12-06_Presidents-medal-winner-dies-in-accident.md"
       ]
     },
-    "ChaÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ­guanas": {
+    "ChaÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ­guanas": {
       "articles": [
         "Articles/2026-12-06_Presidents-medal-winner-dies-in-accident.md"
       ]
@@ -448,6 +529,31 @@
       "articles": [
         "Articles/2026-12-08_Gunman-accomplice-ransack-Barataria-primary-school.md"
       ]
+    },
+    "Sangre Grande": {
+      "articles": [
+        "Articles/2026-12-09_Man-acquitted-of-rape-robbery-nearly-20-years-later.md"
+      ]
+    },
+    "San Fernando": {
+      "articles": [
+        "Articles/2026-12-09_Kiran-Singh-charged-with-corruption.md"
+      ]
+    },
+    "La Romaine": {
+      "articles": [
+        "Articles/2026-12-09_Kiran-Singh-charged-with-corruption.md"
+      ]
+    },
+    "Cipero Street": {
+      "articles": [
+        "Articles/2026-12-09_Kiran-Singh-charged-with-corruption.md"
+      ]
+    },
+    "Gasparillo Police Station": {
+      "articles": [
+        "Articles/2026-12-09_Kiran-Singh-charged-with-corruption.md"
+      ]
     }
   },
   "Topics": {
@@ -492,7 +598,9 @@
       "articles": [
         "Articles/2026-12-07_Police-shooting-victim-lost-wife-17monthold-daughter-in.md",
         "Articles/2026-12-08_Gunmen-beat-officer-escape-with-loaded-Glock.md",
-        "Articles/2026-12-08_Gunman-accomplice-ransack-Barataria-primary-school.md"
+        "Articles/2026-12-08_Gunman-accomplice-ransack-Barataria-primary-school.md",
+        "Articles/2026-12-09_Man-acquitted-of-rape-robbery-nearly-20-years-later.md",
+        "Articles/2026-12-09_Kiran-Singh-charged-with-corruption.md"
       ]
     },
     "environment": {
@@ -509,13 +617,24 @@
       "articles": [
         "Articles/2026-12-08_Boat-passengers-pull-drowning-American-ashore.md"
       ]
+    },
+    "judiciary": {
+      "articles": [
+        "Articles/2026-12-09_Man-acquitted-of-rape-robbery-nearly-20-years-later.md"
+      ]
+    },
+    "corruption": {
+      "articles": [
+        "Articles/2026-12-09_Kiran-Singh-charged-with-corruption.md"
+      ]
     }
   },
   "Authors": {
     "Digital Desk": {
       "articles": [
         "Articles/2026-12-08_Boat-passengers-pull-drowning-American-ashore.md",
-        "Articles/2026-12-08_Gunman-accomplice-ransack-Barataria-primary-school.md"
+        "Articles/2026-12-08_Gunman-accomplice-ransack-Barataria-primary-school.md",
+        "Articles/2026-12-09_Kiran-Singh-charged-with-corruption.md"
       ]
     }
   }

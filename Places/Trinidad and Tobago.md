@@ -10,3 +10,4 @@ name: "Trinidad and Tobago"
 - [[Articles/2026-12-06_School-success-goes-beyond-boards|School success goes beyond boards]]
 - [[Articles/2026-12-06_Presidents-medal-winner-dies-in-accident|Presidents medal winner dies in accident]]
 - [[Articles/2026-12-07_Big-belly-may-be-a-warning|Big belly may be a warning]]
+- [[Articles/2026-12-09_Kiran-Singh-charged-with-corruption|Kiran Singh charged with corruption]]
