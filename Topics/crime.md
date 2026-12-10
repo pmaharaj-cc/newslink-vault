@@ -12,3 +12,4 @@ name: "crime"
 - [[Articles/2026-12-08_Gunman-accomplice-ransack-Barataria-primary-school|Gunman accomplice ransack Barataria primary school]]
 - [[Articles/2026-12-09_Man-acquitted-of-rape-robbery-nearly-20-years-later|Man acquitted of rape robbery nearly 20 years later]]
 - [[Articles/2026-12-09_Kiran-Singh-charged-with-corruption|Kiran Singh charged with corruption]]
+- [[Articles/2026-12-09_Beyond-school-violence-recognising-excellence|Beyond school violence recognising excellence]]

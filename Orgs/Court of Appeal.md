@@ -7,4 +7,4 @@ name: "Court of Appeal"
 
 ## Articles
 
-- [[Articles/2026-12-03_Privy-Council-dismisses-OWTU-appeal-in-Petrotrin-restru|Privy Council dismisses OWTU appeal in Petrotrin restru]]
+- [[Articles/2026-12-09_Appeal-court-cuts-NiQuan-payout-to-ex-VP-by-14M|Appeal court cuts NiQuan payout to ex VP by 14M]]
