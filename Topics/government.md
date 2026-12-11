@@ -11,3 +11,4 @@ name: "government"
 - [[Articles/2026-12-06_Petrotrin-welcomes-plan-to-give-workers-a-voice-before-|Petrotrin welcomes plan to give workers a voice before ]]
 - [[Articles/2026-12-08_Mia-Mottley-among-Forbes-100-most-powerful-women|Mia Mottley among Forbes 100 most powerful women]]
 - [[Articles/2026-12-09_Faith-Discipline-and-the-Missing-Link-in-Education|Faith Discipline and the Missing Link in Education]]
+- [[Articles/2026-12-11_Rowleys-bank-accounts-to-be-examined|Rowleys bank accounts to be examined]]

@@ -7,4 +7,4 @@ name: "Trincity"
 
 ## Articles
 
-- [[Articles/2026-06-25_Activist-Jesus-detained-over-alleged-antiHindu-posts|Activist Jesus detained over alleged antiHindu posts]]
+- [[Articles/2026-12-11_Four-men-slain-across-TT|Four men slain across TT]]

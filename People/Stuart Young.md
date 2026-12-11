@@ -1,15 +1,15 @@
 ---
 type: person
 name: "Stuart Young"
-roles: [MP]
+roles: [Opposition MP]
 legal_statuses: []
 tags: []
 ---
 
 # Stuart Young
 
-**Known roles:** MP
+**Known roles:** Opposition MP
 
 ## Articles
 
-- [[Articles/2026-11-24_State-faces-more-legal-action|State faces more legal action]]
+- [[Articles/2026-12-11_Rowleys-bank-accounts-to-be-examined|Rowleys bank accounts to be examined]]
