@@ -14,3 +14,4 @@ name: "government"
 - [[Articles/2026-12-11_Rowleys-bank-accounts-to-be-examined|Rowleys bank accounts to be examined]]
 - [[Articles/2026-12-14_100-new-tertiary-awards-for-CAPE-students|100 new tertiary awards for CAPE students]]
 - [[Articles/2026-12-14_Wade-Mark-is-Acting-President|Wade Mark is Acting President]]
+- [[Articles/2026-12-14_Bids-requested-to-restart-refinery-in-Pointe--Pierre|Bids requested to restart refinery in Pointe  Pierre]]
