@@ -16,3 +16,4 @@ name: "crime"
 - [[Articles/2026-12-11_Four-men-slain-across-TT|Four men slain across TT]]
 - [[Articles/2026-12-11_Rowleys-bank-accounts-to-be-examined|Rowleys bank accounts to be examined]]
 - [[Articles/2026-12-12_Manhunt-for-two-juvenile-inmates-after-YTC-escape|Manhunt for two juvenile inmates after YTC escape]]
+- [[Articles/2026-12-14_Gunman-kills-Tusty-in-San-Juan|Gunman kills Tusty in San Juan]]
