@@ -7,4 +7,4 @@ name: "Georgetown"
 
 ## Articles
 
-- [[Articles/2026-11-25_Bridging-the-Cancer-Care-Gap|Bridging the Cancer Care Gap]]
+- [[Articles/2026-12-14_Trini-businessman-robbed-in-Guyana|Trini businessman robbed in Guyana]]

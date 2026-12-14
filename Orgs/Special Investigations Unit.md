@@ -7,4 +7,4 @@ name: "Special Investigations Unit"
 
 ## Articles
 
-- [[Articles/2026-06-25_6m-bail-for-woman-charged-in-alleged-20m-fraud|6m bail for woman charged in alleged 20m fraud]]
+- [[Articles/2026-12-14_Police-seize-173m-in-cocaine-at-Freeport-warehouse|Police seize 173m in cocaine at Freeport warehouse]]

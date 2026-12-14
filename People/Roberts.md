@@ -1,15 +1,15 @@
 ---
 type: person
 name: "Roberts"
-roles: [Sergeant]
+roles: [Acting Corporal]
 legal_statuses: []
 tags: []
 ---
 
 # Roberts
 
-**Known roles:** Sergeant
+**Known roles:** Acting Corporal
 
 ## Articles
 
-- [[Articles/2026-07-18_Police-suspect-fatal-hit-and-run|Police suspect fatal hit and run]]
+- [[Articles/2026-12-14_Police-seize-173m-in-cocaine-at-Freeport-warehouse|Police seize 173m in cocaine at Freeport warehouse]]

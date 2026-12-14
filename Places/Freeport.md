@@ -7,4 +7,4 @@ name: "Freeport"
 
 ## Articles
 
-- [[Articles/2026-12-02_Explosions-as-massive-fire-engulfs-Freeport-business|Explosions as massive fire engulfs Freeport business]]
+- [[Articles/2026-12-14_Police-seize-173m-in-cocaine-at-Freeport-warehouse|Police seize 173m in cocaine at Freeport warehouse]]
