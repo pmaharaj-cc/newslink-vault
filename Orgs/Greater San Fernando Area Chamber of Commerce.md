@@ -7,4 +7,4 @@ name: "Greater San Fernando Area Chamber of Commerce"
 
 ## Articles
 
-- [[Articles/2026-12-09_Kiran-Singh-charged-with-corruption|Kiran Singh charged with corruption]]
+- [[Articles/2026-12-15_Bail-increased-to-250000-for-Chamber-President|Bail increased to 250000 for Chamber President]]
