@@ -16,3 +16,4 @@ name: "Trinidad and Tobago"
 - [[Articles/2026-12-14_100-new-tertiary-awards-for-CAPE-students|100 new tertiary awards for CAPE students]]
 - [[Articles/2026-12-14_Wade-Mark-is-Acting-President|Wade Mark is Acting President]]
 - [[Articles/2026-12-14_Paying-more-for-Privy-Council|Paying more for Privy Council]]
+- [[Articles/2026-12-15_Passenger-trapped-after-car-strikes-cow-on-highway|Passenger trapped after car strikes cow on highway]]
