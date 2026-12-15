@@ -7,4 +7,4 @@ name: "Jamaica"
 
 ## Articles
 
-- [[Articles/2026-11-27_Action-before-Grand-Theft-Auto|Action before Grand Theft Auto]]
+- [[Articles/2026-12-14_Paying-more-for-Privy-Council|Paying more for Privy Council]]
