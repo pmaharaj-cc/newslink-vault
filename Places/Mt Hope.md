@@ -7,4 +7,4 @@ name: "Mt Hope"
 
 ## Articles
 
-- [[Articles/2026-12-14_Gunman-kills-Tusty-in-San-Juan|Gunman kills Tusty in San Juan]]
+- [[Articles/2026-12-16_Corporation-employee-shot-dead-in-rush-hour-traffic|Corporation employee shot dead in rush hour traffic]]

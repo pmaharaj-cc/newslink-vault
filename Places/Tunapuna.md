@@ -7,4 +7,4 @@ name: "Tunapuna"
 
 ## Articles
 
-- [[Articles/2026-11-10_Police-vehicle-crashes-into-SUV-overturns-it|Police vehicle crashes into SUV overturns it]]
+- [[Articles/2026-12-16_Corporation-employee-shot-dead-in-rush-hour-traffic|Corporation employee shot dead in rush hour traffic]]

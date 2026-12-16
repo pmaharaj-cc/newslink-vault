@@ -42,6 +42,24 @@
       "articles": [
         "Articles/2026-12-15_Bail-increased-to-250000-for-Chamber-President.md"
       ]
+    },
+    "Christian Abdool": {
+      "roles": [
+        "Employee"
+      ],
+      "statuses": [],
+      "articles": [
+        "Articles/2026-12-16_Corporation-employee-shot-dead-in-rush-hour-traffic.md"
+      ]
+    },
+    "Joel Mc Calvery": {
+      "roles": [
+        "Sales representative"
+      ],
+      "statuses": [],
+      "articles": [
+        "Articles/2026-12-16_Sales-rep-found-dead-in-San-Fernando-apartment.md"
+      ]
     }
   },
   "Orgs": {
@@ -53,6 +71,37 @@
     "Princes Town Court": {
       "articles": [
         "Articles/2026-12-15_Bail-increased-to-250000-for-Chamber-President.md"
+      ]
+    },
+    "San Juan/Laventille Regional Corporation": {
+      "articles": [
+        "Articles/2026-12-16_Corporation-employee-shot-dead-in-rush-hour-traffic.md"
+      ]
+    },
+    "St Joseph Police Station": {
+      "articles": [
+        "Articles/2026-12-16_Corporation-employee-shot-dead-in-rush-hour-traffic.md"
+      ]
+    },
+    "Region Two Homicide Bureau": {
+      "articles": [
+        "Articles/2026-12-16_Corporation-employee-shot-dead-in-rush-hour-traffic.md"
+      ]
+    },
+    "Crime Scene Unit": {
+      "articles": [
+        "Articles/2026-12-16_Corporation-employee-shot-dead-in-rush-hour-traffic.md"
+      ]
+    },
+    "Forensic Science Centre": {
+      "articles": [
+        "Articles/2026-12-16_Corporation-employee-shot-dead-in-rush-hour-traffic.md",
+        "Articles/2026-12-16_Sales-rep-found-dead-in-San-Fernando-apartment.md"
+      ]
+    },
+    "Police": {
+      "articles": [
+        "Articles/2026-12-16_Sales-rep-found-dead-in-San-Fernando-apartment.md"
       ]
     }
   },
@@ -69,12 +118,58 @@
     },
     "San Fernando": {
       "articles": [
-        "Articles/2026-12-15_Bail-increased-to-250000-for-Chamber-President.md"
+        "Articles/2026-12-15_Bail-increased-to-250000-for-Chamber-President.md",
+        "Articles/2026-12-16_Sales-rep-found-dead-in-San-Fernando-apartment.md"
       ]
     },
     "Cipero Street": {
       "articles": [
         "Articles/2026-12-15_Bail-increased-to-250000-for-Chamber-President.md"
+      ]
+    },
+    "Uriah Butler Highway": {
+      "articles": [
+        "Articles/2026-12-16_Corporation-employee-shot-dead-in-rush-hour-traffic.md"
+      ]
+    },
+    "Mt Hope": {
+      "articles": [
+        "Articles/2026-12-16_Corporation-employee-shot-dead-in-rush-hour-traffic.md"
+      ]
+    },
+    "Orange Field Road": {
+      "articles": [
+        "Articles/2026-12-16_Corporation-employee-shot-dead-in-rush-hour-traffic.md"
+      ]
+    },
+    "La Pastora": {
+      "articles": [
+        "Articles/2026-12-16_Corporation-employee-shot-dead-in-rush-hour-traffic.md"
+      ]
+    },
+    "Santa Cruz": {
+      "articles": [
+        "Articles/2026-12-16_Corporation-employee-shot-dead-in-rush-hour-traffic.md"
+      ]
+    },
+    "Priority Bus Route": {
+      "articles": [
+        "Articles/2026-12-16_Corporation-employee-shot-dead-in-rush-hour-traffic.md"
+      ]
+    },
+    "Tunapuna": {
+      "articles": [
+        "Articles/2026-12-16_Corporation-employee-shot-dead-in-rush-hour-traffic.md"
+      ]
+    },
+    "Federation Park": {
+      "articles": [
+        "Articles/2026-12-16_Corporation-employee-shot-dead-in-rush-hour-traffic.md"
+      ]
+    },
+    "Embacadere": {
+      "articles": [
+        "Articles/2026-12-16_Sales-rep-found-dead-in-San-Fernando-apartment.md"
       ]
     }
   },
@@ -93,12 +188,23 @@
       "articles": [
         "Articles/2026-12-15_Bail-increased-to-250000-for-Chamber-President.md"
       ]
+    },
+    "crime": {
+      "articles": [
+        "Articles/2026-12-16_Corporation-employee-shot-dead-in-rush-hour-traffic.md",
+        "Articles/2026-12-16_Sales-rep-found-dead-in-San-Fernando-apartment.md"
+      ]
     }
   },
   "Authors": {
     "Susan Mohammed": {
       "articles": [
         "Articles/2026-12-15_Bail-increased-to-250000-for-Chamber-President.md"
+      ]
+    },
+    "Nikita Braxton-Benjamin": {
+      "articles": [
+        "Articles/2026-12-16_Sales-rep-found-dead-in-San-Fernando-apartment.md"
       ]
     }
   }

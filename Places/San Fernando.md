@@ -8,3 +8,4 @@ name: "San Fernando"
 ## Articles
 
 - [[Articles/2026-12-15_Bail-increased-to-250000-for-Chamber-President|Bail increased to 250000 for Chamber President]]
+- [[Articles/2026-12-16_Sales-rep-found-dead-in-San-Fernando-apartment|Sales rep found dead in San Fernando apartment]]
