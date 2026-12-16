@@ -60,6 +60,15 @@
       "articles": [
         "Articles/2026-12-16_Sales-rep-found-dead-in-San-Fernando-apartment.md"
       ]
+    },
+    "Jearlean John": {
+      "roles": [
+        "Minister of Works and Infrastructure"
+      ],
+      "statuses": [],
+      "articles": [
+        "Articles/2026-12-16_NIDCO-invites-investors-for-San-Fernando-Mayaro-highway.md"
+      ]
     }
   },
   "Orgs": {
@@ -103,6 +112,21 @@
       "articles": [
         "Articles/2026-12-16_Sales-rep-found-dead-in-San-Fernando-apartment.md"
       ]
+    },
+    "National Infrastructure Development Company Limited": {
+      "articles": [
+        "Articles/2026-12-16_NIDCO-invites-investors-for-San-Fernando-Mayaro-highway.md"
+      ]
+    },
+    "People's National Movement": {
+      "articles": [
+        "Articles/2026-12-16_NIDCO-invites-investors-for-San-Fernando-Mayaro-highway.md"
+      ]
+    },
+    "Government of Trinidad and Tobago": {
+      "articles": [
+        "Articles/2026-12-16_NIDCO-invites-investors-for-San-Fernando-Mayaro-highway.md"
+      ]
     }
   },
   "Places": {
@@ -119,7 +143,8 @@
     "San Fernando": {
       "articles": [
         "Articles/2026-12-15_Bail-increased-to-250000-for-Chamber-President.md",
-        "Articles/2026-12-16_Sales-rep-found-dead-in-San-Fernando-apartment.md"
+        "Articles/2026-12-16_Sales-rep-found-dead-in-San-Fernando-apartment.md",
+        "Articles/2026-12-16_NIDCO-invites-investors-for-San-Fernando-Mayaro-highway.md"
       ]
     },
     "Cipero Street": {
@@ -171,6 +196,16 @@
       "articles": [
         "Articles/2026-12-16_Sales-rep-found-dead-in-San-Fernando-apartment.md"
       ]
+    },
+    "Mayaro": {
+      "articles": [
+        "Articles/2026-12-16_NIDCO-invites-investors-for-San-Fernando-Mayaro-highway.md"
+      ]
+    },
+    "Trinidad and Tobago": {
+      "articles": [
+        "Articles/2026-12-16_NIDCO-invites-investors-for-San-Fernando-Mayaro-highway.md"
+      ]
     }
   },
   "Topics": {
@@ -181,7 +216,8 @@
     },
     "government": {
       "articles": [
-        "Articles/2026-12-15_Bail-increased-to-250000-for-Chamber-President.md"
+        "Articles/2026-12-15_Bail-increased-to-250000-for-Chamber-President.md",
+        "Articles/2026-12-16_NIDCO-invites-investors-for-San-Fernando-Mayaro-highway.md"
       ]
     },
     "judiciary": {
@@ -194,6 +230,16 @@
         "Articles/2026-12-16_Corporation-employee-shot-dead-in-rush-hour-traffic.md",
         "Articles/2026-12-16_Sales-rep-found-dead-in-San-Fernando-apartment.md"
       ]
+    },
+    "infrastructure": {
+      "articles": [
+        "Articles/2026-12-16_NIDCO-invites-investors-for-San-Fernando-Mayaro-highway.md"
+      ]
+    },
+    "economy": {
+      "articles": [
+        "Articles/2026-12-16_NIDCO-invites-investors-for-San-Fernando-Mayaro-highway.md"
+      ]
     }
   },
   "Authors": {
@@ -205,6 +251,11 @@
     "Nikita Braxton-Benjamin": {
       "articles": [
         "Articles/2026-12-16_Sales-rep-found-dead-in-San-Fernando-apartment.md"
+      ]
+    },
+    "Digital Desk": {
+      "articles": [
+        "Articles/2026-12-16_NIDCO-invites-investors-for-San-Fernando-Mayaro-highway.md"
       ]
     }
   }
