@@ -7,4 +7,5 @@ name: "Court of Appeal"
 
 ## Articles
 
-- [[Articles/2026-12-09_Appeal-court-cuts-NiQuan-payout-to-ex-VP-by-14M|Appeal court cuts NiQuan payout to ex VP by 14M]]
+- [[Articles/2026-12-17_Court-of-Appeal-reserves-judgment-in-Panday-vs-Alexande|Court of Appeal reserves judgment in Panday vs Alexande]]
+- [[Articles/2026-12-17_Teacher-loses-appeal-against-1m-defamation-award|Teacher loses appeal against 1m defamation award]]

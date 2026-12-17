@@ -7,4 +7,4 @@ name: "South Western Division"
 
 ## Articles
 
-- [[Articles/2026-10-20_They-will-kill-me-missing-man-found-shot-dead|They will kill me missing man found shot dead]]
+- [[Articles/2026-12-17_Police-make-35m-cocaine-haul-in-Point-Fortin|Police make 35m cocaine haul in Point Fortin]]

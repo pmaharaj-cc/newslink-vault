@@ -69,6 +69,134 @@
       "articles": [
         "Articles/2026-12-16_NIDCO-invites-investors-for-San-Fernando-Mayaro-highway.md"
       ]
+    },
+    "Phillip Alexander": {
+      "roles": [
+        "Minister"
+      ],
+      "statuses": [],
+      "articles": [
+        "Articles/2026-12-17_Court-of-Appeal-reserves-judgment-in-Panday-vs-Alexande.md"
+      ]
+    },
+    "Mickela Panday": {
+      "roles": [
+        "Leader"
+      ],
+      "statuses": [],
+      "articles": [
+        "Articles/2026-12-17_Court-of-Appeal-reserves-judgment-in-Panday-vs-Alexande.md"
+      ]
+    },
+    "Gillian Lucky": {
+      "roles": [
+        "Judge",
+        "Justice of Appeal"
+      ],
+      "statuses": [],
+      "articles": [
+        "Articles/2026-12-17_Court-of-Appeal-reserves-judgment-in-Panday-vs-Alexande.md",
+        "Articles/2026-12-17_Teacher-loses-appeal-against-1m-defamation-award.md"
+      ]
+    },
+    "Carla Brown-Antoine": {
+      "roles": [
+        "Judge"
+      ],
+      "statuses": [],
+      "articles": [
+        "Articles/2026-12-17_Court-of-Appeal-reserves-judgment-in-Panday-vs-Alexande.md"
+      ]
+    },
+    "Ricky Rahim": {
+      "roles": [
+        "Judge"
+      ],
+      "statuses": [],
+      "articles": [
+        "Articles/2026-12-17_Court-of-Appeal-reserves-judgment-in-Panday-vs-Alexande.md"
+      ]
+    },
+    "Saira Lakhan": {
+      "roles": [
+        "Attorney"
+      ],
+      "statuses": [],
+      "articles": [
+        "Articles/2026-12-17_Court-of-Appeal-reserves-judgment-in-Panday-vs-Alexande.md"
+      ]
+    },
+    "Justin Phelps": {
+      "roles": [
+        "Attorney"
+      ],
+      "statuses": [],
+      "articles": [
+        "Articles/2026-12-17_Court-of-Appeal-reserves-judgment-in-Panday-vs-Alexande.md"
+      ]
+    },
+    "Naresh Siewah": {
+      "roles": [
+        "Teacher"
+      ],
+      "statuses": [],
+      "articles": [
+        "Articles/2026-12-17_Teacher-loses-appeal-against-1m-defamation-award.md"
+      ]
+    },
+    "Davlin Thomas": {
+      "roles": [
+        "Former CEO"
+      ],
+      "statuses": [],
+      "articles": [
+        "Articles/2026-12-17_Teacher-loses-appeal-against-1m-defamation-award.md"
+      ]
+    },
+    "Mira Dean-Armorer": {
+      "roles": [
+        "Justice of Appeal"
+      ],
+      "statuses": [],
+      "articles": [
+        "Articles/2026-12-17_Teacher-loses-appeal-against-1m-defamation-award.md"
+      ]
+    },
+    "Eleanor Donaldson-Honeywell": {
+      "roles": [
+        "Justice of Appeal"
+      ],
+      "statuses": [],
+      "articles": [
+        "Articles/2026-12-17_Teacher-loses-appeal-against-1m-defamation-award.md"
+      ]
+    },
+    "Kerwin Francis": {
+      "roles": [
+        "Assistant Commissioner"
+      ],
+      "statuses": [],
+      "articles": [
+        "Articles/2026-12-17_Police-make-35m-cocaine-haul-in-Point-Fortin.md"
+      ]
+    },
+    "St Clair": {
+      "roles": [
+        "Assistant Superintendent"
+      ],
+      "statuses": [],
+      "articles": [
+        "Articles/2026-12-17_Police-make-35m-cocaine-haul-in-Point-Fortin.md"
+      ]
+    },
+    "Ramadhin": {
+      "roles": [
+        "Sergeant"
+      ],
+      "statuses": [],
+      "articles": [
+        "Articles/2026-12-17_Police-make-35m-cocaine-haul-in-Point-Fortin.md"
+      ]
     }
   },
   "Orgs": {
@@ -131,6 +259,37 @@
     "Bermudez Biscuit Company Limited": {
       "articles": [
         "Articles/2026-12-16_Dixee-cheese-and-guava-sandwich-biscuits-recalled-over-.md"
+      ]
+    },
+    "Law Association of Trinidad and Tobago": {
+      "articles": [
+        "Articles/2026-12-17_Court-of-Appeal-reserves-judgment-in-Panday-vs-Alexande.md"
+      ]
+    },
+    "Court of Appeal": {
+      "articles": [
+        "Articles/2026-12-17_Court-of-Appeal-reserves-judgment-in-Panday-vs-Alexande.md",
+        "Articles/2026-12-17_Teacher-loses-appeal-against-1m-defamation-award.md"
+      ]
+    },
+    "Ministry of Housing": {
+      "articles": [
+        "Articles/2026-12-17_Court-of-Appeal-reserves-judgment-in-Panday-vs-Alexande.md"
+      ]
+    },
+    "North Central Regional Health Authority": {
+      "articles": [
+        "Articles/2026-12-17_Teacher-loses-appeal-against-1m-defamation-award.md"
+      ]
+    },
+    "High Court": {
+      "articles": [
+        "Articles/2026-12-17_Teacher-loses-appeal-against-1m-defamation-award.md"
+      ]
+    },
+    "South Western Division": {
+      "articles": [
+        "Articles/2026-12-17_Police-make-35m-cocaine-haul-in-Point-Fortin.md"
       ]
     }
   },
@@ -210,31 +369,48 @@
     "Trinidad and Tobago": {
       "articles": [
         "Articles/2026-12-16_NIDCO-invites-investors-for-San-Fernando-Mayaro-highway.md",
-        "Articles/2026-12-16_Dixee-cheese-and-guava-sandwich-biscuits-recalled-over-.md"
+        "Articles/2026-12-16_Dixee-cheese-and-guava-sandwich-biscuits-recalled-over-.md",
+        "Articles/2026-12-17_Court-of-Appeal-reserves-judgment-in-Panday-vs-Alexande.md"
+      ]
+    },
+    "Trinidad": {
+      "articles": [
+        "Articles/2026-12-17_Teacher-loses-appeal-against-1m-defamation-award.md"
+      ]
+    },
+    "Point Fortin": {
+      "articles": [
+        "Articles/2026-12-17_Police-make-35m-cocaine-haul-in-Point-Fortin.md"
       ]
     }
   },
   "Topics": {
     "corruption": {
       "articles": [
-        "Articles/2026-12-15_Bail-increased-to-250000-for-Chamber-President.md"
+        "Articles/2026-12-15_Bail-increased-to-250000-for-Chamber-President.md",
+        "Articles/2026-12-17_Teacher-loses-appeal-against-1m-defamation-award.md"
       ]
     },
     "government": {
       "articles": [
         "Articles/2026-12-15_Bail-increased-to-250000-for-Chamber-President.md",
-        "Articles/2026-12-16_NIDCO-invites-investors-for-San-Fernando-Mayaro-highway.md"
+        "Articles/2026-12-16_NIDCO-invites-investors-for-San-Fernando-Mayaro-highway.md",
+        "Articles/2026-12-17_Court-of-Appeal-reserves-judgment-in-Panday-vs-Alexande.md",
+        "Articles/2026-12-17_Teacher-loses-appeal-against-1m-defamation-award.md"
       ]
     },
     "judiciary": {
       "articles": [
-        "Articles/2026-12-15_Bail-increased-to-250000-for-Chamber-President.md"
+        "Articles/2026-12-15_Bail-increased-to-250000-for-Chamber-President.md",
+        "Articles/2026-12-17_Court-of-Appeal-reserves-judgment-in-Panday-vs-Alexande.md",
+        "Articles/2026-12-17_Teacher-loses-appeal-against-1m-defamation-award.md"
       ]
     },
     "crime": {
       "articles": [
         "Articles/2026-12-16_Corporation-employee-shot-dead-in-rush-hour-traffic.md",
-        "Articles/2026-12-16_Sales-rep-found-dead-in-San-Fernando-apartment.md"
+        "Articles/2026-12-16_Sales-rep-found-dead-in-San-Fernando-apartment.md",
+        "Articles/2026-12-17_Police-make-35m-cocaine-haul-in-Point-Fortin.md"
       ]
     },
     "infrastructure": {

@@ -7,4 +7,4 @@ name: "Point Fortin"
 
 ## Articles
 
-- [[Articles/2026-11-12_Fire-forces-evacuation-of-La-Brea-Health-Centre|Fire forces evacuation of La Brea Health Centre]]
+- [[Articles/2026-12-17_Police-make-35m-cocaine-haul-in-Point-Fortin|Police make 35m cocaine haul in Point Fortin]]
