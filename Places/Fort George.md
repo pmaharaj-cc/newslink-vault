@@ -7,4 +7,4 @@ name: "Fort George"
 
 ## Articles
 
-- [[Articles/2026-12-07_Police-shooting-victim-lost-wife-17monthold-daughter-in|Police shooting victim lost wife 17monthold daughter in]]
+- [[Articles/2026-12-18_US-eases-travel-warning-for-TT-but-crime-concerns-remai|US eases travel warning for TT but crime concerns remai]]

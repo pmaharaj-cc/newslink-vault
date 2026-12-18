@@ -7,4 +7,4 @@ name: "foreign-affairs"
 
 ## Articles
 
-- [[Articles/2026-12-08_Mia-Mottley-among-Forbes-100-most-powerful-women|Mia Mottley among Forbes 100 most powerful women]]
+- [[Articles/2026-12-18_US-eases-travel-warning-for-TT-but-crime-concerns-remai|US eases travel warning for TT but crime concerns remai]]
