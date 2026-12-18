@@ -7,4 +7,4 @@ name: "disaster"
 
 ## Articles
 
-- [[Articles/2026-12-08_Boat-passengers-pull-drowning-American-ashore|Boat passengers pull drowning American ashore]]
+- [[Articles/2026-12-18_Beachgoers-urged-to-exercise-caution-amid-rough-seas|Beachgoers urged to exercise caution amid rough seas]]
