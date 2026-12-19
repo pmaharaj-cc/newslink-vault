@@ -7,4 +7,4 @@ name: "United Kingdom"
 
 ## Articles
 
-- [[Articles/2026-10-20_Basil-Ince-scholar-diplomat-and-sporting-icon-dies-at-9|Basil Ince scholar diplomat and sporting icon dies at 9]]
+- [[Articles/2026-12-18_Putting-TTs-electricity-rates-in-a-global-context|Putting TTs electricity rates in a global context]]

@@ -7,4 +7,4 @@ name: "Ukraine"
 
 ## Articles
 
-- [[Articles/2026-11-08_untitled|untitled]]
+- [[Articles/2026-12-18_Putting-TTs-electricity-rates-in-a-global-context|Putting TTs electricity rates in a global context]]

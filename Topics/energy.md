@@ -7,4 +7,6 @@ name: "energy"
 
 ## Articles
 
-- [[Articles/2026-12-14_Bids-requested-to-restart-refinery-in-Pointe--Pierre|Bids requested to restart refinery in Pointe  Pierre]]
+- [[Articles/2026-12-18_A-betrayal-of-public-trust|A betrayal of public trust]]
+- [[Articles/2026-12-18_Putting-TTs-electricity-rates-in-a-global-context|Putting TTs electricity rates in a global context]]
+- [[Articles/2026-12-18_Working-class-can-give-only-so-much|Working class can give only so much]]

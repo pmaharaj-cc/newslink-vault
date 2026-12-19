@@ -253,7 +253,8 @@
     },
     "Government of Trinidad and Tobago": {
       "articles": [
-        "Articles/2026-12-16_NIDCO-invites-investors-for-San-Fernando-Mayaro-highway.md"
+        "Articles/2026-12-16_NIDCO-invites-investors-for-San-Fernando-Mayaro-highway.md",
+        "Articles/2026-12-18_A-betrayal-of-public-trust.md"
       ]
     },
     "Bermudez Biscuit Company Limited": {
@@ -315,6 +316,11 @@
     "Trinidad and Tobago": {
       "articles": [
         "Articles/2026-12-18_US-eases-travel-warning-for-TT-but-crime-concerns-remai.md"
+      ]
+    },
+    "Ofgem": {
+      "articles": [
+        "Articles/2026-12-18_Putting-TTs-electricity-rates-in-a-global-context.md"
       ]
     }
   },
@@ -397,7 +403,10 @@
         "Articles/2026-12-16_Dixee-cheese-and-guava-sandwich-biscuits-recalled-over-.md",
         "Articles/2026-12-17_Court-of-Appeal-reserves-judgment-in-Panday-vs-Alexande.md",
         "Articles/2026-12-18_Beachgoers-urged-to-exercise-caution-amid-rough-seas.md",
-        "Articles/2026-12-18_US-eases-travel-warning-for-TT-but-crime-concerns-remai.md"
+        "Articles/2026-12-18_US-eases-travel-warning-for-TT-but-crime-concerns-remai.md",
+        "Articles/2026-12-18_A-betrayal-of-public-trust.md",
+        "Articles/2026-12-18_Putting-TTs-electricity-rates-in-a-global-context.md",
+        "Articles/2026-12-18_Working-class-can-give-only-so-much.md"
       ]
     },
     "Trinidad": {
@@ -480,13 +489,39 @@
       "articles": [
         "Articles/2026-12-18_US-eases-travel-warning-for-TT-but-crime-concerns-remai.md"
       ]
+    },
+    "United Kingdom": {
+      "articles": [
+        "Articles/2026-12-18_Putting-TTs-electricity-rates-in-a-global-context.md"
+      ]
+    },
+    "United States": {
+      "articles": [
+        "Articles/2026-12-18_Putting-TTs-electricity-rates-in-a-global-context.md"
+      ]
+    },
+    "Middle East": {
+      "articles": [
+        "Articles/2026-12-18_Putting-TTs-electricity-rates-in-a-global-context.md"
+      ]
+    },
+    "Ukraine": {
+      "articles": [
+        "Articles/2026-12-18_Putting-TTs-electricity-rates-in-a-global-context.md"
+      ]
+    },
+    "Iran": {
+      "articles": [
+        "Articles/2026-12-18_Putting-TTs-electricity-rates-in-a-global-context.md"
+      ]
     }
   },
   "Topics": {
     "corruption": {
       "articles": [
         "Articles/2026-12-15_Bail-increased-to-250000-for-Chamber-President.md",
-        "Articles/2026-12-17_Teacher-loses-appeal-against-1m-defamation-award.md"
+        "Articles/2026-12-17_Teacher-loses-appeal-against-1m-defamation-award.md",
+        "Articles/2026-12-18_Working-class-can-give-only-so-much.md"
       ]
     },
     "government": {
@@ -495,7 +530,9 @@
         "Articles/2026-12-16_NIDCO-invites-investors-for-San-Fernando-Mayaro-highway.md",
         "Articles/2026-12-17_Court-of-Appeal-reserves-judgment-in-Panday-vs-Alexande.md",
         "Articles/2026-12-17_Teacher-loses-appeal-against-1m-defamation-award.md",
-        "Articles/2026-12-18_US-eases-travel-warning-for-TT-but-crime-concerns-remai.md"
+        "Articles/2026-12-18_US-eases-travel-warning-for-TT-but-crime-concerns-remai.md",
+        "Articles/2026-12-18_A-betrayal-of-public-trust.md",
+        "Articles/2026-12-18_Working-class-can-give-only-so-much.md"
       ]
     },
     "judiciary": {
@@ -520,7 +557,10 @@
     },
     "economy": {
       "articles": [
-        "Articles/2026-12-16_NIDCO-invites-investors-for-San-Fernando-Mayaro-highway.md"
+        "Articles/2026-12-16_NIDCO-invites-investors-for-San-Fernando-Mayaro-highway.md",
+        "Articles/2026-12-18_A-betrayal-of-public-trust.md",
+        "Articles/2026-12-18_Putting-TTs-electricity-rates-in-a-global-context.md",
+        "Articles/2026-12-18_Working-class-can-give-only-so-much.md"
       ]
     },
     "health": {
@@ -541,6 +581,13 @@
     "foreign-affairs": {
       "articles": [
         "Articles/2026-12-18_US-eases-travel-warning-for-TT-but-crime-concerns-remai.md"
+      ]
+    },
+    "energy": {
+      "articles": [
+        "Articles/2026-12-18_A-betrayal-of-public-trust.md",
+        "Articles/2026-12-18_Putting-TTs-electricity-rates-in-a-global-context.md",
+        "Articles/2026-12-18_Working-class-can-give-only-so-much.md"
       ]
     }
   },
