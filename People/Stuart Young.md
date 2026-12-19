@@ -1,15 +1,15 @@
 ---
 type: person
 name: "Stuart Young"
-roles: [Opposition MP]
+roles: [Minister]
 legal_statuses: []
 tags: []
 ---
 
 # Stuart Young
 
-**Known roles:** Opposition MP
+**Known roles:** Minister
 
 ## Articles
 
-- [[Articles/2026-12-11_Rowleys-bank-accounts-to-be-examined|Rowleys bank accounts to be examined]]
+- [[Articles/2026-12-18_Blaming-PNM-is-not-a-defence|Blaming PNM is not a defence]]

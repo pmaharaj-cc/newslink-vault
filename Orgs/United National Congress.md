@@ -7,4 +7,4 @@ name: "United National Congress"
 
 ## Articles
 
-- [[Articles/2026-11-24_Century-old-problems-with-the-scrap-iron-industry|Century old problems with the scrap iron industry]]
+- [[Articles/2026-12-18_Blaming-PNM-is-not-a-defence|Blaming PNM is not a defence]]

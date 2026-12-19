@@ -14,3 +14,4 @@ name: "government"
 - [[Articles/2026-12-18_US-eases-travel-warning-for-TT-but-crime-concerns-remai|US eases travel warning for TT but crime concerns remai]]
 - [[Articles/2026-12-18_A-betrayal-of-public-trust|A betrayal of public trust]]
 - [[Articles/2026-12-18_Working-class-can-give-only-so-much|Working class can give only so much]]
+- [[Articles/2026-12-18_Blaming-PNM-is-not-a-defence|Blaming PNM is not a defence]]

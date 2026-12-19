@@ -7,5 +7,4 @@ name: "National Gas Company"
 
 ## Articles
 
-- [[Articles/2026-11-27_Race-baiting-distracts-from-real-issues|Race baiting distracts from real issues]]
-- [[Articles/2026-11-27_The-value-of-contractual-certainty|The value of contractual certainty]]
+- [[Articles/2026-12-18_Blaming-PNM-is-not-a-defence|Blaming PNM is not a defence]]

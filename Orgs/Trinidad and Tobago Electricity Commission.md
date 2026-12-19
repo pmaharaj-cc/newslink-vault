@@ -7,4 +7,4 @@ name: "Trinidad and Tobago Electricity Commission"
 
 ## Articles
 
-- [[Articles/2026-11-23_The-Menace-That-Is-Metal-Theft|The Menace That Is Metal Theft]]
+- [[Articles/2026-12-18_Blaming-PNM-is-not-a-defence|Blaming PNM is not a defence]]

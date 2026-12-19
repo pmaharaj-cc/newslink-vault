@@ -242,6 +242,15 @@
       "articles": [
         "Articles/2026-12-18_Moulded-by-good-parents.md"
       ]
+    },
+    "Stuart Young": {
+      "roles": [
+        "Minister"
+      ],
+      "statuses": [],
+      "articles": [
+        "Articles/2026-12-18_Blaming-PNM-is-not-a-defence.md"
+      ]
     }
   },
   "Orgs": {
@@ -293,13 +302,15 @@
     },
     "People's National Movement": {
       "articles": [
-        "Articles/2026-12-16_NIDCO-invites-investors-for-San-Fernando-Mayaro-highway.md"
+        "Articles/2026-12-16_NIDCO-invites-investors-for-San-Fernando-Mayaro-highway.md",
+        "Articles/2026-12-18_Blaming-PNM-is-not-a-defence.md"
       ]
     },
     "Government of Trinidad and Tobago": {
       "articles": [
         "Articles/2026-12-16_NIDCO-invites-investors-for-San-Fernando-Mayaro-highway.md",
-        "Articles/2026-12-18_A-betrayal-of-public-trust.md"
+        "Articles/2026-12-18_A-betrayal-of-public-trust.md",
+        "Articles/2026-12-18_Blaming-PNM-is-not-a-defence.md"
       ]
     },
     "Bermudez Biscuit Company Limited": {
@@ -371,6 +382,21 @@
     "University of Trinidad and Tobago": {
       "articles": [
         "Articles/2026-12-18_Moulded-by-good-parents.md"
+      ]
+    },
+    "United National Congress": {
+      "articles": [
+        "Articles/2026-12-18_Blaming-PNM-is-not-a-defence.md"
+      ]
+    },
+    "Trinidad and Tobago Electricity Commission": {
+      "articles": [
+        "Articles/2026-12-18_Blaming-PNM-is-not-a-defence.md"
+      ]
+    },
+    "National Gas Company": {
+      "articles": [
+        "Articles/2026-12-18_Blaming-PNM-is-not-a-defence.md"
       ]
     }
   },
@@ -457,7 +483,8 @@
         "Articles/2026-12-18_A-betrayal-of-public-trust.md",
         "Articles/2026-12-18_Putting-TTs-electricity-rates-in-a-global-context.md",
         "Articles/2026-12-18_Working-class-can-give-only-so-much.md",
-        "Articles/2026-12-18_Moulded-by-good-parents.md"
+        "Articles/2026-12-18_Moulded-by-good-parents.md",
+        "Articles/2026-12-18_Blaming-PNM-is-not-a-defence.md"
       ]
     },
     "Trinidad": {
@@ -566,7 +593,7 @@
         "Articles/2026-12-18_Putting-TTs-electricity-rates-in-a-global-context.md"
       ]
     },
-    "Curaçao": {
+    "CuraÃ§ao": {
       "articles": [
         "Articles/2026-12-18_Moulded-by-good-parents.md"
       ]
@@ -603,7 +630,8 @@
         "Articles/2026-12-17_Teacher-loses-appeal-against-1m-defamation-award.md",
         "Articles/2026-12-18_US-eases-travel-warning-for-TT-but-crime-concerns-remai.md",
         "Articles/2026-12-18_A-betrayal-of-public-trust.md",
-        "Articles/2026-12-18_Working-class-can-give-only-so-much.md"
+        "Articles/2026-12-18_Working-class-can-give-only-so-much.md",
+        "Articles/2026-12-18_Blaming-PNM-is-not-a-defence.md"
       ]
     },
     "judiciary": {
@@ -631,7 +659,8 @@
         "Articles/2026-12-16_NIDCO-invites-investors-for-San-Fernando-Mayaro-highway.md",
         "Articles/2026-12-18_A-betrayal-of-public-trust.md",
         "Articles/2026-12-18_Putting-TTs-electricity-rates-in-a-global-context.md",
-        "Articles/2026-12-18_Working-class-can-give-only-so-much.md"
+        "Articles/2026-12-18_Working-class-can-give-only-so-much.md",
+        "Articles/2026-12-18_Blaming-PNM-is-not-a-defence.md"
       ]
     },
     "health": {
@@ -658,7 +687,8 @@
       "articles": [
         "Articles/2026-12-18_A-betrayal-of-public-trust.md",
         "Articles/2026-12-18_Putting-TTs-electricity-rates-in-a-global-context.md",
-        "Articles/2026-12-18_Working-class-can-give-only-so-much.md"
+        "Articles/2026-12-18_Working-class-can-give-only-so-much.md",
+        "Articles/2026-12-18_Blaming-PNM-is-not-a-defence.md"
       ]
     },
     "culture": {
