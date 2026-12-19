@@ -197,6 +197,51 @@
       "articles": [
         "Articles/2026-12-17_Police-make-35m-cocaine-haul-in-Point-Fortin.md"
       ]
+    },
+    "Michael Burkett": {
+      "roles": [
+        "Captain"
+      ],
+      "statuses": [],
+      "articles": [
+        "Articles/2026-12-18_Moulded-by-good-parents.md"
+      ]
+    },
+    "Ayden Austin": {
+      "roles": [
+        "Player"
+      ],
+      "statuses": [],
+      "articles": [
+        "Articles/2026-12-18_Moulded-by-good-parents.md"
+      ]
+    },
+    "Josiah Jankey": {
+      "roles": [
+        "Player"
+      ],
+      "statuses": [],
+      "articles": [
+        "Articles/2026-12-18_Moulded-by-good-parents.md"
+      ]
+    },
+    "Curtis Burkett": {
+      "roles": [
+        "Head Coach"
+      ],
+      "statuses": [],
+      "articles": [
+        "Articles/2026-12-18_Moulded-by-good-parents.md"
+      ]
+    },
+    "Gideon Dickson": {
+      "roles": [
+        "Assistant Coach"
+      ],
+      "statuses": [],
+      "articles": [
+        "Articles/2026-12-18_Moulded-by-good-parents.md"
+      ]
     }
   },
   "Orgs": {
@@ -322,6 +367,11 @@
       "articles": [
         "Articles/2026-12-18_Putting-TTs-electricity-rates-in-a-global-context.md"
       ]
+    },
+    "University of Trinidad and Tobago": {
+      "articles": [
+        "Articles/2026-12-18_Moulded-by-good-parents.md"
+      ]
     }
   },
   "Places": {
@@ -406,7 +456,8 @@
         "Articles/2026-12-18_US-eases-travel-warning-for-TT-but-crime-concerns-remai.md",
         "Articles/2026-12-18_A-betrayal-of-public-trust.md",
         "Articles/2026-12-18_Putting-TTs-electricity-rates-in-a-global-context.md",
-        "Articles/2026-12-18_Working-class-can-give-only-so-much.md"
+        "Articles/2026-12-18_Working-class-can-give-only-so-much.md",
+        "Articles/2026-12-18_Moulded-by-good-parents.md"
       ]
     },
     "Trinidad": {
@@ -514,6 +565,26 @@
       "articles": [
         "Articles/2026-12-18_Putting-TTs-electricity-rates-in-a-global-context.md"
       ]
+    },
+    "Curaçao": {
+      "articles": [
+        "Articles/2026-12-18_Moulded-by-good-parents.md"
+      ]
+    },
+    "Barbados": {
+      "articles": [
+        "Articles/2026-12-18_Moulded-by-good-parents.md"
+      ]
+    },
+    "US Virgin Islands": {
+      "articles": [
+        "Articles/2026-12-18_Moulded-by-good-parents.md"
+      ]
+    },
+    "Piarco International Airport": {
+      "articles": [
+        "Articles/2026-12-18_Moulded-by-good-parents.md"
+      ]
     }
   },
   "Topics": {
@@ -588,6 +659,11 @@
         "Articles/2026-12-18_A-betrayal-of-public-trust.md",
         "Articles/2026-12-18_Putting-TTs-electricity-rates-in-a-global-context.md",
         "Articles/2026-12-18_Working-class-can-give-only-so-much.md"
+      ]
+    },
+    "culture": {
+      "articles": [
+        "Articles/2026-12-18_Moulded-by-good-parents.md"
       ]
     }
   },

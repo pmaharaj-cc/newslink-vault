@@ -7,5 +7,4 @@ name: "culture"
 
 ## Articles
 
-- [[Articles/2026-12-06_School-success-goes-beyond-boards|School success goes beyond boards]]
-- [[Articles/2026-12-07_Big-belly-may-be-a-warning|Big belly may be a warning]]
+- [[Articles/2026-12-18_Moulded-by-good-parents|Moulded by good parents]]
