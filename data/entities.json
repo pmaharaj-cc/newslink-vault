@@ -501,7 +501,8 @@
         "Articles/2026-12-18_Putting-TTs-electricity-rates-in-a-global-context.md",
         "Articles/2026-12-18_Working-class-can-give-only-so-much.md",
         "Articles/2026-12-18_Moulded-by-good-parents.md",
-        "Articles/2026-12-18_Blaming-PNM-is-not-a-defence.md"
+        "Articles/2026-12-18_Blaming-PNM-is-not-a-defence.md",
+        "Articles/2026-12-19_The-distraction-is-the-deception.md"
       ]
     },
     "Trinidad": {
@@ -611,7 +612,7 @@
         "Articles/2026-12-18_Putting-TTs-electricity-rates-in-a-global-context.md"
       ]
     },
-    "CuraÃÂ§ao": {
+    "CuraÃÂÃÂ§ao": {
       "articles": [
         "Articles/2026-12-18_Moulded-by-good-parents.md"
       ]
@@ -650,7 +651,8 @@
         "Articles/2026-12-18_A-betrayal-of-public-trust.md",
         "Articles/2026-12-18_Working-class-can-give-only-so-much.md",
         "Articles/2026-12-18_Blaming-PNM-is-not-a-defence.md",
-        "Articles/2026-12-19_Urgent-answers-needed-over-drug-shortages.md"
+        "Articles/2026-12-19_Urgent-answers-needed-over-drug-shortages.md",
+        "Articles/2026-12-19_The-distraction-is-the-deception.md"
       ]
     },
     "judiciary": {
@@ -679,7 +681,8 @@
         "Articles/2026-12-18_A-betrayal-of-public-trust.md",
         "Articles/2026-12-18_Putting-TTs-electricity-rates-in-a-global-context.md",
         "Articles/2026-12-18_Working-class-can-give-only-so-much.md",
-        "Articles/2026-12-18_Blaming-PNM-is-not-a-defence.md"
+        "Articles/2026-12-18_Blaming-PNM-is-not-a-defence.md",
+        "Articles/2026-12-19_The-distraction-is-the-deception.md"
       ]
     },
     "health": {
@@ -715,6 +718,16 @@
       "articles": [
         "Articles/2026-12-18_Moulded-by-good-parents.md"
       ]
+    },
+    "housing": {
+      "articles": [
+        "Articles/2026-12-19_The-distraction-is-the-deception.md"
+      ]
+    },
+    "social": {
+      "articles": [
+        "Articles/2026-12-19_The-distraction-is-the-deception.md"
+      ]
     }
   },
   "Authors": {
@@ -731,6 +744,11 @@
     "Digital Desk": {
       "articles": [
         "Articles/2026-12-16_NIDCO-invites-investors-for-San-Fernando-Mayaro-highway.md"
+      ]
+    },
+    "Scarlet Benois-Selman": {
+      "articles": [
+        "Articles/2026-12-19_The-distraction-is-the-deception.md"
       ]
     }
   }

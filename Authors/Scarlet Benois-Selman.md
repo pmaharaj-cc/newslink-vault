@@ -7,4 +7,4 @@ name: "Scarlet Benois-Selman"
 
 ## Articles
 
-- [[Articles/2026-11-28_When-the-hammer-falls-let-it-fall-equally|When the hammer falls let it fall equally]]
+- [[Articles/2026-12-19_The-distraction-is-the-deception|The distraction is the deception]]

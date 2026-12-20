@@ -17,3 +17,4 @@ name: "Trinidad and Tobago"
 - [[Articles/2026-12-18_Working-class-can-give-only-so-much|Working class can give only so much]]
 - [[Articles/2026-12-18_Moulded-by-good-parents|Moulded by good parents]]
 - [[Articles/2026-12-18_Blaming-PNM-is-not-a-defence|Blaming PNM is not a defence]]
+- [[Articles/2026-12-19_The-distraction-is-the-deception|The distraction is the deception]]
