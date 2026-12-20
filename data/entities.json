@@ -251,6 +251,33 @@
       "articles": [
         "Articles/2026-12-18_Blaming-PNM-is-not-a-defence.md"
       ]
+    },
+    "Kern Campbell": {
+      "roles": [
+        "Vice-Principal"
+      ],
+      "statuses": [],
+      "articles": [
+        "Articles/2026-12-20_He-taught-generations-now-hes-dead.md"
+      ]
+    },
+    "Jamual Noel": {
+      "roles": [
+        "Victim"
+      ],
+      "statuses": [],
+      "articles": [
+        "Articles/2026-12-20_He-taught-generations-now-hes-dead.md"
+      ]
+    },
+    "Raymond Dean": {
+      "roles": [
+        "Victim"
+      ],
+      "statuses": [],
+      "articles": [
+        "Articles/2026-12-20_He-taught-generations-now-hes-dead.md"
+      ]
     }
   },
   "Orgs": {
@@ -413,6 +440,31 @@
       "articles": [
         "Articles/2026-12-19_Urgent-answers-needed-over-drug-shortages.md"
       ]
+    },
+    "Market Facts & Opinions": {
+      "articles": [
+        "Articles/2026-12-20_Worried-weary-and-watching-every-dollar.md"
+      ]
+    },
+    "Diego Martin Secondary School": {
+      "articles": [
+        "Articles/2026-12-20_He-taught-generations-now-hes-dead.md"
+      ]
+    },
+    "Corner Star Lounge": {
+      "articles": [
+        "Articles/2026-12-20_He-taught-generations-now-hes-dead.md"
+      ]
+    },
+    "Trinidad and Tobago Police Service": {
+      "articles": [
+        "Articles/2026-12-20_He-taught-generations-now-hes-dead.md"
+      ]
+    },
+    "Paramedics": {
+      "articles": [
+        "Articles/2026-12-20_He-taught-generations-now-hes-dead.md"
+      ]
     }
   },
   "Places": {
@@ -502,7 +554,8 @@
         "Articles/2026-12-18_Working-class-can-give-only-so-much.md",
         "Articles/2026-12-18_Moulded-by-good-parents.md",
         "Articles/2026-12-18_Blaming-PNM-is-not-a-defence.md",
-        "Articles/2026-12-19_The-distraction-is-the-deception.md"
+        "Articles/2026-12-19_The-distraction-is-the-deception.md",
+        "Articles/2026-12-20_Worried-weary-and-watching-every-dollar.md"
       ]
     },
     "Trinidad": {
@@ -612,7 +665,7 @@
         "Articles/2026-12-18_Putting-TTs-electricity-rates-in-a-global-context.md"
       ]
     },
-    "CuraÃÂÃÂ§ao": {
+    "CuraÃÂÃÂÃÂÃÂ§ao": {
       "articles": [
         "Articles/2026-12-18_Moulded-by-good-parents.md"
       ]
@@ -630,6 +683,21 @@
     "Piarco International Airport": {
       "articles": [
         "Articles/2026-12-18_Moulded-by-good-parents.md"
+      ]
+    },
+    "Maraval": {
+      "articles": [
+        "Articles/2026-12-20_He-taught-generations-now-hes-dead.md"
+      ]
+    },
+    "Saut D’eau Road": {
+      "articles": [
+        "Articles/2026-12-20_He-taught-generations-now-hes-dead.md"
+      ]
+    },
+    "Diego Martin": {
+      "articles": [
+        "Articles/2026-12-20_He-taught-generations-now-hes-dead.md"
       ]
     }
   },
@@ -667,7 +735,9 @@
         "Articles/2026-12-16_Corporation-employee-shot-dead-in-rush-hour-traffic.md",
         "Articles/2026-12-16_Sales-rep-found-dead-in-San-Fernando-apartment.md",
         "Articles/2026-12-17_Police-make-35m-cocaine-haul-in-Point-Fortin.md",
-        "Articles/2026-12-18_US-eases-travel-warning-for-TT-but-crime-concerns-remai.md"
+        "Articles/2026-12-18_US-eases-travel-warning-for-TT-but-crime-concerns-remai.md",
+        "Articles/2026-12-20_Worried-weary-and-watching-every-dollar.md",
+        "Articles/2026-12-20_He-taught-generations-now-hes-dead.md"
       ]
     },
     "infrastructure": {
@@ -682,7 +752,8 @@
         "Articles/2026-12-18_Putting-TTs-electricity-rates-in-a-global-context.md",
         "Articles/2026-12-18_Working-class-can-give-only-so-much.md",
         "Articles/2026-12-18_Blaming-PNM-is-not-a-defence.md",
-        "Articles/2026-12-19_The-distraction-is-the-deception.md"
+        "Articles/2026-12-19_The-distraction-is-the-deception.md",
+        "Articles/2026-12-20_Worried-weary-and-watching-every-dollar.md"
       ]
     },
     "health": {
@@ -726,7 +797,8 @@
     },
     "social": {
       "articles": [
-        "Articles/2026-12-19_The-distraction-is-the-deception.md"
+        "Articles/2026-12-19_The-distraction-is-the-deception.md",
+        "Articles/2026-12-20_Worried-weary-and-watching-every-dollar.md"
       ]
     }
   },
