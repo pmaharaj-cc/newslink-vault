@@ -15,3 +15,4 @@ name: "government"
 - [[Articles/2026-12-18_A-betrayal-of-public-trust|A betrayal of public trust]]
 - [[Articles/2026-12-18_Working-class-can-give-only-so-much|Working class can give only so much]]
 - [[Articles/2026-12-18_Blaming-PNM-is-not-a-defence|Blaming PNM is not a defence]]
+- [[Articles/2026-12-19_Urgent-answers-needed-over-drug-shortages|Urgent answers needed over drug shortages]]
