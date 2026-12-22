@@ -7,4 +7,4 @@ name: "Government"
 
 ## Articles
 
-- [[Articles/2026-11-09_Preserve-the-beacon-of-the-East-West-Corridor|Preserve the beacon of the East West Corridor]]
+- [[Articles/2026-12-21_Punished-for-progress|Punished for progress]]
