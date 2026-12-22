@@ -1,5 +1,11 @@
 name: Pipeline Health Check
 
+# The Cloudflare worker commits "news: ..." only when it ingests new articles.
+# A run that finds nothing new leaves no commit and no other heartbeat, so a
+# miss can be a real stall or a quiet period. This check still fails when the
+# newest news: commit is older than 26 hours, and the failure log prints that
+# commit's timestamp, its age, and the threshold.
+
 on:
   schedule:
     - cron: "0 14 * * *"
@@ -14,9 +20,26 @@ jobs:
           fetch-depth: 0
       - name: Check for recent news commits
         run: |
-          RECENT=$(git log --since='26 hours ago' --grep='^news:' --oneline -1)
+          THRESHOLD_HOURS=26
+          RECENT=$(git log --since="${THRESHOLD_HOURS} hours ago" --grep='^news:' --oneline -1)
           if [ -z "$RECENT" ]; then
-            echo "::warning::No news: commit in the last 26 hours — Cloudflare worker may be down"
+            LAST_SHA=$(git log --grep='^news:' --format='%H' -1)
+            LAST_ISO=$(git log --grep='^news:' --format='%cI' -1)
+            LAST_EPOCH=$(git log --grep='^news:' --format='%ct' -1)
+            LAST_SUB=$(git log --grep='^news:' --format='%s' -1)
+            echo "Threshold: ${THRESHOLD_HOURS} hours"
+            if [ -z "$LAST_SHA" ]; then
+              echo "Last news commit: none"
+              echo "::warning::No news: commit in the last ${THRESHOLD_HOURS} hours, and none in history. The worker commits only when new articles arrive, so this may be a stall or a quiet period."
+            else
+              NOW_EPOCH=$(date +%s)
+              AGE_SEC=$((NOW_EPOCH - LAST_EPOCH))
+              AGE_HOURS=$((AGE_SEC / 3600))
+              AGE_MINS=$(((AGE_SEC % 3600) / 60))
+              echo "Last news commit: ${LAST_SHA} at ${LAST_ISO} (${AGE_HOURS}h ${AGE_MINS}m ago)"
+              echo "Subject: ${LAST_SUB}"
+              echo "::warning::No news: commit in the last ${THRESHOLD_HOURS} hours. Last was ${AGE_HOURS}h ${AGE_MINS}m ago at ${LAST_ISO}. The worker commits only when new articles arrive, so this may be a stall or a quiet period."
+            fi
             exit 1
           fi
           echo "Pipeline healthy: $RECENT"
