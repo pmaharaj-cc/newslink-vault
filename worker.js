@@ -361,12 +361,88 @@ function articleFilename(d, pubDate) {
   return `Articles/${date}_${slug}.md`;
 }
 
+function bytesToBase64(bytes) {
+  const alphabet = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/";
+  let out = "";
+  for (let i = 0; i < bytes.length; i += 3) {
+    const b0 = bytes[i];
+    const b1 = i + 1 < bytes.length ? bytes[i + 1] : 0;
+    const b2 = i + 2 < bytes.length ? bytes[i + 2] : 0;
+    const n = (b0 << 16) | (b1 << 8) | b2;
+    out += alphabet[(n >> 18) & 63];
+    out += alphabet[(n >> 12) & 63];
+    out += i + 1 < bytes.length ? alphabet[(n >> 6) & 63] : "=";
+    out += i + 2 < bytes.length ? alphabet[n & 63] : "=";
+  }
+  return out;
+}
+
+function base64ToBytes(b64) {
+  const alphabet = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/";
+  const clean = String(b64 == null ? "" : b64).replace(/\s/g, "");
+  if (!clean) return new Uint8Array(0);
+  if (clean.length % 4 === 1) throw new Error("invalid base64");
+  let s = clean;
+  while (s.length % 4) s += "=";
+  const out = [];
+  for (let i = 0; i < s.length; i += 4) {
+    const c2 = s[i + 2];
+    const c3 = s[i + 3];
+    const n0 = alphabet.indexOf(s[i]);
+    const n1 = alphabet.indexOf(s[i + 1]);
+    const n2 = c2 === "=" ? -1 : alphabet.indexOf(c2);
+    const n3 = c3 === "=" ? -1 : alphabet.indexOf(c3);
+    if (n0 < 0 || n1 < 0 || (c2 !== "=" && n2 < 0) || (c3 !== "=" && n3 < 0)) {
+      throw new Error("invalid base64");
+    }
+    const v2 = n2 < 0 ? 0 : n2;
+    const v3 = n3 < 0 ? 0 : n3;
+    const n = (n0 << 18) | (n1 << 12) | (v2 << 6) | v3;
+    out.push((n >> 16) & 255);
+    if (n2 >= 0) out.push((n >> 8) & 255);
+    if (n3 >= 0) out.push(n & 255);
+  }
+  return new Uint8Array(out);
+}
+
+function encodeUtf8Base64(text) {
+  return bytesToBase64(new TextEncoder().encode(text));
+}
+
+function decodeUtf8Base64(b64) {
+  return new TextDecoder("utf-8", { fatal: true }).decode(base64ToBytes(b64));
+}
+
+// Contents API: file bytes are base64. Over 1MB, content is empty and encoding is not base64.
+function githubFileText(data) {
+  if (!data || data.encoding !== "base64" || typeof data.content !== "string") {
+    throw new Error(`GitHub file content empty or truncated (encoding=${(data && data.encoding) || "none"})`);
+  }
+  return decodeUtf8Base64(data.content);
+}
+
+// Empty default only on a real 404. A 200 that fails to decode must not wipe the file.
+async function readGitHubJson(base, h, path, fallback) {
+  const res = await fetch(`${base}/contents/${path}`, { headers: h });
+  if (res.status === 404) return fallback;
+  if (!res.ok) throw new Error(`${path} HTTP ${res.status}`);
+  let text;
+  try {
+    text = githubFileText(await res.json());
+  } catch (e) {
+    throw new Error(`${path} exists but failed to decode; refusing to overwrite: ${e.message}`);
+  }
+  try {
+    return JSON.parse(text);
+  } catch (e) {
+    throw new Error(`${path} exists but failed to parse; refusing to overwrite: ${e.message}`);
+  }
+}
+
 async function ghGetFile(base, h, path) {
   const res = await fetch(`${base}/contents/${path}`, { headers: h });
   if (!res.ok) return null;
-  const data = await res.json();
-  if (data.encoding !== "base64") return null;
-  return atob(data.content.replace(/\n/g, ""));
+  return githubFileText(await res.json());
 }
 
 async function listArticleEntriesForDate(base, h, date, newEntries) {
@@ -434,30 +510,18 @@ async function runPipeline(env) {
   const h = ghH(env.GITHUB_TOKEN);
 
   const procRes = await fetch(`${base}/contents/data/processed.json`, { headers: h });
-  const procText = procRes.ok ? atob((await procRes.json()).content.replace(/\n/g, "")) : "[]";
+  const procText = procRes.ok ? githubFileText(await procRes.json()) : "[]";
   const processed = new Set(JSON.parse(procText));
 
-  let entities = { People: {}, Orgs: {}, Places: {}, Topics: {}, Authors: {} };
-  const entRes = await fetch(`${base}/contents/data/entities.json`, { headers: h });
-  if (entRes.ok) {
-    try {
-      const ed = await entRes.json();
-      entities = JSON.parse(atob(ed.content.replace(/\n/g, "")));
-    } catch (e) { /* keep default */ }
-  }
+  const entities = await readGitHubJson(base, h, "data/entities.json", {
+    People: {}, Orgs: {}, Places: {}, Topics: {}, Authors: {}
+  });
   for (const k of ["People", "Orgs", "Places", "Topics", "Authors"]) {
     if (!entities[k]) entities[k] = {};
   }
 
-  let debtRegistry = { entries: [] };
-  const debtRes = await fetch(`${base}/contents/data/debt_registry.json`, { headers: h });
-  if (debtRes.ok) {
-    try {
-      const dd = await debtRes.json();
-      debtRegistry = JSON.parse(atob(dd.content.replace(/\n/g, "")));
-    } catch (e) { /* keep default */ }
-    if (!debtRegistry.entries) debtRegistry.entries = [];
-  }
+  const debtRegistry = await readGitHubJson(base, h, "data/debt_registry.json", { entries: [] });
+  if (!debtRegistry.entries) debtRegistry.entries = [];
 
   const urlItems = await fetchRecentURLs();
   stats.candidates = urlItems.length;
