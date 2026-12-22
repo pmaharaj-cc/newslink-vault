@@ -560,7 +560,8 @@
         "Articles/2026-12-18_Moulded-by-good-parents.md",
         "Articles/2026-12-18_Blaming-PNM-is-not-a-defence.md",
         "Articles/2026-12-19_The-distraction-is-the-deception.md",
-        "Articles/2026-12-20_Worried-weary-and-watching-every-dollar.md"
+        "Articles/2026-12-20_Worried-weary-and-watching-every-dollar.md",
+        "Articles/2026-12-22_Two-Florida-properties-linked-to-TT-state-official.md"
       ]
     },
     "Trinidad": {
@@ -671,7 +672,7 @@
         "Articles/2026-12-18_Putting-TTs-electricity-rates-in-a-global-context.md"
       ]
     },
-    "CuraÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ§ao": {
+    "CuraÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ§ao": {
       "articles": [
         "Articles/2026-12-18_Moulded-by-good-parents.md"
       ]
@@ -696,7 +697,7 @@
         "Articles/2026-12-20_He-taught-generations-now-hes-dead.md"
       ]
     },
-    "Saut Dâeau Road": {
+    "Saut DÃ¢ÂÂeau Road": {
       "articles": [
         "Articles/2026-12-20_He-taught-generations-now-hes-dead.md"
       ]
@@ -705,6 +706,26 @@
       "articles": [
         "Articles/2026-12-20_He-taught-generations-now-hes-dead.md"
       ]
+    },
+    "Broward County, Florida": {
+      "articles": [
+        "Articles/2026-12-22_Two-Florida-properties-linked-to-TT-state-official.md"
+      ]
+    },
+    "Pembroke Pines": {
+      "articles": [
+        "Articles/2026-12-22_Two-Florida-properties-linked-to-TT-state-official.md"
+      ]
+    },
+    "Lauderhill": {
+      "articles": [
+        "Articles/2026-12-22_Two-Florida-properties-linked-to-TT-state-official.md"
+      ]
+    },
+    "Tamarac": {
+      "articles": [
+        "Articles/2026-12-22_Two-Florida-properties-linked-to-TT-state-official.md"
+      ]
     }
   },
   "Topics": {
@@ -712,7 +733,8 @@
       "articles": [
         "Articles/2026-12-15_Bail-increased-to-250000-for-Chamber-President.md",
         "Articles/2026-12-17_Teacher-loses-appeal-against-1m-defamation-award.md",
-        "Articles/2026-12-18_Working-class-can-give-only-so-much.md"
+        "Articles/2026-12-18_Working-class-can-give-only-so-much.md",
+        "Articles/2026-12-22_Two-Florida-properties-linked-to-TT-state-official.md"
       ]
     },
     "government": {
@@ -727,7 +749,8 @@
         "Articles/2026-12-18_Blaming-PNM-is-not-a-defence.md",
         "Articles/2026-12-19_Urgent-answers-needed-over-drug-shortages.md",
         "Articles/2026-12-19_The-distraction-is-the-deception.md",
-        "Articles/2026-12-21_Punished-for-progress.md"
+        "Articles/2026-12-21_Punished-for-progress.md",
+        "Articles/2026-12-22_Two-Florida-properties-linked-to-TT-state-official.md"
       ]
     },
     "judiciary": {
@@ -831,6 +854,11 @@
     "Scarlet Benois-Selman": {
       "articles": [
         "Articles/2026-12-19_The-distraction-is-the-deception.md"
+      ]
+    },
+    "Mark Bassant": {
+      "articles": [
+        "Articles/2026-12-22_Two-Florida-properties-linked-to-TT-state-official.md"
       ]
     }
   }

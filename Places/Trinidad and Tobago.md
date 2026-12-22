@@ -19,3 +19,4 @@ name: "Trinidad and Tobago"
 - [[Articles/2026-12-18_Blaming-PNM-is-not-a-defence|Blaming PNM is not a defence]]
 - [[Articles/2026-12-19_The-distraction-is-the-deception|The distraction is the deception]]
 - [[Articles/2026-12-20_Worried-weary-and-watching-every-dollar|Worried weary and watching every dollar]]
+- [[Articles/2026-12-22_Two-Florida-properties-linked-to-TT-state-official|Two Florida properties linked to TT state official]]
