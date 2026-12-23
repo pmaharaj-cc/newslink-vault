@@ -10288,7 +10288,8 @@
         "Articles/2026-10-18_The-child-pornography-investigation-no-one-can-find.md",
         "Articles/2026-11-23_Killing-Ants-with-Sledgehammers.md",
         "Articles/2026-11-29_Troubling-silence-over-CCJ-review.md",
-        "Articles/2026-12-15_Passenger-trapped-after-car-strikes-cow-on-highway.md"
+        "Articles/2026-12-15_Passenger-trapped-after-car-strikes-cow-on-highway.md",
+        "Articles/2026-12-23_High-ranking-TT-official-buys-2-Florida-properties.md"
       ]
     },
     "Police": {
@@ -10586,7 +10587,8 @@
         "Articles/2026-12-09_Faith-Discipline-and-the-Missing-Link-in-Education.md",
         "Articles/2026-12-16_NIDCO-invites-investors-for-San-Fernando-Mayaro-highway.md",
         "Articles/2026-12-18_A-betrayal-of-public-trust.md",
-        "Articles/2026-12-18_Blaming-PNM-is-not-a-defence.md"
+        "Articles/2026-12-18_Blaming-PNM-is-not-a-defence.md",
+        "Articles/2026-12-23_Chamber-warns-electricity-surcharge-could-increase-bill.md"
       ]
     },
     "Government of Venezuela": {
@@ -12678,7 +12680,8 @@
         "Articles/2026-11-04_Questions-for-TT-after-US-midterms.md",
         "Articles/2026-11-07_Must-US-political-shifts-spell-trouble.md",
         "Articles/2026-12-14_Paying-more-for-Privy-Council.md",
-        "Articles/2026-12-18_US-eases-travel-warning-for-TT-but-crime-concerns-remai.md"
+        "Articles/2026-12-18_US-eases-travel-warning-for-TT-but-crime-concerns-remai.md",
+        "Articles/2026-12-23_High-ranking-TT-official-buys-2-Florida-properties.md"
       ]
     },
     "US Navy SEALs": {
@@ -15645,6 +15648,16 @@
       "articles": [
         "Articles/2026-12-23_Appeal-Court-frees-up-FIU.md"
       ]
+    },
+    "Trinidad and Tobago Chamber of Industry and Commerce": {
+      "articles": [
+        "Articles/2026-12-23_Chamber-warns-electricity-surcharge-could-increase-bill.md"
+      ]
+    },
+    "Broward County": {
+      "articles": [
+        "Articles/2026-12-23_High-ranking-TT-official-buys-2-Florida-properties.md"
+      ]
     }
   },
   "Places": {
@@ -16136,7 +16149,9 @@
         "Articles/2026-12-18_Working-class-can-give-only-so-much.md",
         "Articles/2026-12-19_The-distraction-is-the-deception.md",
         "Articles/2026-12-20_Worried-weary-and-watching-every-dollar.md",
-        "Articles/2026-12-22_Two-Florida-properties-linked-to-TT-state-official.md"
+        "Articles/2026-12-22_Two-Florida-properties-linked-to-TT-state-official.md",
+        "Articles/2026-12-23_Chamber-warns-electricity-surcharge-could-increase-bill.md",
+        "Articles/2026-12-23_High-ranking-TT-official-buys-2-Florida-properties.md"
       ]
     },
     "Antigua and Barbuda": {
@@ -21101,22 +21116,31 @@
     },
     "Broward County, Florida": {
       "articles": [
-        "Articles/2026-12-22_Two-Florida-properties-linked-to-TT-state-official.md"
+        "Articles/2026-12-22_Two-Florida-properties-linked-to-TT-state-official.md",
+        "Articles/2026-12-23_High-ranking-TT-official-buys-2-Florida-properties.md"
       ]
     },
     "Pembroke Pines": {
       "articles": [
-        "Articles/2026-12-22_Two-Florida-properties-linked-to-TT-state-official.md"
+        "Articles/2026-12-22_Two-Florida-properties-linked-to-TT-state-official.md",
+        "Articles/2026-12-23_High-ranking-TT-official-buys-2-Florida-properties.md"
       ]
     },
     "Lauderhill": {
       "articles": [
-        "Articles/2026-12-22_Two-Florida-properties-linked-to-TT-state-official.md"
+        "Articles/2026-12-22_Two-Florida-properties-linked-to-TT-state-official.md",
+        "Articles/2026-12-23_High-ranking-TT-official-buys-2-Florida-properties.md"
       ]
     },
     "Tamarac": {
       "articles": [
-        "Articles/2026-12-22_Two-Florida-properties-linked-to-TT-state-official.md"
+        "Articles/2026-12-22_Two-Florida-properties-linked-to-TT-state-official.md",
+        "Articles/2026-12-23_High-ranking-TT-official-buys-2-Florida-properties.md"
+      ]
+    },
+    "Mainland14/Faircrest 14": {
+      "articles": [
+        "Articles/2026-12-23_High-ranking-TT-official-buys-2-Florida-properties.md"
       ]
     }
   },
@@ -21855,7 +21879,9 @@
         "Articles/2026-12-19_Urgent-answers-needed-over-drug-shortages.md",
         "Articles/2026-12-21_Punished-for-progress.md",
         "Articles/2026-12-22_Two-Florida-properties-linked-to-TT-state-official.md",
-        "Articles/2026-12-23_Appeal-Court-frees-up-FIU.md"
+        "Articles/2026-12-23_Appeal-Court-frees-up-FIU.md",
+        "Articles/2026-12-23_Chamber-warns-electricity-surcharge-could-increase-bill.md",
+        "Articles/2026-12-23_High-ranking-TT-official-buys-2-Florida-properties.md"
       ]
     },
     "judiciary": {
@@ -21970,7 +21996,8 @@
         "Articles/2026-12-15_Bail-increased-to-250000-for-Chamber-President.md",
         "Articles/2026-12-17_Teacher-loses-appeal-against-1m-defamation-award.md",
         "Articles/2026-12-18_Working-class-can-give-only-so-much.md",
-        "Articles/2026-12-22_Two-Florida-properties-linked-to-TT-state-official.md"
+        "Articles/2026-12-22_Two-Florida-properties-linked-to-TT-state-official.md",
+        "Articles/2026-12-23_High-ranking-TT-official-buys-2-Florida-properties.md"
       ]
     },
     "parliament": {
@@ -22128,7 +22155,8 @@
         "Articles/2026-12-18_Working-class-can-give-only-so-much.md",
         "Articles/2026-12-19_The-distraction-is-the-deception.md",
         "Articles/2026-12-20_Worried-weary-and-watching-every-dollar.md",
-        "Articles/2026-12-21_Punished-for-progress.md"
+        "Articles/2026-12-21_Punished-for-progress.md",
+        "Articles/2026-12-23_Chamber-warns-electricity-surcharge-could-increase-bill.md"
       ]
     },
     "environment": {
@@ -22232,7 +22260,8 @@
         "Articles/2026-11-14_You-do-not-get-what-you-deserve-you-get-what-you-fight-.md",
         "Articles/2026-11-22_Powder-Keg-System.md",
         "Articles/2026-12-08_Mia-Mottley-among-Forbes-100-most-powerful-women.md",
-        "Articles/2026-12-18_US-eases-travel-warning-for-TT-but-crime-concerns-remai.md"
+        "Articles/2026-12-18_US-eases-travel-warning-for-TT-but-crime-concerns-remai.md",
+        "Articles/2026-12-23_High-ranking-TT-official-buys-2-Florida-properties.md"
       ]
     },
     "health": {
@@ -22530,7 +22559,8 @@
         "Articles/2026-12-18_Blaming-PNM-is-not-a-defence.md",
         "Articles/2026-12-18_Putting-TTs-electricity-rates-in-a-global-context.md",
         "Articles/2026-12-18_Working-class-can-give-only-so-much.md",
-        "Articles/2026-12-21_Punished-for-progress.md"
+        "Articles/2026-12-21_Punished-for-progress.md",
+        "Articles/2026-12-23_Chamber-warns-electricity-surcharge-could-increase-bill.md"
       ]
     },
     "social": {
@@ -22723,7 +22753,8 @@
         "Articles/2026-11-19_In-respect-of-Maloney.md",
         "Articles/2026-11-23_Killing-Ants-with-Sledgehammers.md",
         "Articles/2026-11-24_Where-will-the-iron-go.md",
-        "Articles/2026-12-19_The-distraction-is-the-deception.md"
+        "Articles/2026-12-19_The-distraction-is-the-deception.md",
+        "Articles/2026-12-23_High-ranking-TT-official-buys-2-Florida-properties.md"
       ]
     },
     "justice": {
