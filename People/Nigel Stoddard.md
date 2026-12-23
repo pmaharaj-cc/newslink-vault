@@ -1,16 +1,16 @@
 ---
 type: person
 name: "Nigel Stoddard"
-roles: []
+roles: [FIUTT director, Director]
 legal_statuses: []
-tags: ["person"]
+tags: []
 ---
 
 # Nigel Stoddard
 
-**Known roles:** Unknown
-
+**Known roles:** FIUTT director, Director
 
 ## Articles
 
 - [[Articles/2026-05-19_Ministry-and-FIUTT-renew-collaboration|Ministry and FIUTT renew collaboration]]
+- [[Articles/2026-12-23_Appeal-Court-frees-up-FIU|Appeal Court frees up FIU]]

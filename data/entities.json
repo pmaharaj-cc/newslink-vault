@@ -16,13 +16,15 @@
     },
     "Devindra Rampersad": {
       "roles": [
-        "Judge"
+        "Judge",
+        "Justice"
       ],
       "statuses": [],
       "articles": [
         "Articles/2026-05-15_Finance-Ministry-ordered-to-disclose-lawyer-fees.md",
         "Articles/2026-10-14_Aboud-ordered-to-pay-investment-adviser-25000-over-thre.md",
-        "Articles/2026-11-02_Frank-Seepersad-among-5-elevated-to-Appeal-Court.md"
+        "Articles/2026-11-02_Frank-Seepersad-among-5-elevated-to-Appeal-Court.md",
+        "Articles/2026-12-23_Appeal-Court-frees-up-FIU.md"
       ]
     },
     "Ravi Balgobin Maharaj": {
@@ -793,11 +795,13 @@
     },
     "Nigel Stoddard": {
       "roles": [
-        "FIUTT director"
+        "FIUTT director",
+        "Director"
       ],
       "statuses": [],
       "articles": [
-        "Articles/2026-05-19_Ministry-and-FIUTT-renew-collaboration.md"
+        "Articles/2026-05-19_Ministry-and-FIUTT-renew-collaboration.md",
+        "Articles/2026-12-23_Appeal-Court-frees-up-FIU.md"
       ]
     },
     "Natalie Willis": {
@@ -2497,7 +2501,8 @@
       "statuses": [],
       "articles": [
         "Articles/2026-05-25_When-was-Kaia-a-suspect---Griffith-questions-TTPS.md",
-        "Articles/2026-06-22_Paying-police-to-not-police.md"
+        "Articles/2026-06-22_Paying-police-to-not-police.md",
+        "Articles/2026-12-23_Appeal-Court-frees-up-FIU.md"
       ]
     },
     "Nkosi Nunes": {
@@ -3132,7 +3137,8 @@
       "statuses": [],
       "articles": [
         "Articles/2026-05-28_Appeal-Court-revives-cops-discrimination-claim-against-.md",
-        "Articles/2026-08-07_Retrial-ordered-but-appeal-court-says-2030-start-is-una.md"
+        "Articles/2026-08-07_Retrial-ordered-but-appeal-court-says-2030-start-is-una.md",
+        "Articles/2026-12-23_Appeal-Court-frees-up-FIU.md"
       ]
     },
     "Marissa Robertson": {
@@ -6181,7 +6187,8 @@
       "statuses": [],
       "articles": [
         "Articles/2026-07-13_Court-upholds-Customs-bid-to-recover-95000-from-importe.md",
-        "Articles/2026-08-07_Retrial-ordered-but-appeal-court-says-2030-start-is-una.md"
+        "Articles/2026-08-07_Retrial-ordered-but-appeal-court-says-2030-start-is-una.md",
+        "Articles/2026-12-23_Appeal-Court-frees-up-FIU.md"
       ]
     },
     "Jacqueline Wilson": {
@@ -6428,13 +6435,15 @@
     },
     "Mark Mohammed": {
       "roles": [
-        "Justice of Appeal"
+        "Justice of Appeal",
+        "Justice"
       ],
       "statuses": [],
       "articles": [
         "Articles/2026-07-17_Freedom-hangs-in-balance-judges-considering-release.md",
         "Articles/2026-07-18_Hadeeds-remain-behind-bars.md",
-        "Articles/2026-12-09_Appeal-court-cuts-NiQuan-payout-to-ex-VP-by-14M.md"
+        "Articles/2026-12-09_Appeal-court-cuts-NiQuan-payout-to-ex-VP-by-14M.md",
+        "Articles/2026-12-23_Appeal-Court-frees-up-FIU.md"
       ]
     },
     "James Eadie": {
@@ -9900,6 +9909,22 @@
       "articles": [
         "Articles/2026-12-20_He-taught-generations-now-hes-dead.md"
       ]
+    },
+    "Nicole Dyer-Griffith": {
+      "roles": [],
+      "statuses": [],
+      "articles": [
+        "Articles/2026-12-23_Appeal-Court-frees-up-FIU.md"
+      ]
+    },
+    "Dwight Andrews": {
+      "roles": [
+        "Businessman"
+      ],
+      "statuses": [],
+      "articles": [
+        "Articles/2026-12-23_Appeal-Court-frees-up-FIU.md"
+      ]
     }
   },
   "Orgs": {
@@ -10471,7 +10496,8 @@
         "Articles/2026-11-02_Frank-Seepersad-among-5-elevated-to-Appeal-Court.md",
         "Articles/2026-11-27_The-value-of-contractual-certainty.md",
         "Articles/2026-12-09_Appeal-court-cuts-NiQuan-payout-to-ex-VP-by-14M.md",
-        "Articles/2026-12-17_Teacher-loses-appeal-against-1m-defamation-award.md"
+        "Articles/2026-12-17_Teacher-loses-appeal-against-1m-defamation-award.md",
+        "Articles/2026-12-23_Appeal-Court-frees-up-FIU.md"
       ]
     },
     "Jusamco Pavers Ltd": {
@@ -11450,7 +11476,8 @@
         "Articles/2026-12-03_Privy-Council-dismisses-OWTU-appeal-in-Petrotrin-restru.md",
         "Articles/2026-12-09_Appeal-court-cuts-NiQuan-payout-to-ex-VP-by-14M.md",
         "Articles/2026-12-17_Court-of-Appeal-reserves-judgment-in-Panday-vs-Alexande.md",
-        "Articles/2026-12-17_Teacher-loses-appeal-against-1m-defamation-award.md"
+        "Articles/2026-12-17_Teacher-loses-appeal-against-1m-defamation-award.md",
+        "Articles/2026-12-23_Appeal-Court-frees-up-FIU.md"
       ]
     },
     "Bank of N.T. Butterfield & Son": {
@@ -11894,7 +11921,8 @@
         "Articles/2026-07-18_Woman-to-get-103000-in-police-assault-case.md",
         "Articles/2026-07-24_Candour-before-the-Court.md",
         "Articles/2026-07-29_Public-sex-offenders-website-back-online.md",
-        "Articles/2026-10-28_Cop-beats-and-wrongfully-arrests-man-taxpayers-get-1620.md"
+        "Articles/2026-10-28_Cop-beats-and-wrongfully-arrests-man-taxpayers-get-1620.md",
+        "Articles/2026-12-23_Appeal-Court-frees-up-FIU.md"
       ]
     },
     "House of Representatives": {
@@ -15611,6 +15639,11 @@
     "Market Facts & Opinions": {
       "articles": [
         "Articles/2026-12-20_Worried-weary-and-watching-every-dollar.md"
+      ]
+    },
+    "Financial Intelligence Unit": {
+      "articles": [
+        "Articles/2026-12-23_Appeal-Court-frees-up-FIU.md"
       ]
     }
   },
@@ -21821,7 +21854,8 @@
         "Articles/2026-12-19_The-distraction-is-the-deception.md",
         "Articles/2026-12-19_Urgent-answers-needed-over-drug-shortages.md",
         "Articles/2026-12-21_Punished-for-progress.md",
-        "Articles/2026-12-22_Two-Florida-properties-linked-to-TT-state-official.md"
+        "Articles/2026-12-22_Two-Florida-properties-linked-to-TT-state-official.md",
+        "Articles/2026-12-23_Appeal-Court-frees-up-FIU.md"
       ]
     },
     "judiciary": {
@@ -21904,7 +21938,8 @@
         "Articles/2026-12-14_Paying-more-for-Privy-Council.md",
         "Articles/2026-12-15_Bail-increased-to-250000-for-Chamber-President.md",
         "Articles/2026-12-17_Court-of-Appeal-reserves-judgment-in-Panday-vs-Alexande.md",
-        "Articles/2026-12-17_Teacher-loses-appeal-against-1m-defamation-award.md"
+        "Articles/2026-12-17_Teacher-loses-appeal-against-1m-defamation-award.md",
+        "Articles/2026-12-23_Appeal-Court-frees-up-FIU.md"
       ]
     },
     "corruption": {
