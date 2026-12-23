@@ -2,8 +2,9 @@
 (function () {
   "use strict";
 
-  // Site API first, then the vault file from either common static root.
-  const SOURCES = ["/api/graph", "../data/entities.json", "./data/entities.json"];
+  // Graph JSON comes only from the same-origin proxy.
+  const GRAPH_URL = "/api/graph";
+  const ARTICLE_INDEX_URL = "data/articles.json";
   const TYPE_DEFS = [
     { schema: "People", label: "People" },
     { schema: "Orgs", label: "Organizations" },
@@ -399,6 +400,12 @@
   const tabBar = document.getElementById("types");
   const resultsEl = document.getElementById("results");
   const detailEl = document.getElementById("detail");
+  const evidenceEl = document.getElementById("evidence");
+  const evidenceClose = document.getElementById("evidence-close");
+  const evidenceScrim = document.getElementById("evidence-scrim");
+  const disclaimerEl = document.getElementById("disclaimer");
+  const disclaimerOpen = document.getElementById("disclaimer-open");
+  const disclaimerClose = document.getElementById("disclaimer-close");
   const listHeading = document.getElementById("list-heading");
   const canvas = document.getElementById("graph");
   const stage = document.getElementById("stage");
@@ -434,6 +441,7 @@
   let current = null;
   let pendingSelect = null;
   let graphStats = { entities: 0, articles: 0 };
+  let articleIndex = {};
 
   let ctx = null;
   let graphMode = "idle";
@@ -444,6 +452,10 @@
   let view = { nodes: [], edges: [], total1: 0, shown1: 0 };
   let cam = { x: 0, y: 0, k: 1 };
   let hoverId = null;
+  let hoverEdge = null;
+  let pinnedEdge = null;
+  let evidenceMode = "idle";
+  let disclaimerReturn = null;
   let pickA = null;
   let pickB = null;
   const pointers = new Map();
@@ -495,19 +507,55 @@
   }
 
   async function loadGraph() {
-    let lastError = null;
-    for (let i = 0; i < SOURCES.length; i++) {
-      try {
-        const res = await fetch(SOURCES[i], fetchOptions());
-        if (!res.ok) throw new Error("HTTP " + res.status);
-        const graph = unwrap(await res.json());
-        if (!graph) throw new Error("Unrecognized graph");
-        return graph;
-      } catch (error) {
-        lastError = error;
-      }
+    const res = await fetch(GRAPH_URL, fetchOptions());
+    if (!res.ok) throw new Error("HTTP " + res.status);
+    const graph = unwrap(await res.json());
+    if (!graph) throw new Error("Unrecognized graph");
+    return graph;
+  }
+
+  async function loadArticleIndex() {
+    try {
+      const res = await fetch(ARTICLE_INDEX_URL, fetchOptions());
+      if (!res.ok) return;
+      const data = await res.json();
+      if (!data || typeof data !== "object" || Array.isArray(data)) return;
+      articleIndex = data;
+    } catch (error) {
+      articleIndex = {};
     }
-    throw lastError || new Error("No data");
+  }
+
+  function safeHttpUrl(value) {
+    const url = String(value || "").trim();
+    if (!/^https?:\/\/\S+$/i.test(url)) return "";
+    return url;
+  }
+
+  function articleRecord(path) {
+    const base = articleView(path);
+    const meta = articleIndex[base.path];
+    if (!meta || typeof meta !== "object") return base;
+    const title = String(meta.title || "").trim();
+    const rawDate = String(meta.date || "").trim();
+    const date = /^\d{4}-\d{2}-\d{2}$/.test(rawDate) ? rawDate : base.date;
+    return {
+      date: date,
+      dateLabel: date ? formatDate(date) : (base.dateLabel || ""),
+      headline: title || base.headline,
+      path: base.path,
+      source: String(meta.source || "").trim(),
+      url: safeHttpUrl(meta.url)
+    };
+  }
+
+  function presentArticles(paths) {
+    const views = [];
+    for (let i = 0; i < paths.length; i++) views.push(articleRecord(paths[i]));
+    views.sort(function (a, b) {
+      return (b.date || "").localeCompare(a.date || "") || a.headline.localeCompare(b.headline);
+    });
+    return views;
   }
 
   function toPublic(ent) {
@@ -575,7 +623,7 @@
 
   function markSelection() {
     const buttons = resultsEl.querySelectorAll("button");
-    const key = current ? current.schemaType + "\n" + current.name : "";
+    const key = evidenceMode === "entity" && current ? current.schemaType + "\n" + current.name : "";
     buttons.forEach(function (btn) {
       const on = btn.getAttribute("data-key") === key;
       btn.classList.toggle("is-selected", on);
@@ -597,54 +645,137 @@
     return section;
   }
 
+  function typeBadge(type) {
+    const badge = el("span", "badge", type);
+    badge.setAttribute("data-type", type);
+    return badge;
+  }
+
+  function renderArticle(article) {
+    const item = el("li", "article");
+    const time = el("time", null, article.dateLabel || "Undated");
+    if (article.date) time.setAttribute("datetime", article.date);
+    item.appendChild(time);
+    const body = el("div", "article-body");
+    body.appendChild(el("span", "article-title", article.headline || "Untitled"));
+    if (article.url) {
+      const link = document.createElement("a");
+      link.className = "source-link";
+      link.href = article.url;
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+      link.textContent = article.source || "Original source";
+      body.appendChild(link);
+    } else if (article.source) {
+      body.appendChild(el("span", "article-source", article.source));
+    }
+    item.appendChild(body);
+    return item;
+  }
+
+  function articleBlock(views, title) {
+    const block = el("section");
+    block.appendChild(el("h3", null, title));
+    if (!views.length) {
+      block.appendChild(el("p", "none", "None recorded"));
+      return block;
+    }
+    const list = el("ul", "articles");
+    const frag = document.createDocumentFragment();
+    views.forEach(function (article) { frag.appendChild(renderArticle(article)); });
+    list.appendChild(frag);
+    block.appendChild(list);
+    return block;
+  }
+
+  function entityButton(ent) {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "linkish";
+    btn.textContent = ent.shown;
+    btn.addEventListener("click", function () {
+      window.NL.select(ent.type, ent.name, { keepView: true });
+    });
+    return btn;
+  }
+
+  function openEvidence() {
+    if (evidenceEl) evidenceEl.classList.add("is-open");
+    if (evidenceScrim) evidenceScrim.classList.add("is-on");
+  }
+
+  function scrollEvidenceTop() {
+    if (evidenceEl) evidenceEl.scrollTop = 0;
+  }
+
+  function resetEvidence() {
+    evidenceMode = "idle";
+    pinnedEdge = null;
+    if (evidenceEl) evidenceEl.classList.remove("is-open");
+    if (evidenceScrim) evidenceScrim.classList.remove("is-on");
+    if (detailEl) {
+      clear(detailEl);
+      detailEl.appendChild(el("p", "placeholder", "Select a result, a point on the map, or a connecting line to see the articles behind it."));
+    }
+    markSelection();
+    if (ctx) draw();
+  }
+
   function renderDetail(ent) {
     clear(detailEl);
     const head = el("div", "detail-head");
     head.appendChild(el("h2", null, ent.shown));
     const meta = el("p", "detail-meta");
-    const badge = el("span", "badge", ent.type);
-    badge.setAttribute("data-type", ent.type);
-    meta.appendChild(badge);
+    meta.appendChild(typeBadge(ent.type));
     meta.appendChild(document.createTextNode(
       count(ent.articleCount, "article", "articles") + " · " +
       count(ent.connectionCount, "connection", "connections")
     ));
     head.appendChild(meta);
     detailEl.appendChild(head);
+    detailEl.appendChild(sectionList("Roles", ent.roles, "chips", function (role) {
+      return el("li", null, role);
+    }, "None recorded"));
+    detailEl.appendChild(sectionList("Statuses", ent.statusEntries, "statuses", function (status) {
+      const item = el("li", "status-item");
+      item.appendChild(el("span", "status-label", status.label));
+      if (status.meta) item.appendChild(el("span", "status-meta", status.meta));
+      return item;
+    }, "None recorded"));
+    detailEl.appendChild(articleBlock(presentArticles(ent.articles), "Articles"));
+    openEvidence();
+  }
 
-    if (ent.schemaType === "People" || ent.roles.length) {
-      detailEl.appendChild(sectionList("Roles", ent.roles, "chips", function (role) {
-        return el("li", null, role);
-      }, "None recorded"));
-    }
-    if (ent.schemaType === "People" || ent.statusEntries.length) {
-      detailEl.appendChild(sectionList("Statuses", ent.statusEntries, "statuses", function (status) {
-        const item = el("li", "status-item");
-        item.appendChild(el("span", "status-label", status.label));
-        if (status.meta) item.appendChild(el("span", "status-meta", status.meta));
-        return item;
-      }, "None recorded"));
-    }
+  function renderEdgeDetail(a, b) {
+    clear(detailEl);
+    const views = presentArticles(sharedArticles(a, b));
+    const head = el("div", "detail-head");
+    head.appendChild(el("p", "evidence-kicker", "Connecting line"));
+    const title = el("h2");
+    title.appendChild(entityButton(a));
+    title.appendChild(document.createTextNode(" and "));
+    title.appendChild(entityButton(b));
+    head.appendChild(title);
+    const meta = el("p", "detail-meta");
+    meta.appendChild(typeBadge(a.type));
+    meta.appendChild(typeBadge(b.type));
+    meta.appendChild(document.createTextNode(count(views.length, "shared article", "shared articles")));
+    head.appendChild(meta);
+    detailEl.appendChild(head);
+    detailEl.appendChild(articleBlock(views, "Shared articles"));
+    openEvidence();
+  }
 
-    const block = el("section");
-    block.appendChild(el("h3", null, "Articles"));
-    if (!ent.articleViews.length) {
-      block.appendChild(el("p", "none", "None recorded"));
-    } else {
-      const list = el("ul", "articles");
-      const frag = document.createDocumentFragment();
-      ent.articleViews.forEach(function (article) {
-        const item = el("li", "article");
-        const time = el("time", null, article.dateLabel || "Undated");
-        if (article.date) time.setAttribute("datetime", article.date);
-        item.appendChild(time);
-        item.appendChild(el("span", null, article.headline));
-        frag.appendChild(item);
-      });
-      list.appendChild(frag);
-      block.appendChild(list);
-    }
-    detailEl.appendChild(block);
+  function showEdge(aId, bId) {
+    const a = entities[aId];
+    const b = entities[bId];
+    if (!a || !b || !detailEl) return;
+    evidenceMode = "edge";
+    pinnedEdge = { a: aId, b: bId };
+    renderEdgeDetail(a, b);
+    markSelection();
+    scrollEvidenceTop();
+    if (ctx) draw();
   }
 
   function render() {
@@ -676,7 +807,7 @@
         count(ent.articleCount, "article", "articles") + " · " +
         count(ent.connectionCount, "connection", "connections")));
       btn.appendChild(meta);
-      if (current && current.schemaType === ent.schemaType && current.name === ent.name) {
+      if (evidenceMode === "entity" && current && current.schemaType === ent.schemaType && current.name === ent.name) {
         btn.classList.add("is-selected");
         btn.setAttribute("aria-current", "true");
       }
@@ -715,6 +846,8 @@
     const ent = findEntity(type, name);
     if (!ent) return null;
     current = ent;
+    evidenceMode = "entity";
+    pinnedEdge = null;
     api.selected = {
       type: ent.type,
       schemaType: ent.schemaType,
@@ -725,11 +858,8 @@
     renderDetail(ent);
     markSelection();
     document.dispatchEvent(new CustomEvent("nl:select", { bubbles: true, detail: Object.assign({}, api.selected) }));
-    const keepView = opts && opts.keepView;
-    if (!keepView && window.matchMedia && window.matchMedia("(max-width: 800px)").matches && detailEl.scrollIntoView) {
-      const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-      detailEl.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
-    }
+    scrollEvidenceTop();
+    if (ctx) draw();
     return api.selected;
   }
 
@@ -744,11 +874,15 @@
   function showLoadFailure() {
     ready = false;
     listHeading.textContent = "Most connected";
-    setStatus("The news graph could not be loaded. Open this page from the site, or serve the repository so the data file can be read.");
+    setStatus("The news graph could not be loaded. Refresh the page in a moment.");
     clear(resultsEl);
     resultsEl.appendChild(el("li", "empty", "Nothing to browse yet. The list of connected names will show up here once the graph loads."));
+    evidenceMode = "idle";
+    pinnedEdge = null;
+    if (evidenceEl) evidenceEl.classList.remove("is-open");
+    if (evidenceScrim) evidenceScrim.classList.remove("is-on");
     clear(detailEl);
-    detailEl.appendChild(el("p", "placeholder", "Select a result to see roles, statuses, and the articles behind the connection."));
+    detailEl.appendChild(el("p", "placeholder", "Select a result, a point on the map, or a connecting line to see the articles behind it."));
     if (graphHint) {
       graphHint.hidden = false;
       graphHint.textContent = "The map will appear once the news graph loads.";
@@ -1010,7 +1144,7 @@
         ? "Shortest path: " + pathIds.map(function (id) { return entities[id].shown; }).join(", ")
         : graphMode === "ego" && focusId != null
           ? "Connections for " + entities[focusId].shown + ". " + countLabel()
-          : "Connection map. Select a result to center it. Drag to pan. Scroll or pinch to zoom.";
+          : "Connection map. Select a result to center it. Select a connecting line to read the articles behind it. Drag to pan. Scroll or pinch to zoom.";
       canvas.setAttribute("aria-label", label);
     }
     updateReadout();
@@ -1025,6 +1159,7 @@
 
   function rebuildView() {
     hoverId = null;
+    hoverEdge = null;
     if (tip) tip.hidden = true;
     if (canvas) canvas.classList.remove("is-hover", "is-dragging");
     if (!ready || (graphMode !== "path" && focusId == null)) {
@@ -1118,16 +1253,20 @@
       item.appendChild(badge);
       if (ent.legal) item.appendChild(el("span", "legal-tag", "Legal status"));
       if (i < ids.length - 1) {
-        const views = sharedArticles(entities[ids[i]], entities[ids[i + 1]]).map(articleView);
-        views.sort(function (a, b) {
-          return (b.date || "").localeCompare(a.date || "") || a.headline.localeCompare(b.headline);
-        });
+        const views = presentArticles(sharedArticles(entities[ids[i]], entities[ids[i + 1]]));
         let text = count(views.length, "shared article", "shared articles");
         if (views.length) {
           text += " · " + views[0].headline;
           if (views.length > 1) text += " · +" + (views.length - 1) + " more";
         }
-        item.appendChild(el("span", "path-note", text));
+        const note = document.createElement("button");
+        note.type = "button";
+        note.className = "path-note";
+        note.textContent = text;
+        (function (fromId, toId) {
+          note.addEventListener("click", function () { showEdge(fromId, toId); });
+        })(ids[i], ids[i + 1]);
+        item.appendChild(note);
       }
       list.appendChild(item);
     }
@@ -1277,6 +1416,7 @@
         choose(active);
       } else if (ev.key === "Escape") {
         ev.preventDefault();
+        ev.stopPropagation();
         close();
       }
     });
@@ -1362,11 +1502,12 @@
       const b = byId.get(edge.b);
       if (!a || !b) continue;
       const onPath = edge.path || isPathEdge(edge.a, edge.b);
+      const hot = sameEdge(hoverEdge, edge.a, edge.b) || sameEdge(pinnedEdge, edge.a, edge.b);
       ctx.beginPath();
       ctx.moveTo(a.x, a.y);
       ctx.lineTo(b.x, b.y);
-      ctx.strokeStyle = onPath ? PATH_COLOR : "rgba(183, 177, 162, 0.4)";
-      ctx.lineWidth = ((onPath ? 1.35 : 1) * edgeWidth(edge.shared)) / cam.k;
+      ctx.strokeStyle = hot ? "#f3efe4" : (onPath ? PATH_COLOR : "rgba(183, 177, 162, 0.4)");
+      ctx.lineWidth = ((hot ? 1.75 : (onPath ? 1.35 : 1)) * edgeWidth(edge.shared)) / cam.k;
       ctx.stroke();
     }
 
@@ -1482,6 +1623,59 @@
     return null;
   }
 
+  function sameEdge(edge, a, b) {
+    if (!edge) return false;
+    return (edge.a === a && edge.b === b) || (edge.a === b && edge.b === a);
+  }
+
+  function distToSegment(px, py, ax, ay, bx, by) {
+    const dx = bx - ax;
+    const dy = by - ay;
+    const len2 = dx * dx + dy * dy;
+    if (len2 <= 0.0001) return Math.hypot(px - ax, py - ay);
+    let t = ((px - ax) * dx + (py - ay) * dy) / len2;
+    if (t < 0) t = 0;
+    else if (t > 1) t = 1;
+    return Math.hypot(px - (ax + t * dx), py - (ay + t * dy));
+  }
+
+  function hitEdge(sx, sy) {
+    if (!view.edges.length) return null;
+    const world = screenToWorld(sx, sy);
+    const slop = 16 / cam.k;
+    const byId = new Map();
+    for (let i = 0; i < view.nodes.length; i++) byId.set(view.nodes[i].id, view.nodes[i]);
+    let best = null;
+    let bestDist = slop;
+    for (let i = 0; i < view.edges.length; i++) {
+      const edge = view.edges[i];
+      const a = byId.get(edge.a);
+      const b = byId.get(edge.b);
+      if (!a || !b) continue;
+      const dx = b.x - a.x;
+      const dy = b.y - a.y;
+      const len = Math.hypot(dx, dy);
+      if (len <= a.r + b.r + 8) continue;
+      const ux = dx / len;
+      const uy = dy / len;
+      const dist = distToSegment(
+        world.x, world.y,
+        a.x + ux * (a.r + 4), a.y + uy * (a.r + 4),
+        b.x - ux * (b.r + 4), b.y - uy * (b.r + 4)
+      );
+      if (dist < bestDist) {
+        bestDist = dist;
+        best = edge;
+      }
+    }
+    return best;
+  }
+
+  function edgeKey(edge) {
+    if (!edge) return "";
+    return edge.a < edge.b ? edge.a + ":" + edge.b : edge.b + ":" + edge.a;
+  }
+
   function localFromClient(x, y) {
     const rect = canvas.getBoundingClientRect();
     return { x: x - rect.left, y: y - rect.top };
@@ -1504,6 +1698,10 @@
         " with " + entities[node.via].shown));
     }
     tip.hidden = false;
+    positionTip(p);
+  }
+
+  function positionTip(p) {
     const rect = canvas.getBoundingClientRect();
     const tw = tip.offsetWidth || 180;
     const th = tip.offsetHeight || 64;
@@ -1515,16 +1713,34 @@
     tip.style.top = Math.max(8, y) + "px";
   }
 
+  function placeEdgeTip(edge, p) {
+    if (!tip) return;
+    if (!edge) {
+      tip.hidden = true;
+      return;
+    }
+    const a = entities[edge.a];
+    const b = entities[edge.b];
+    clear(tip);
+    tip.appendChild(el("strong", "tip-name", a.shown + " and " + b.shown));
+    tip.appendChild(el("span", "tip-meta", count(edge.shared, "shared article", "shared articles")));
+    tip.hidden = false;
+    positionTip(p);
+  }
+
   function hoverMove(ev) {
     const p = localFromClient(ev.clientX, ev.clientY);
     const node = hitNode(p.x, p.y);
+    const edge = node ? null : hitEdge(p.x, p.y);
     const id = node ? node.id : null;
-    if (id !== hoverId) {
+    if (id !== hoverId || edgeKey(edge) !== edgeKey(hoverEdge)) {
       hoverId = id;
-      canvas.classList.toggle("is-hover", id != null);
+      hoverEdge = edge;
+      canvas.classList.toggle("is-hover", id != null || edge != null);
       draw();
     }
-    placeTip(node, p);
+    if (node) placeTip(node, p);
+    else placeEdgeTip(edge, p);
   }
 
   function measurePinch() {
@@ -1543,6 +1759,8 @@
       if (!drag.moved && drag.node) {
         const ent = entities[drag.node.id];
         window.NL.select(ent.type, ent.name, { keepView: true });
+      } else if (!drag.moved && drag.edge) {
+        showEdge(drag.edge.a, drag.edge.b);
       }
       drag = null;
       canvas.classList.remove("is-dragging");
@@ -1612,6 +1830,7 @@
         return;
       }
       const p = localFromClient(ev.clientX, ev.clientY);
+      const node = hitNode(p.x, p.y);
       drag = {
         id: ev.pointerId,
         x0: ev.clientX,
@@ -1619,7 +1838,8 @@
         lx: ev.clientX,
         ly: ev.clientY,
         moved: false,
-        node: hitNode(p.x, p.y)
+        node: node,
+        edge: node ? null : hitEdge(p.x, p.y)
       };
     });
 
@@ -1660,8 +1880,9 @@
     canvas.addEventListener("pointercancel", endPointer);
     canvas.addEventListener("pointerleave", function () {
       if (drag) return;
-      if (hoverId == null && tip && tip.hidden) return;
+      if (hoverId == null && !hoverEdge && tip && tip.hidden) return;
       hoverId = null;
+      hoverEdge = null;
       canvas.classList.remove("is-hover");
       if (tip) tip.hidden = true;
       draw();
@@ -1742,20 +1963,75 @@
       btn.addEventListener("click", function () { setType(btn.getAttribute("data-type")); });
     });
     document.addEventListener("keydown", function (ev) {
+      if (ev.key === "Escape") {
+        if (disclaimerEl && !disclaimerEl.hidden) {
+          ev.preventDefault();
+          closeDisclaimer();
+          return;
+        }
+        const active = document.activeElement && document.activeElement.tagName;
+        if (active === "INPUT" || active === "TEXTAREA") return;
+        if (evidenceEl && evidenceEl.classList.contains("is-open")) {
+          ev.preventDefault();
+          resetEvidence();
+        }
+        return;
+      }
       if (ev.key !== "/" || ev.metaKey || ev.ctrlKey || ev.altKey) return;
+      if (disclaimerEl && !disclaimerEl.hidden) return;
       const tag = document.activeElement && document.activeElement.tagName;
       if (tag === "INPUT" || tag === "TEXTAREA") return;
       ev.preventDefault();
       qEl.focus();
     });
+    if (evidenceClose) evidenceClose.addEventListener("click", resetEvidence);
+    if (evidenceScrim) evidenceScrim.addEventListener("click", resetEvidence);
+    if (disclaimerOpen) disclaimerOpen.addEventListener("click", openDisclaimer);
+    if (disclaimerClose) disclaimerClose.addEventListener("click", closeDisclaimer);
+    if (disclaimerEl) {
+      disclaimerEl.addEventListener("click", function (ev) {
+        if (ev.target === disclaimerEl) closeDisclaimer();
+      });
+      disclaimerEl.addEventListener("keydown", function (ev) {
+        if (ev.key !== "Tab" || disclaimerEl.hidden) return;
+        const items = disclaimerEl.querySelectorAll("button, a[href]");
+        if (!items.length) return;
+        const first = items[0];
+        const last = items[items.length - 1];
+        if (ev.shiftKey && document.activeElement === first) {
+          ev.preventDefault();
+          last.focus();
+        } else if (!ev.shiftKey && document.activeElement === last) {
+          ev.preventDefault();
+          first.focus();
+        }
+      });
+    }
+  }
+
+  function openDisclaimer() {
+    if (!disclaimerEl) return;
+    disclaimerReturn = document.activeElement;
+    disclaimerEl.hidden = false;
+    if (disclaimerClose) disclaimerClose.focus();
+  }
+
+  function closeDisclaimer() {
+    if (!disclaimerEl || disclaimerEl.hidden) return;
+    disclaimerEl.hidden = true;
+    if (disclaimerReturn && disclaimerReturn.focus) disclaimerReturn.focus();
+    disclaimerReturn = null;
   }
 
   async function init() {
     if (!qEl || !statusEl || !tabBar || !resultsEl || !detailEl || !listHeading) return;
     bind();
     bindGraph();
+    const articlesReady = loadArticleIndex();
     try {
-      build(await loadGraph());
+      const graph = await loadGraph();
+      await articlesReady;
+      build(graph);
       render();
       updateChrome();
     } catch (error) {

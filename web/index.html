@@ -48,8 +48,8 @@
         </div>
       </div>
       <div class="stage" id="stage">
-        <canvas id="graph" tabindex="0" aria-label="Connection map. Select a result to center it. Drag to pan. Scroll or pinch to zoom."></canvas>
-        <p id="graph-hint" class="graph-hint">Select a result to center it here, or connect two names below.</p>
+        <canvas id="graph" tabindex="0" aria-label="Connection map. Select a result to center it. Select a connecting line to read the articles behind it. Drag to pan. Scroll or pinch to zoom."></canvas>
+        <p id="graph-hint" class="graph-hint">Select a result to center it here, choose a connecting line to read its articles, or connect two names below.</p>
         <div id="tip" class="tip" hidden></div>
       </div>
       <ul class="legend" aria-label="Node colors">
@@ -60,7 +60,7 @@
         <li><i data-type="Authors"></i>Author</li>
         <li><i class="legal-swatch"></i>Legal status</li>
       </ul>
-      <p class="legend-note">Line thickness follows how many articles two names share.</p>
+      <p class="legend-note">Line thickness follows how many articles two names share. Select a line to read them.</p>
       <div id="graph-readout" class="visually-hidden"></div>
       <form class="path-finder" id="path-form" autocomplete="off" aria-labelledby="path-heading">
         <h3 id="path-heading">Connect two names</h3>
@@ -87,9 +87,27 @@
         <h2 id="list-heading">Most connected</h2>
         <ul id="results"></ul>
       </section>
-      <aside id="detail" class="detail" aria-live="polite">
-        <p class="placeholder">Select a result to see roles, statuses, and the articles behind the connection.</p>
+      <aside id="evidence" class="detail" aria-labelledby="evidence-title">
+        <div class="drawer-bar">
+          <h2 id="evidence-title">Evidence</h2>
+          <button type="button" class="tool" id="evidence-close">Close</button>
+        </div>
+        <div id="detail" aria-live="polite">
+          <p class="placeholder">Select a result, a point on the map, or a connecting line to see the articles behind it.</p>
+        </div>
       </aside>
+    </div>
+    <footer class="site-foot">
+      <p>Automated index of published Trinidad &amp; Tobago news for public non-commercial reference. A shared article does not imply wrongdoing.</p>
+      <button type="button" class="linkish" id="disclaimer-open">Disclaimer</button>
+    </footer>
+  </div>
+  <button type="button" id="evidence-scrim" class="scrim" aria-label="Close evidence" tabindex="-1"></button>
+  <div id="disclaimer" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="disclaimer-title">
+    <div class="modal-card">
+      <h2 id="disclaimer-title">Disclaimer</h2>
+      <p>Automated index of published Trinidad &amp; Tobago news articles for public non-commercial reference. Co-occurrence in an article does not imply wrongdoing or any relationship beyond appearing in the same published report. Verify all details at the linked original news source.</p>
+      <button type="button" class="tool" id="disclaimer-close">Close</button>
     </div>
   </div>
   <noscript>
