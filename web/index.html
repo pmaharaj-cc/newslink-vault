@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#12140f">
-  <meta name="description" content="Search people, organizations, places, and topics connected across Trinidad and Tobago public news.">
+  <meta name="description" content="Search people, organizations, places, and topics, and trace how they connect across Trinidad and Tobago public news.">
   <title>T&amp;T Public News Connection Explorer</title>
   <link rel="stylesheet" href="styles.css">
 </head>
@@ -13,7 +13,7 @@
     <header class="mast">
       <p class="kicker">Trinidad and Tobago public news</p>
       <h1>T&amp;T Public News Connection Explorer</h1>
-      <p class="lede">See who and what shows up together across the public record. Search a name, or start with the most connected entries.</p>
+      <p class="lede">See who and what shows up together across the public record. Search a name, map the articles they share, or connect two names.</p>
     </header>
 
     <div class="controls">
@@ -30,6 +30,57 @@
       </div>
       <p id="status" class="status" role="status">Loading the news graph…</p>
     </div>
+
+    <section class="graph-panel" aria-labelledby="graph-heading">
+      <div class="graph-bar">
+        <div class="graph-title">
+          <h2 id="graph-heading">Connection map</h2>
+          <p id="graph-count" class="graph-count" aria-live="polite"></p>
+        </div>
+        <div class="graph-tools">
+          <button type="button" class="tool" id="hop-toggle" aria-pressed="false" aria-label="Show connections two steps away">2-hop</button>
+          <button type="button" class="tool" id="show-more" hidden>Show more</button>
+          <div class="zoom-tools" role="group" aria-label="Map zoom">
+            <button type="button" class="tool icon-tool" id="zoom-out" aria-label="Zoom out">−</button>
+            <button type="button" class="tool icon-tool" id="zoom-in" aria-label="Zoom in">+</button>
+            <button type="button" class="tool" id="zoom-fit">Fit</button>
+          </div>
+        </div>
+      </div>
+      <div class="stage" id="stage">
+        <canvas id="graph" tabindex="0" aria-label="Connection map. Select a result to center it. Drag to pan. Scroll or pinch to zoom."></canvas>
+        <p id="graph-hint" class="graph-hint">Select a result to center it here, or connect two names below.</p>
+        <div id="tip" class="tip" hidden></div>
+      </div>
+      <ul class="legend" aria-label="Node colors">
+        <li><i data-type="People"></i>Person</li>
+        <li><i data-type="Organizations"></i>Organization</li>
+        <li><i data-type="Places"></i>Place</li>
+        <li><i data-type="Topics"></i>Topic</li>
+        <li><i data-type="Authors"></i>Author</li>
+        <li><i class="legal-swatch"></i>Legal status</li>
+      </ul>
+      <p class="legend-note">Line thickness follows how many articles two names share.</p>
+      <div id="graph-readout" class="visually-hidden"></div>
+      <form class="path-finder" id="path-form" autocomplete="off" aria-labelledby="path-heading">
+        <h3 id="path-heading">Connect two names</h3>
+        <p class="path-help">Shortest chain of entries that show up in the same articles.</p>
+        <div class="path-fields">
+          <div class="combo">
+            <label for="path-a">Entity A</label>
+            <input id="path-a" type="text" role="combobox" autocomplete="off" spellcheck="false" aria-autocomplete="list" aria-expanded="false" aria-controls="path-a-list" placeholder="Search a name…">
+            <ul id="path-a-list" class="suggest" role="listbox" hidden></ul>
+          </div>
+          <div class="combo">
+            <label for="path-b">Entity B</label>
+            <input id="path-b" type="text" role="combobox" autocomplete="off" spellcheck="false" aria-autocomplete="list" aria-expanded="false" aria-controls="path-b-list" placeholder="Search a name…">
+            <ul id="path-b-list" class="suggest" role="listbox" hidden></ul>
+          </div>
+          <button type="submit" class="tool path-go" id="path-go">Find path</button>
+        </div>
+        <div id="path-result" class="path-result" role="status"></div>
+      </form>
+    </section>
 
     <div class="layout">
       <section class="list-pane" aria-labelledby="list-heading">
