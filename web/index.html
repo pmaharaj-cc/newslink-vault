@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#12140f">
+  <meta name="description" content="Search people, organizations, places, and topics connected across Trinidad and Tobago public news.">
+  <title>T&amp;T Public News Connection Explorer</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page">
+    <header class="mast">
+      <p class="kicker">Trinidad and Tobago public news</p>
+      <h1>T&amp;T Public News Connection Explorer</h1>
+      <p class="lede">See who and what shows up together across the public record. Search a name, or start with the most connected entries.</p>
+    </header>
+
+    <div class="controls">
+      <div class="search">
+        <label class="visually-hidden" for="q">Search entities</label>
+        <input id="q" type="search" placeholder="Search people, organizations, places, topics…" autocomplete="off" enterkeyhint="search" spellcheck="false">
+      </div>
+      <div class="tabs" id="types" role="tablist" aria-label="Filter by type">
+        <button type="button" role="tab" data-type="All" aria-selected="true">All</button>
+        <button type="button" role="tab" data-type="People" aria-selected="false">People</button>
+        <button type="button" role="tab" data-type="Organizations" aria-selected="false">Organizations</button>
+        <button type="button" role="tab" data-type="Places" aria-selected="false">Places</button>
+        <button type="button" role="tab" data-type="Topics" aria-selected="false">Topics</button>
+      </div>
+      <p id="status" class="status" role="status">Loading the news graph…</p>
+    </div>
+
+    <div class="layout">
+      <section class="list-pane" aria-labelledby="list-heading">
+        <h2 id="list-heading">Most connected</h2>
+        <ul id="results"></ul>
+      </section>
+      <aside id="detail" class="detail" aria-live="polite">
+        <p class="placeholder">Select a result to see roles, statuses, and the articles behind the connection.</p>
+      </aside>
+    </div>
+  </div>
+  <noscript>
+    <p class="status noscript">JavaScript is required to search this explorer.</p>
+  </noscript>
+  <script src="app.js"></script>
+</body>
+</html>
