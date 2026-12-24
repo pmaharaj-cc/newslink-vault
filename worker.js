@@ -3,6 +3,10 @@
  * v4: all entity stubs, typed wikilinks, junk filter, debt registry.
  */
 const SITEMAP = "https://trinidadexpress.com/tncms/sitemap/news.xml";
+const GUARDIAN_FEED = "https://news.google.com/rss/search?q=site:guardian.co.tt+when:1d&hl=en-TT&gl=TT&ceid=TT:en";
+const GOOGLE_BATCH = "https://news.google.com/_/DotsSplashUi/data/batchexecute";
+const EXPRESS_SOURCE = "trinidadexpress.com";
+const GUARDIAN_SOURCE = "Trinidad Guardian";
 const GROQ_URL = "https://api.groq.com/openai/v1/chat/completions";
 const GROQ_MODEL = "openai/gpt-oss-120b";
 const GH_REPO = "pmaharaj-cc/newslink-vault";
@@ -78,9 +82,24 @@ function dateTT(daysAgo) {
   return new Date(Date.now() + TT_OFFSET_MS - daysAgo * 86400000).toISOString().slice(0, 10);
 }
 
+function decodeXml(s) {
+  const named = String(s)
+    .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, "$1")
+    .replace(/&amp;/g, "&")
+    .replace(/&lt;/g, "<")
+    .replace(/&gt;/g, ">")
+    .replace(/&quot;/g, '"')
+    .replace(/&apos;/g, "'");
+  return named.replace(/&#(x?[0-9a-fA-F]+);/g, (all, n) => {
+    const cp = n[0] === "x" || n[0] === "X" ? parseInt(n.slice(1), 16) : parseInt(n, 10);
+    if (!Number.isFinite(cp) || cp < 0 || cp > 0x10FFFF || (cp >= 0xD800 && cp <= 0xDFFF)) return all;
+    return String.fromCodePoint(cp);
+  });
+}
+
 function xmlTag(block, tag) {
   const m = block.match(new RegExp(`<${tag}[^>]*>([\\s\\S]*?)<\\/${tag}>`));
-  return m ? m[1].trim().replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"') : "";
+  return m ? decodeXml(m[1].trim()) : "";
 }
 
 function safe(name) {
@@ -123,11 +142,175 @@ async function fetchRecentURLs() {
     if (!pub || pub.slice(0, 10) < cutoff) continue;
     if (url.includes("/sports/")) continue;
     seen.add(url);
-    articles.push({ url, pubDate: pub });
+    articles.push({ url, pubDate: pub, source: EXPRESS_SOURCE });
   }
 
   articles.sort((a, b) => b.pubDate.localeCompare(a.pubDate));
   return articles.slice(0, MAX_FETCH);
+}
+
+function cleanGuardianTitle(title) {
+  let t = String(title || "").trim();
+  const suffix = ` - ${GUARDIAN_SOURCE}`;
+  while (t.endsWith(suffix)) t = t.slice(0, -suffix.length).trim();
+  return t;
+}
+
+function isGuardianNonArticle(title) {
+  if (/^(home|search)$/i.test(title)) return true;
+  // Death notices: ALL-CAPS "SURNAME, FIRSTNAME" (the feed also uses a colon).
+  return /^[A-Z][A-Z .'\-]*(?:,|:)\s+[A-Z][A-Z .'\-]*(?:\s+\([A-Z][A-Z .'\-]*\))?(?:\s+nee\s+[A-Za-z][A-Za-z .'\-]*)?$/.test(title);
+}
+
+function guardianPubDate(rfc) {
+  const ms = Date.parse(rfc);
+  if (Number.isNaN(ms)) return "";
+  return new Date(ms + TT_OFFSET_MS).toISOString().slice(0, 19) + "-04:00";
+}
+
+function parseGuardianItems(xml) {
+  const cutoff = dateTT(LOOKBACK_DAYS);
+  const seen = new Set();
+  const articles = [];
+  for (const block of (xml.match(/<item>[\s\S]*?<\/item>/g) || [])) {
+    const title = cleanGuardianTitle(xmlTag(block, "title"));
+    const link = xmlTag(block, "link");
+    const pubDate = guardianPubDate(xmlTag(block, "pubDate"));
+    const description = xmlTag(block, "description");
+    const source = xmlTag(block, "source");
+    if (source !== GUARDIAN_SOURCE || !link || !title || seen.has(link)) continue;
+    if (isGuardianNonArticle(title)) continue;
+    if (!pubDate || pubDate.slice(0, 10) < cutoff) continue;
+    seen.add(link);
+    articles.push({
+      url: link,
+      googleLink: link,
+      pubDate,
+      source: GUARDIAN_SOURCE,
+      title,
+      description
+    });
+  }
+  articles.sort((a, b) => b.pubDate.localeCompare(a.pubDate));
+  return articles;
+}
+
+async function fetchGuardianItems() {
+  try {
+    const res = await fetch(GUARDIAN_FEED, { headers: { "User-Agent": "Mozilla/5.0" } });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    return parseGuardianItems(await res.text());
+  } catch (e) {
+    console.log(`Guardian feed failed: ${e.message}`);
+    return [];
+  }
+}
+
+function googleArticleId(link) {
+  const m = String(link).match(/\/articles\/([^?&#]+)/);
+  if (!m) return "";
+  try { return decodeURIComponent(m[1]); } catch (e) { return m[1]; }
+}
+
+function isGuardianUrl(url) {
+  try {
+    return /(^|\.)guardian\.co\.tt$/i.test(new URL(url).hostname);
+  } catch (e) {
+    return false;
+  }
+}
+
+function publisherUrlFromBatch(text) {
+  const cleaned = String(text).replace(/^\)\]\}'\s*/, "");
+  const fromNode = (node) => {
+    if (!Array.isArray(node)) return "";
+    if (node[0] === "wrb.fr" && node[1] === "Fbv4je" && typeof node[2] === "string") {
+      try {
+        const inner = JSON.parse(node[2]);
+        if (Array.isArray(inner) && inner[0] === "garturlres" && typeof inner[1] === "string") return inner[1];
+      } catch (e) { /* keep looking */ }
+    }
+    for (const child of node) {
+      const found = fromNode(child);
+      if (found) return found;
+    }
+    return "";
+  };
+  const read = (s) => {
+    try { return fromNode(JSON.parse(s)); } catch (e) { return ""; }
+  };
+  const direct = read(cleaned);
+  if (direct) return direct;
+  for (const line of cleaned.split("\n")) {
+    const t = line.trim();
+    if (!t.startsWith("[")) continue;
+    const url = read(t);
+    if (url) return url;
+  }
+  return "";
+}
+
+async function resolveGoogleNewsUrl(link) {
+  try {
+    const id = googleArticleId(link);
+    if (!id) return null;
+    const page = await fetch(link, { headers: { "User-Agent": "Mozilla/5.0" } });
+    if (!page.ok) return null;
+    const html = await page.text();
+    const sig = html.match(/data-n-a-sg="([^"]+)"/)?.[1];
+    const ts = html.match(/data-n-a-ts="([^"]+)"/)?.[1];
+    if (!sig || !ts) return null;
+    const inner = JSON.stringify([
+      "garturlreq",
+      [["X", "X", ["X", "X"], null, null, 1, 1, "US:en", null, 1, null, null, null, null, null, 0, 1], "X", "X", 1, [1, 1, 1], 1, 1, null, 0, 0, null, 0],
+      id,
+      Number(ts),
+      sig
+    ]);
+    const body = "f.req=" + encodeURIComponent(JSON.stringify([[["Fbv4je", inner, null, "generic"]]]));
+    const post = await fetch(GOOGLE_BATCH, {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/x-www-form-urlencoded;charset=UTF-8",
+        "User-Agent": "Mozilla/5.0"
+      },
+      body
+    });
+    if (!post.ok) return null;
+    const publisher = publisherUrlFromBatch(await post.text());
+    return isGuardianUrl(publisher) ? publisher : null;
+  } catch (e) {
+    return null;
+  }
+}
+
+// At most MAX_PROCESS resolutions: only links that survived dedup and can still fill this batch.
+async function selectBatch(items, processed) {
+  const batch = [];
+  const chosen = new Set();
+  let resolves = 0;
+  for (const item of items) {
+    if (batch.length >= MAX_PROCESS) break;
+    if (!item.googleLink) {
+      batch.push(item);
+      continue;
+    }
+    if (resolves >= MAX_PROCESS) continue;
+    resolves++;
+    const publisher = await resolveGoogleNewsUrl(item.googleLink);
+    if (!publisher) {
+      console.log("guardian resolve failed");
+      continue;
+    }
+    if (processed.has(publisher) || chosen.has(publisher)) {
+      processed.add(item.googleLink);
+      continue;
+    }
+    item.url = publisher;
+    chosen.add(publisher);
+    batch.push(item);
+  }
+  return batch;
 }
 
 async function fetchArticleText(url) {
@@ -135,16 +318,26 @@ async function fetchArticleText(url) {
     const res = await fetch(url, { headers: { "User-Agent": "Mozilla/5.0" } });
     if (!res.ok) return null;
     const html = await res.text();
+    const guardian = isGuardianUrl(url);
 
     const authorM = html.match(/itemprop="author"[^>]*>\s*([^\n<]{2,80})/);
-    const htmlAuthor = authorM ? authorM[1].trim() : null;
+    let htmlAuthor = authorM ? authorM[1].trim() : null;
+    if (!htmlAuthor && guardian) {
+      const byline = html.match(/<p[^>]*class=["'][^"']*\bbyline\b[^"']*["'][^>]*>\s*([^<]{2,80})/i)
+        || html.match(/<div[^>]*class=["'][^"']*\bauthor\b[^"']*["'][^>]*>[\s\S]{0,500}?<span[^>]*>\s*([^<]{2,80})/i);
+      if (byline) htmlAuthor = decodeXml(byline[1]).replace(/\u00AD/g, "").trim();
+    }
 
     const bodyM = html.match(/<div[^>]*id="article-body"[^>]*>([\s\S]+)/) ||
       html.match(/<div[^>]*class="[^"]*asset-content[^"]*"[^>]*>([\s\S]+)/);
     const bodyHtml = bodyM ? bodyM[1] : html;
 
     const ps = (bodyHtml.match(/<p[^>]*>[\s\S]*?<\/p>/g) || [])
-      .map(p => p.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim())
+      .map(p => {
+        let text = p.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
+        if (guardian) text = decodeXml(text).replace(/\u00AD/g, "");
+        return text;
+      })
       .filter(p => p.length > 60);
     const seen = new Set();
     const unique = ps.filter(p => {
@@ -204,7 +397,7 @@ async function extractWithGroq(text, apiKey) {
   throw new Error(`Groq JSON: ${cleaned.slice(0, 200)}`);
 }
 
-function buildNote(d, url, pubDate) {
+function buildNote(d, url, pubDate, source = EXPRESS_SOURCE) {
   const date = d.date_reported || pubDate.slice(0, 10);
   const dateEff = d.date_effective;
   const authors = d.authors || [];
@@ -220,7 +413,7 @@ function buildNote(d, url, pubDate) {
     `title: "${(d.title || "Untitled").replace(/"/g, "'")}"`,
     `date_reported: ${date}`,
     `date_effective: ${dateEff || "null"}`,
-    `source: trinidadexpress.com`,
+    `source: ${source}`,
     `url: ${url}`,
     `authors: [${authors.join(", ")}]`,
     `tags: [${topics.join(", ")}]`,
@@ -229,7 +422,7 @@ function buildNote(d, url, pubDate) {
     `extraction_tier: forward`,
     "---", "",
     `# ${d.title || "Untitled"}`,
-    `> ${date} · trinidadexpress.com · [link](${url})`, ""
+    `> ${date} · ${source} · [link](${url})`, ""
   ];
   if (authors.length) lines.push(`**By:** ${authors.map(a => `[[Authors/${safe(a)}|${a}]]`).join(" · ")}`, "");
   if (dateEff && dateEff !== date) lines.push(`> ⚠️ **Effective:** ${dateEff} (reported ${date})`, "");
@@ -523,9 +716,12 @@ async function runPipeline(env) {
   const debtRegistry = await readGitHubJson(base, h, "data/debt_registry.json", { entries: [] });
   if (!debtRegistry.entries) debtRegistry.entries = [];
 
-  const urlItems = await fetchRecentURLs();
+  const expressItems = await fetchRecentURLs();
+  const guardianItems = await fetchGuardianItems();
+  const urlItems = [...expressItems, ...guardianItems]
+    .sort((a, b) => b.pubDate.localeCompare(a.pubDate));
   stats.candidates = urlItems.length;
-  const unprocessed = urlItems.filter(a => !processed.has(a.url));
+  const unprocessed = urlItems.filter(a => !processed.has(a.url) && !(a.googleLink && processed.has(a.googleLink)));
   stats.unprocessed = unprocessed.length;
   console.log(`${unprocessed.length} unprocessed of ${urlItems.length}`);
   if (!unprocessed.length) return stats;
@@ -536,7 +732,8 @@ async function runPipeline(env) {
   const touchedPlaces = new Set();
   const touchedTopics = new Set();
   const touchedAuthors = new Set();
-  const batch = unprocessed.slice(0, MAX_PROCESS);
+  const batch = await selectBatch(unprocessed, processed);
+  if (!batch.length) return stats;
   for (let i = 0; i < batch.length; i++) {
     const a = batch[i];
     const fetched = await fetchArticleText(a.url);
@@ -567,7 +764,7 @@ async function runPipeline(env) {
     const date = d.date_reported || src.pubDate.slice(0, 10);
     const authors = d.authors || [];
     const authorSet = new Set(authors.map(a => a.toLowerCase().trim()));
-    files[fn] = buildNote(d, src.url, src.pubDate);
+    files[fn] = buildNote(d, src.url, src.pubDate, src.source || EXPRESS_SOURCE);
     if (!entriesByDate[date]) entriesByDate[date] = [];
     entriesByDate[date].push({ d, filename: fn });
 
