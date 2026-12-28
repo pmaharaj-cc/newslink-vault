@@ -367,3 +367,4 @@ name: "government"
 - [[Articles/2026-12-23_Appeal-Court-frees-up-FIU|Appeal Court frees up FIU]]
 - [[Articles/2026-12-23_Chamber-warns-electricity-surcharge-could-increase-bill|Chamber warns electricity surcharge could increase bill]]
 - [[Articles/2026-12-23_High-ranking-TT-official-buys-2-Florida-properties|High ranking TT official buys 2 Florida properties]]
+- [[Articles/2026-12-27_Kamla-heads-to-Florida-for-Shield-of-the-Americas-dinne|Kamla heads to Florida for Shield of the Americas dinne]]
