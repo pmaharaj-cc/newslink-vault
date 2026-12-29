@@ -14,3 +14,4 @@ name: "Caricom"
 - [[Articles/2026-08-31_Regional-leaders-send-TT-independence-greetings|Regional leaders send TT independence greetings]]
 - [[Articles/2026-11-25_Bridging-the-Cancer-Care-Gap|Bridging the Cancer Care Gap]]
 - [[Articles/2026-12-28_Do-Trinis-support-Cuba-policy|Do Trinis support Cuba policy]]
+- [[Articles/2026-12-28_Dangerous-precedent|Dangerous precedent]]

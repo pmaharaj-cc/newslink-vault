@@ -19,3 +19,4 @@ name: "Trinidad and Tobago"
 - [[Articles/2026-12-14_Paying-more-for-Privy-Council|Paying more for Privy Council]]
 - [[Articles/2026-12-18_US-eases-travel-warning-for-TT-but-crime-concerns-remai|US eases travel warning for TT but crime concerns remai]]
 - [[Articles/2026-12-23_High-ranking-TT-official-buys-2-Florida-properties|High ranking TT official buys 2 Florida properties]]
+- [[Articles/2026-12-28_Dangerous-precedent|Dangerous precedent]]

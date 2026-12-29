@@ -18,3 +18,4 @@ name: "United States"
 - [[Articles/2026-12-18_US-eases-travel-warning-for-TT-but-crime-concerns-remai|US eases travel warning for TT but crime concerns remai]]
 - [[Articles/2026-12-27_Kamla-heads-to-Florida-for-Shield-of-the-Americas-dinne|Kamla heads to Florida for Shield of the Americas dinne]]
 - [[Articles/2026-12-28_Do-Trinis-support-Cuba-policy|Do Trinis support Cuba policy]]
+- [[Articles/2026-12-28_Dangerous-precedent|Dangerous precedent]]

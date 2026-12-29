@@ -369,3 +369,5 @@ name: "government"
 - [[Articles/2026-12-23_High-ranking-TT-official-buys-2-Florida-properties|High ranking TT official buys 2 Florida properties]]
 - [[Articles/2026-12-27_Kamla-heads-to-Florida-for-Shield-of-the-Americas-dinne|Kamla heads to Florida for Shield of the Americas dinne]]
 - [[Articles/2026-12-28_Do-Trinis-support-Cuba-policy|Do Trinis support Cuba policy]]
+- [[Articles/2026-12-28_A-Gift-to-Drivers-from-Santa|A Gift to Drivers from Santa]]
+- [[Articles/2026-12-28_Distraction-and-the-Cost-of-Living|Distraction and the Cost of Living]]
