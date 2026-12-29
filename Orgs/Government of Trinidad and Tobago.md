@@ -33,3 +33,4 @@ name: "Government of Trinidad and Tobago"
 - [[Articles/2026-12-18_A-betrayal-of-public-trust|A betrayal of public trust]]
 - [[Articles/2026-12-18_Blaming-PNM-is-not-a-defence|Blaming PNM is not a defence]]
 - [[Articles/2026-12-23_Chamber-warns-electricity-surcharge-could-increase-bill|Chamber warns electricity surcharge could increase bill]]
+- [[Articles/2026-12-28_Moving-beyond-political-tabanca|Moving beyond political tabanca]]

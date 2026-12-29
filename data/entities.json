@@ -9956,6 +9956,60 @@
       "articles": [
         "Articles/2026-12-27_Flu-A-vs-Flu-B.md"
       ]
+    },
+    "Walt Bhawanie": {
+      "roles": [
+        "Head of Science Department"
+      ],
+      "statuses": [],
+      "articles": [
+        "Articles/2026-12-28_Growing-a-Greener-Future.md"
+      ]
+    },
+    "Roshni Madoo": {
+      "roles": [
+        "Coordinating teacher of Environmental Club"
+      ],
+      "statuses": [],
+      "articles": [
+        "Articles/2026-12-28_Growing-a-Greener-Future.md"
+      ]
+    },
+    "Makela Johnson": {
+      "roles": [
+        "Agricultural Science teacher"
+      ],
+      "statuses": [],
+      "articles": [
+        "Articles/2026-12-28_Growing-a-Greener-Future.md"
+      ]
+    },
+    "Darian Ramesar": {
+      "roles": [
+        "Developer of hydroponic system"
+      ],
+      "statuses": [],
+      "articles": [
+        "Articles/2026-12-28_Growing-a-Greener-Future.md"
+      ]
+    },
+    "Fulgencio Batista": {
+      "roles": [
+        "Military leader"
+      ],
+      "statuses": [],
+      "articles": [
+        "Articles/2026-12-28_Moving-beyond-political-tabanca.md"
+      ]
+    },
+    "Fidel Castro": {
+      "roles": [
+        "Revolutionary leader"
+      ],
+      "statuses": [],
+      "articles": [
+        "Articles/2026-12-28_Moving-beyond-political-tabanca.md"
+      ]
     }
   },
   "Orgs": {
@@ -10619,7 +10673,8 @@
         "Articles/2026-12-16_NIDCO-invites-investors-for-San-Fernando-Mayaro-highway.md",
         "Articles/2026-12-18_A-betrayal-of-public-trust.md",
         "Articles/2026-12-18_Blaming-PNM-is-not-a-defence.md",
-        "Articles/2026-12-23_Chamber-warns-electricity-surcharge-could-increase-bill.md"
+        "Articles/2026-12-23_Chamber-warns-electricity-surcharge-could-increase-bill.md",
+        "Articles/2026-12-28_Moving-beyond-political-tabanca.md"
       ]
     },
     "Government of Venezuela": {
@@ -13367,7 +13422,8 @@
         "Articles/2026-07-20_Cubans-are-suffering-as-TT-stays-silent.md",
         "Articles/2026-10-28_TT-breaks-with-30-year-record-votes-against-Cuba-embarg.md",
         "Articles/2026-12-28_Do-Trinis-support-Cuba-policy.md",
-        "Articles/2026-12-28_Distraction-and-the-Cost-of-Living.md"
+        "Articles/2026-12-28_Distraction-and-the-Cost-of-Living.md",
+        "Articles/2026-12-28_Moving-beyond-political-tabanca.md"
       ]
     },
     "Nalis Library": {
@@ -14435,7 +14491,8 @@
     },
     "Brazil Secondary School": {
       "articles": [
-        "Articles/2026-10-21_Bullet-found-at-Brazil-secondary-school.md"
+        "Articles/2026-10-21_Bullet-found-at-Brazil-secondary-school.md",
+        "Articles/2026-12-28_Growing-a-Greener-Future.md"
       ]
     },
     "San Rafael Police Station": {
@@ -14917,7 +14974,8 @@
     },
     "Opposition": {
       "articles": [
-        "Articles/2026-11-12_Getting-Maloneys-operation-right.md"
+        "Articles/2026-11-12_Getting-Maloneys-operation-right.md",
+        "Articles/2026-12-28_Moving-beyond-political-tabanca.md"
       ]
     },
     "Information and Technology Unit": {
@@ -15747,6 +15805,21 @@
       "articles": [
         "Articles/2026-12-28_Distraction-and-the-Cost-of-Living.md"
       ]
+    },
+    "Global Environment Facility Small Grants Programme": {
+      "articles": [
+        "Articles/2026-12-28_Growing-a-Greener-Future.md"
+      ]
+    },
+    "Green Age Farms Ltd": {
+      "articles": [
+        "Articles/2026-12-28_Growing-a-Greener-Future.md"
+      ]
+    },
+    "GLOBE Club": {
+      "articles": [
+        "Articles/2026-12-28_Growing-a-Greener-Future.md"
+      ]
     }
   },
   "Places": {
@@ -16244,7 +16317,9 @@
         "Articles/2026-12-27_Kamla-heads-to-Florida-for-Shield-of-the-Americas-dinne.md",
         "Articles/2026-12-28_Do-Trinis-support-Cuba-policy.md",
         "Articles/2026-12-28_A-Gift-to-Drivers-from-Santa.md",
-        "Articles/2026-12-28_Distraction-and-the-Cost-of-Living.md"
+        "Articles/2026-12-28_Distraction-and-the-Cost-of-Living.md",
+        "Articles/2026-12-28_Growing-a-Greener-Future.md",
+        "Articles/2026-12-28_Moving-beyond-political-tabanca.md"
       ]
     },
     "Antigua and Barbuda": {
@@ -19323,7 +19398,8 @@
         "Articles/2026-11-08_untitled.md",
         "Articles/2026-12-28_Do-Trinis-support-Cuba-policy.md",
         "Articles/2026-12-28_Dangerous-precedent.md",
-        "Articles/2026-12-28_Distraction-and-the-Cost-of-Living.md"
+        "Articles/2026-12-28_Distraction-and-the-Cost-of-Living.md",
+        "Articles/2026-12-28_Moving-beyond-political-tabanca.md"
       ]
     },
     "United Nations": {
@@ -22015,7 +22091,8 @@
         "Articles/2026-12-27_Kamla-heads-to-Florida-for-Shield-of-the-Americas-dinne.md",
         "Articles/2026-12-28_Do-Trinis-support-Cuba-policy.md",
         "Articles/2026-12-28_A-Gift-to-Drivers-from-Santa.md",
-        "Articles/2026-12-28_Distraction-and-the-Cost-of-Living.md"
+        "Articles/2026-12-28_Distraction-and-the-Cost-of-Living.md",
+        "Articles/2026-12-28_Moving-beyond-political-tabanca.md"
       ]
     },
     "judiciary": {
@@ -22337,7 +22414,8 @@
         "Articles/2026-11-24_Where-will-the-iron-go.md",
         "Articles/2026-11-26_Enhancing-Maritime-Safety.md",
         "Articles/2026-12-08_Mia-Mottley-among-Forbes-100-most-powerful-women.md",
-        "Articles/2026-12-18_Beachgoers-urged-to-exercise-caution-amid-rough-seas.md"
+        "Articles/2026-12-18_Beachgoers-urged-to-exercise-caution-amid-rough-seas.md",
+        "Articles/2026-12-28_Growing-a-Greener-Future.md"
       ]
     },
     "foreign-affairs": {
@@ -22400,7 +22478,8 @@
         "Articles/2026-12-27_Kamla-heads-to-Florida-for-Shield-of-the-Americas-dinne.md",
         "Articles/2026-12-28_Do-Trinis-support-Cuba-policy.md",
         "Articles/2026-12-28_Dangerous-precedent.md",
-        "Articles/2026-12-28_Distraction-and-the-Cost-of-Living.md"
+        "Articles/2026-12-28_Distraction-and-the-Cost-of-Living.md",
+        "Articles/2026-12-28_Moving-beyond-political-tabanca.md"
       ]
     },
     "health": {
@@ -22550,7 +22629,8 @@
         "Articles/2026-12-09_Beyond-school-violence-recognising-excellence.md",
         "Articles/2026-12-09_Faith-Discipline-and-the-Missing-Link-in-Education.md",
         "Articles/2026-12-14_100-new-tertiary-awards-for-CAPE-students.md",
-        "Articles/2026-12-14_Are-we-practising-what-we-demand.md"
+        "Articles/2026-12-14_Are-we-practising-what-we-demand.md",
+        "Articles/2026-12-28_Growing-a-Greener-Future.md"
       ]
     },
     "politics": {
