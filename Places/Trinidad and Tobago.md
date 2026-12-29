@@ -301,3 +301,4 @@ name: "Trinidad and Tobago"
 - [[Articles/2026-12-23_Chamber-warns-electricity-surcharge-could-increase-bill|Chamber warns electricity surcharge could increase bill]]
 - [[Articles/2026-12-23_High-ranking-TT-official-buys-2-Florida-properties|High ranking TT official buys 2 Florida properties]]
 - [[Articles/2026-12-27_Kamla-heads-to-Florida-for-Shield-of-the-Americas-dinne|Kamla heads to Florida for Shield of the Americas dinne]]
+- [[Articles/2026-12-28_Do-Trinis-support-Cuba-policy|Do Trinis support Cuba policy]]
