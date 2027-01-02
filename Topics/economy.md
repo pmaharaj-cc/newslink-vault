@@ -147,3 +147,4 @@ name: "economy"
 - [[Articles/2026-12-21_Punished-for-progress|Punished for progress]]
 - [[Articles/2026-12-23_Chamber-warns-electricity-surcharge-could-increase-bill|Chamber warns electricity surcharge could increase bill]]
 - [[Articles/2026-12-28_Distraction-and-the-Cost-of-Living|Distraction and the Cost of Living]]
+- [[Articles/2027-01-02_Electricity-surcharge-now-in-effect|Electricity surcharge now in effect]]

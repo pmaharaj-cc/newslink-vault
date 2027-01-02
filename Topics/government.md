@@ -372,3 +372,4 @@ name: "government"
 - [[Articles/2026-12-28_A-Gift-to-Drivers-from-Santa|A Gift to Drivers from Santa]]
 - [[Articles/2026-12-28_Distraction-and-the-Cost-of-Living|Distraction and the Cost of Living]]
 - [[Articles/2026-12-28_Moving-beyond-political-tabanca|Moving beyond political tabanca]]
+- [[Articles/2027-01-02_Electricity-surcharge-now-in-effect|Electricity surcharge now in effect]]

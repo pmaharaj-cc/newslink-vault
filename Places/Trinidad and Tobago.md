@@ -306,3 +306,4 @@ name: "Trinidad and Tobago"
 - [[Articles/2026-12-28_Distraction-and-the-Cost-of-Living|Distraction and the Cost of Living]]
 - [[Articles/2026-12-28_Growing-a-Greener-Future|Growing a Greener Future]]
 - [[Articles/2026-12-28_Moving-beyond-political-tabanca|Moving beyond political tabanca]]
+- [[Articles/2027-01-02_Electricity-surcharge-now-in-effect|Electricity surcharge now in effect]]

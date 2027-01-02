@@ -49,3 +49,4 @@ name: "energy"
 - [[Articles/2026-12-18_Working-class-can-give-only-so-much|Working class can give only so much]]
 - [[Articles/2026-12-21_Punished-for-progress|Punished for progress]]
 - [[Articles/2026-12-23_Chamber-warns-electricity-surcharge-could-increase-bill|Chamber warns electricity surcharge could increase bill]]
+- [[Articles/2027-01-02_Electricity-surcharge-now-in-effect|Electricity surcharge now in effect]]
